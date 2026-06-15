@@ -1,10 +1,10 @@
 import json
-from engines.domains.prevention.service import PreventionService
+from engines.agents.prevention_agent import PreventionAgent
 from foundation.shared.schemas.engine_schemas import PreventionRequest
 
 class PreventionController:
     def __init__(self):
-        self.service = PreventionService()
+        self.service = PreventionAgent()
 
     def evaluate(self, event: dict) -> dict:
         body = json.loads(event.get('body', '{}'))

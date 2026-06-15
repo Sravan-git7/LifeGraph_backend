@@ -28,7 +28,7 @@ class MemoryAgent(BaseAgent):
             raise ValueError(f"Unknown action {action} for MemoryAgent")
 
     def _get_memory_service(self):
-        from domains.memory.service import MemoryService
+        from foundation.domains.memory.service import MemoryService
         return MemoryService()
 
     def store_memory(self, user_id: str, memory_type: str, content: Any) -> Dict[str, Any]:
@@ -36,7 +36,7 @@ class MemoryAgent(BaseAgent):
         if memory_type and memory_type.startswith("mission_"):
             # Track mission state using V2 schema
             try:
-                from domains.memory.schemas import MissionStateRequest
+                from foundation.domains.memory.schemas import MissionStateRequest
                 service = self._get_memory_service()
                 mission_id = content.get("mission_id", "") if isinstance(content, dict) else ""
                 mission_name = content.get("mission_name", mission_id) if isinstance(content, dict) else str(mission_id)

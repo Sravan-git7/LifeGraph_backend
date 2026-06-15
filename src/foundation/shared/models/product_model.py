@@ -5,7 +5,7 @@ class ProductModel:
                  title: str = "", brand: str = "", subcategory: str = "", description: str = "",
                  mrp: float = 0.0, rating: float = 0.0, reviews: int = 0, image: str = "",
                  prime: bool = False, deliveryDays: int = 3, semanticTags: List[str] = None,
-                 missionHints: List[Dict[str, Any]] = None, embeddingText: str = ""):
+                 missionHints: List[str] = None, embeddingText: str = ""):
         self.id = id
         self.name = name
         self.price = price

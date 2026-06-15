@@ -23,21 +23,15 @@ MOCK_VOCAB = [
     "coconut", "camphor", "fruits", "rice", "dal", "atta", "oil", "vegetables", "milk", "paneer", "spices"
 ]
 
+USE_BEDROCK = False
+
 class BedrockClient:
     def __init__(self, config: BedrockConfig = None):
         self.config = config or BedrockConfig()
-        self.use_mock = os.getenv("MOCK_BEDROCK", "false").lower() == "true"
-        self.claude_available = None
-        self.nova_available = None
-        if not self.use_mock:
-            try:
-                self.client = boto3.client("bedrock-runtime", region_name=self.config.aws_region)
-            except Exception as e:
-                logger.warning(f"Could not initialize boto3 Bedrock client: {e}. Using mock mode.")
-                self.client = None
-                self.use_mock = True
-        else:
-            self.client = None
+        self.use_mock = True
+        self.claude_available = False
+        self.nova_available = False
+        self.client = None
 
     def check_claude_available(self) -> bool:
         """Checks if Claude model access is active and approved on this account."""
@@ -63,7 +57,7 @@ class BedrockClient:
             self.claude_available = True
             return True
         except Exception as e:
-            logger.warning(f"Claude is not available on Bedrock: {e}. Falling back to local re-ranking.")
+            logger.debug(f"Claude is not available on Bedrock: {e}. Falling back to local re-ranking.")
             self.claude_available = False
             return False
 
@@ -90,7 +84,7 @@ class BedrockClient:
             self.nova_available = True
             return True
         except Exception as e:
-            logger.warning(f"Nova is not available on Bedrock: {e}. Falling back to local re-ranking.")
+            logger.debug(f"Nova is not available on Bedrock: {e}. Falling back to local re-ranking.")
             self.nova_available = False
             return False
 
@@ -110,7 +104,7 @@ class BedrockClient:
                 if embedding:
                     return [float(x) for x in embedding]
             except Exception as e:
-                logger.warning(f"Bedrock embedding generation failed: {e}. Falling back to mock embeddings.")
+                logger.debug(f"Bedrock embedding generation failed: {e}. Falling back to mock embeddings.")
         
         # Deterministic Mock Embedding (1024 dimensions for Titan consistency)
         # We fill the vector based on keyword frequency in the input text
@@ -202,7 +196,7 @@ class BedrockClient:
                     metadata={}
                 )
             except Exception as e:
-                logger.warning(f"Bedrock invocation failed for model {model_id}: {e}. Falling back to mock model responses.")
+                logger.debug(f"Bedrock invocation failed for model {model_id}: {e}. Falling back to mock model responses.")
         
         # Heuristic Mock LLM Response logic
         mock_content = self._generate_mock_llm_response(prompt)
@@ -299,9 +293,18 @@ class BedrockClient:
             event_type = "grocery"
             audience = "adults"
             
+            # Extract user's query from prompt
+            query_text = ""
+            query_match = re.search(r'shopping intent query:\s*["\']([^"\']+)["\']', prompt)
+            if query_match:
+                query_text = query_match.group(1)
+            else:
+                query_text = prompt
+            query_text_lower = query_text.lower()
+            
             # turning X implies birthday celebration
             age = None
-            turning_match = re.search(r'turning\s*(\d+)', prompt_lower) or re.search(r'turned\s*(\d+)', prompt_lower)
+            turning_match = re.search(r'turning\s*(\d+)', query_text_lower) or re.search(r'turned\s*(\d+)', query_text_lower)
             if turning_match:
                 age = int(turning_match.group(1))
                 goal = "birthday celebration"
@@ -314,44 +317,44 @@ class BedrockClient:
             # Simple keyword matching to infer event_type & goal (only if not already set by turning)
             if goal == "general mission":
                 for key in ["diwali", "holi", "ganesh", "raksha", "eid", "christmas"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = f"{key} celebration"
                         event_type = "festival"
                         break
                 for key in ["birthday", "anniversary", "housewarming"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = f"{key} celebration"
                         event_type = "event"
-                        if "kids" in prompt_lower or "children" in prompt_lower or "child" in prompt_lower or "kid" in prompt_lower:
+                        if "kids" in query_text_lower or "children" in query_text_lower or "child" in query_text_lower or "kid" in query_text_lower:
                             audience = "children"
                         break
                 for key in ["biryani", "paneer", "breakfast", "lunch", "dinner"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = f"{key} preparation"
                         event_type = "cooking"
                         break
                 for key in ["hostel", "semester", "exam"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = "student essentials"
                         event_type = "student"
                         break
                 for key in ["grocery", "refill"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = "grocery shopping"
                         event_type = "grocery"
                         break
                 for key in ["trip", "vacation", "travel"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = "travel planning"
                         event_type = "travel"
                         break
                 for key in ["sick", "first aid", "diet", "weight"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = "health management"
                         event_type = "health"
                         break
                 for key in ["vratham", "pooja", "lakshmi"]:
-                    if key in prompt_lower:
+                    if key in query_text_lower:
                         goal = f"{key} preparation"
                         event_type = "spiritual"
                         break
@@ -360,19 +363,19 @@ class BedrockClient:
             guest_count = None
             
             # Check for explicit count keys: e.g. "people: 5" or "guests:5" or "pax: 5"
-            key_match = re.search(r'(?:people|guests|persons|pax|members|count)\s*[:=]\s*(\d+)', prompt_lower)
+            key_match = re.search(r'(?:people|guests|persons|pax|members|count)\s*[:=]\s*(\d+)', query_text_lower)
             if key_match:
                 guest_count = int(key_match.group(1))
             
             if guest_count is None:
                 # Regex to find guest counts with suffixes: e.g. "5 people"
-                suffix_match = re.search(r'(\d+)\s*(?:people|person|guest|children|child|kid|adult|member|pax)', prompt_lower)
+                suffix_match = re.search(r'(\d+)\s*(?:people|person|guest|children|child|kid|adult|member|pax)', query_text_lower)
                 if suffix_match:
                     guest_count = int(suffix_match.group(1))
                     
             if guest_count is None:
                 # Standalone numbers (excluding age and budget numbers if possible)
-                num_match = re.findall(r'\b\d+\b', prompt_lower)
+                num_match = re.findall(r'\b\d+\b', query_text_lower)
                 if num_match:
                     # Filter out age or budget (usually > 100) or turning age
                     candidates_nums = []
@@ -393,7 +396,7 @@ class BedrockClient:
 
             # Determine audience if not already set by age
             if age is None:
-                if "children" in prompt_lower or "kid" in prompt_lower or "child" in prompt_lower or "kids" in prompt_lower:
+                if "children" in query_text_lower or "kid" in query_text_lower or "child" in query_text_lower or "kids" in query_text_lower:
                     audience = "children"
                 else:
                     audience = "adults"

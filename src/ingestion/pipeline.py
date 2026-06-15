@@ -305,10 +305,10 @@ def enrich_products_pipeline() -> Dict[str, Any]:
     updates DynamoDB nodes, clears old relationship edges, and re-imports
     missions to rebuild clean graph relationships.
     """
-    from infrastructure.dynamodb.client import get_table
-    from data_ingestion.product_intelligence import enrich_product_metadata
-    from data_ingestion.dynamodb_importer import batch_write_items
-    from shared.repositories.product_repository import ProductRepository
+    from foundation.infrastructure.dynamodb.client import get_table
+    from ingestion.product_intelligence import enrich_product_metadata
+    from ingestion.dynamodb_importer import batch_write_items
+    from foundation.shared.repositories.product_repository import ProductRepository
     
     table = get_table()
     product_repo = ProductRepository()
@@ -328,7 +328,7 @@ def enrich_products_pipeline() -> Dict[str, Any]:
         intel = enrich_product_metadata(p.title or p.name, p.category)
         
         # Merge existing and enriched
-        from data_ingestion.product_intelligence import APPROVED_MISSIONS
+        from ingestion.product_intelligence import APPROVED_MISSIONS
         
         semantic_tags = []
         for t in (p.semanticTags or []):

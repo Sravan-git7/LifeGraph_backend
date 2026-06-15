@@ -18,8 +18,8 @@ class PreventionService:
         * Check product dependencies from the graph.
         * Block checkout if required dependencies are missing.
         """
-        from graph.service import GraphService
-        from domains.carts.repository import CartRepository
+        from foundation.graph.service import GraphService
+        from foundation.domains.carts.repository import CartRepository
 
         graph_service = GraphService()
         allow_checkout = True

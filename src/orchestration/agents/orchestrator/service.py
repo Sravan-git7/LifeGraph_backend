@@ -4,11 +4,11 @@ from datetime import datetime
 from engines.agents.base_agent import BaseAgent
 from engines.agents.mission_agent import MissionAgent
 from engines.agents.memory_agent import MemoryAgent
-from engines.domains.verification.service import VerificationService
-from engines.domains.risk.service import RiskService
+from engines.agents.verification_agent import VerificationAgent
+from engines.agents.risk_agent import RiskAgent
 from engines.agents.adaptive_agent import AdaptiveAgent
 from engines.agents.simulator_agent import SimulatorAgent
-from engines.domains.prevention.service import PreventionService
+from engines.agents.prevention_agent import PreventionAgent
 from orchestration.agents.orchestrator.workflow_manager import WorkflowManager
 from orchestration.agents.orchestrator.response_builder import ResponseBuilder
 from orchestration.agents.orchestrator.schemas import MissionExecutionRequest, MissionExecutionResponse
@@ -31,11 +31,11 @@ class OrchestratorService(BaseAgent):
         super().__init__(name="OrchestratorAgent")
         self.mission_agent = MissionAgent()
         self.memory_agent = MemoryAgent()
-        self.verification_service = VerificationService()
-        self.risk_service = RiskService()
+        self.verification_service = VerificationAgent()
+        self.risk_service = RiskAgent()
         self.adaptive_agent = AdaptiveAgent()
         self.simulator_agent = SimulatorAgent()
-        self.prevention_service = PreventionService()
+        self.prevention_service = PreventionAgent()
         
         self.graph_service = GraphService()
         self.product_service = ProductService()
@@ -43,11 +43,11 @@ class OrchestratorService(BaseAgent):
         self.workflow_manager = WorkflowManager()
         self._register_default_workflows()
 
-    def execute(self, action: str, payload: Any) -> Any:
-        if action == "execute_mission":
+    def execute(self, task: str, payload: Any) -> Any:
+        if task == "execute_mission":
             return self.execute_mission(payload)
         else:
-            raise ValueError(f"Unknown action '{action}' for OrchestratorService")
+            raise ValueError(f"Unknown action '{task}' for OrchestratorService")
 
     def execute_mission(self, request: MissionExecutionRequest) -> MissionExecutionResponse:
         """Executes the entire mission pipeline by running the Mission Checkout Workflow."""
@@ -121,7 +121,7 @@ class OrchestratorService(BaseAgent):
                 state["mission_data"] = mission.to_dict()
             except Exception:
                 # Treat mission_id as query for semantic detection
-                from domains.missions.detection_service import DetectionService
+                from foundation.domains.missions.detection_service import DetectionService
                 detector = DetectionService()
                 res = detector.detect_mission(mission_id)
                 if res.get("success"):
@@ -160,8 +160,8 @@ class OrchestratorService(BaseAgent):
         self.emit_event("MissionLoadedEvent", event.dict())
         # Store active mission state in Memory Repository/Agent (Phase 11 V2 schema support)
         try:
-            from domains.memory.schemas import MissionStateRequest
-            from domains.memory.service import MemoryService
+            from foundation.domains.memory.schemas import MissionStateRequest
+            from foundation.domains.memory.service import MemoryService
             memory_service = MemoryService()
             memory_service.track_mission(MissionStateRequest(
                 user_id=state["userId"],
@@ -209,7 +209,7 @@ class OrchestratorService(BaseAgent):
 
         # Update cart's detected mission and readiness score in DynamoDB (Phase 9 V2 schema support)
         try:
-            from domains.carts.repository import CartRepository
+            from foundation.domains.carts.repository import CartRepository
             cart_repo = CartRepository()
             cart = cart_repo.get_cart(state["cartId"])
             if cart:
@@ -279,7 +279,7 @@ class OrchestratorService(BaseAgent):
         # Build cart products list
         cart_products = []
         try:
-            from domains.carts.repository import CartRepository
+            from foundation.domains.carts.repository import CartRepository
             cart_repo = CartRepository()
             cart_items = cart_repo.get_cart_items(state["cartId"])
             for ci in cart_items:
@@ -358,8 +358,8 @@ class OrchestratorService(BaseAgent):
         # Track completed mission state in Memory Repository/Agent (Phase 11 V2 schema support)
         if allow_checkout:
             try:
-                from domains.memory.schemas import MissionStateRequest
-                from domains.memory.service import MemoryService
+                from foundation.domains.memory.schemas import MissionStateRequest
+                from foundation.domains.memory.service import MemoryService
                 memory_service = MemoryService()
                 memory_service.track_mission(MissionStateRequest(
                     user_id=state["userId"],

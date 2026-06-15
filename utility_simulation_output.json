@@ -1,0 +1,1482 @@
+{
+  "monthly_grocery_refill": [
+    {
+      "title": "More Brown Rice Loose 1 Kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "More Pulav Rice Loose 1Kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "JIWA healthy by nature Gluten Free Atta/Flour, 1Kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 140,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Tur Dal Loose Selecta 1kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 140,
+      "is_retained_intent": true
+    },
+    {
+      "title": "GO DESi POPz with Bits | Masala Jamun | 50 Pcs | Fruit Snacks | 400 gm",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "portable",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 30,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Jiwa Gluten Free Maida, 900g",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "traits": [
+        "requires_cooking",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nescafe Gold Decaf Coffee 200g",
+      "traits": [
+        "beverage"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Keya Arabian Sea Salt 1kg\u2026",
+      "traits": [
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 180,
+      "is_retained_intent": true
+    }
+  ],
+  "weekly_grocery_shopping": [
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "traits": [
+        "beverage",
+        "bulk_item",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 40,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 140,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Amul Cheese Sauce Mexican, 200 g",
+      "traits": [
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Bob's Red Mill Artisan Bread Flour (Unbleached), 2.27 kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 30,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 90,
+      "is_retained_intent": false
+    },
+    {
+      "title": "GO DESi POPz with Bits | Masala Jamun | 50 Pcs | Fruit Snacks | 400 gm",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "portable",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 30,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "NUTRIFRUITS ROASTED CASHEW BLACK PEPPER FLAVOUR",
+      "traits": [
+        "snack"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 60,
+      "utility_reasons": [
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack",
+      "traits": [
+        "requires_cooking",
+        "perishable",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 30,
+      "utility_score": 20,
+      "utility_reasons": [
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 110,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Wiggles EveryDawg Dry Adult Dog Food, 1.2kg (Chicken, Oats & Vegetables)",
+      "traits": [
+        "healthy"
+      ],
+      "graph_score": 40,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 90,
+      "is_retained_intent": false
+    }
+  ],
+  "weight_loss_journey": [
+    {
+      "title": "Rustic Nature Raw Chia Seeds Rich in Omega 3 for Weight Loss 1kg",
+      "traits": [
+        "healthy",
+        "bulk_item",
+        "raw"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 20,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nikunj Premium Green Tea Jar, 250g",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 200,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Amazon Brand - Solimo CornFlakes, 1.2Kg",
+      "traits": [],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Mindful EAT Anytime Mindful Millet Energy Bars - Variety Box (Ragi, Bajra, Quinoa and Jowar) - 25 g x 12 Bars",
+      "traits": [
+        "snack",
+        "travel_food",
+        "healthy",
+        "portable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 230,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nutraj Chironji Nuts (100 g)",
+      "traits": [
+        "snack"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 60,
+      "utility_reasons": [
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Saffola Masala Oats, Classic Masala, 39g",
+      "traits": [
+        "requires_cooking",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    },
+    {
+      "title": "CAPILANO Honey, 500 g",
+      "traits": [
+        "healthy"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": true
+    },
+    {
+      "title": "SFT Sunflower Seeds 1 Kg",
+      "traits": [
+        "healthy",
+        "bulk_item"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 20,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 50,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 200,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "traits": [
+        "travel_food",
+        "portable",
+        "party_food",
+        "snack",
+        "beverage",
+        "perishable"
+      ],
+      "graph_score": 30,
+      "intent_score": 0,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 110,
+      "is_retained_intent": false
+    }
+  ],
+  "healthy_lifestyle_start": [
+    {
+      "title": "Nikunj Premium Green Tea Jar, 250g",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 200,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 50,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 220,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Amazon Brand - Solimo CornFlakes, 1.2Kg",
+      "traits": [],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Mindful EAT Anytime Mindful Millet Energy Bars - Variety Box (Ragi, Bajra, Quinoa and Jowar) - 25 g x 12 Bars",
+      "traits": [
+        "snack",
+        "travel_food",
+        "healthy",
+        "portable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 230,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nutraj Chironji Nuts (100 g)",
+      "traits": [
+        "snack"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 60,
+      "utility_reasons": [
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Saffola Masala Oats, Classic Masala, 39g",
+      "traits": [
+        "requires_cooking",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "CAPILANO Honey, 500 g",
+      "traits": [
+        "healthy"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "traits": [
+        "requires_cooking",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 130,
+      "is_retained_intent": true
+    },
+    {
+      "title": "SFT Sunflower Seeds 1 Kg",
+      "traits": [
+        "healthy",
+        "bulk_item"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 20,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "traits": [
+        "travel_food",
+        "portable",
+        "party_food",
+        "snack",
+        "beverage",
+        "perishable"
+      ],
+      "graph_score": 20,
+      "intent_score": 0,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 100,
+      "is_retained_intent": false
+    }
+  ],
+  "birthday_party": [
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "traits": [
+        "dessert",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 200,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Slurrp Farm Chocolate Cake Mix | Eggless, Wheat and Maida Free, 400g",
+      "traits": [
+        "requires_cooking",
+        "dessert",
+        "cooking_ingredient",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 40,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Karachi Bakery Fruit Nankatai Biscuit, 400g",
+      "traits": [
+        "snack",
+        "travel_food",
+        "portable",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 250,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Amul Chocomini Chocolate, 250 g",
+      "traits": [
+        "dessert",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 240,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "traits": [
+        "travel_food",
+        "party_food",
+        "beverage",
+        "dessert",
+        "portable"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 250,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Sprinkles for Cake Decoration 125gm, Tutty Fruity 100gm, Dark Choco Chip...",
+      "traits": [
+        "travel_food",
+        "party_food",
+        "snack",
+        "dessert",
+        "portable"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 250,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "traits": [
+        "beverage",
+        "bulk_item",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 20,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": false
+    },
+    {
+      "title": "LuvIt Cocoa Crush - Dark & Milk Compound Bars | Frosting, Chocolate Making, Perfect for Baking | No Preservatives | Pack o...",
+      "traits": [
+        "travel_food",
+        "portable",
+        "party_food",
+        "snack",
+        "beverage",
+        "dessert",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 230,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "traits": [
+        "travel_food",
+        "portable",
+        "party_food",
+        "snack",
+        "beverage",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 230,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "traits": [
+        "requires_cooking"
+      ],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Mismatch for birthday party food (-30)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 50,
+      "intent_score": 0,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 50,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 50,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 100,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Weikfield Baking Powder, 100g",
+      "traits": [
+        "cooking_ingredient"
+      ],
+      "graph_score": 50,
+      "intent_score": 0,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 60,
+      "is_retained_intent": false
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 20,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 70,
+      "is_retained_intent": false
+    }
+  ],
+  "house_party": [
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "traits": [
+        "dessert",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 210,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "traits": [
+        "travel_food",
+        "party_food",
+        "beverage",
+        "dessert",
+        "portable"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 250,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2)",
+      "traits": [
+        "snack",
+        "travel_food",
+        "portable",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 240,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+      "traits": [
+        "snack",
+        "travel_food",
+        "portable",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 240,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "traits": [
+        "beverage",
+        "bulk_item",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 20,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "traits": [
+        "travel_food",
+        "portable",
+        "party_food",
+        "snack",
+        "beverage",
+        "perishable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 60,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Kids biscuit, poor fit for general house party (-20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 210,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Gits Instant Rabdi Dessert Mix, 100g",
+      "traits": [
+        "dessert",
+        "party_food"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 40,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "traits": [
+        "requires_cooking"
+      ],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Requires frying during party (-10)"
+      ],
+      "final_score": 120,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 50,
+      "intent_score": 0,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 50,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "traits": [
+        "requires_cooking",
+        "snack",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 50,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Requires preparation/mixing (-20)"
+      ],
+      "final_score": 100,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Patanjali Aloevera Fibre Juice, 1L",
+      "traits": [
+        "beverage",
+        "bulk_item"
+      ],
+      "graph_score": 30,
+      "intent_score": 0,
+      "utility_score": 60,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 90,
+      "is_retained_intent": false
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 20,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 70,
+      "is_retained_intent": false
+    }
+  ],
+  "train_journey_essentials": [
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "traits": [
+        "dessert",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 70,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Low mission usefulness (requires milk/mixing) (-30)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "traits": [
+        "travel_food",
+        "party_food",
+        "beverage",
+        "dessert",
+        "portable"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 50,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Low mission usefulness (requires milk/mixing) (-30)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 220,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+      "traits": [
+        "snack",
+        "travel_food",
+        "portable",
+        "party_food"
+      ],
+      "graph_score": 70,
+      "intent_score": 100,
+      "utility_score": 80,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 250,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Coco Mama Coconut Water Tetrapak, 250 ml",
+      "traits": [
+        "beverage",
+        "travel_food",
+        "portable"
+      ],
+      "graph_score": 60,
+      "intent_score": 90,
+      "utility_score": 70,
+      "utility_reasons": [
+        "High immediate usability (+20)"
+      ],
+      "final_score": 220,
+      "is_retained_intent": true
+    },
+    {
+      "title": "NESTEA Instant Iced Tea, Green Tea Mint Flavour \u2013 400g",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 60,
+      "intent_score": 70,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "traits": [
+        "requires_cooking"
+      ],
+      "graph_score": 60,
+      "intent_score": 10,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 80,
+      "is_retained_intent": false
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 40,
+      "intent_score": 0,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 70,
+      "is_retained_intent": false
+    },
+    {
+      "title": "KLF Nirmal 100% Pure Coconut Oil, 1L Jar",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 40,
+      "intent_score": 0,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 40,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Patanjali Aloevera Fibre Juice, 1L",
+      "traits": [
+        "beverage",
+        "bulk_item"
+      ],
+      "graph_score": 30,
+      "intent_score": 40,
+      "utility_score": 60,
+      "utility_reasons": [
+        "High immediate usability (+20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 130,
+      "is_retained_intent": false
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "traits": [
+        "beverage",
+        "healthy"
+      ],
+      "graph_score": 20,
+      "intent_score": 30,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 100,
+      "is_retained_intent": false
+    },
+    {
+      "title": "FreshPick Rohu Fish Bengali Slices (Rui Sweetwater), 500 g",
+      "traits": [
+        "travel_food",
+        "portable",
+        "beverage",
+        "raw",
+        "dessert",
+        "perishable"
+      ],
+      "graph_score": 10,
+      "intent_score": 0,
+      "utility_score": 70,
+      "utility_reasons": [
+        "High immediate usability (+20)"
+      ],
+      "final_score": 80,
+      "is_retained_intent": false
+    },
+    {
+      "title": "Mangalam Camphor tab Pouch (500g Small Round, Pack of 1)",
+      "traits": [
+        "flammable"
+      ],
+      "graph_score": 0,
+      "intent_score": 0,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 50,
+      "is_retained_intent": false
+    }
+  ],
+  "chicken_biryani": [
+    {
+      "title": "MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 80,
+      "intent_score": 100,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 190,
+      "is_retained_intent": true
+    },
+    {
+      "title": "More Brown Rice Loose 1 Kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural and Finest A++ Grade , Pack of 1",
+      "traits": [
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 50,
+      "utility_reasons": [],
+      "final_score": 210,
+      "is_retained_intent": true
+    },
+    {
+      "title": "More Pulav Rice Loose 1Kg",
+      "traits": [
+        "requires_cooking",
+        "bulk_item",
+        "cooking_ingredient"
+      ],
+      "graph_score": 70,
+      "intent_score": 90,
+      "utility_score": 0,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)",
+        "Bulk item, difficult to store/serve (-10)"
+      ],
+      "final_score": 160,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Nature Purify Dry Fruits Festival Gift Pack - 1 Kg (Almond, Cashew, Raisins, Apricot - 250g Each)",
+      "traits": [
+        "snack",
+        "bulk_item"
+      ],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 50,
+      "utility_reasons": [
+        "Bulk item, difficult to store/serve (-10)",
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 30,
+      "utility_reasons": [
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 170,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "traits": [
+        "requires_cooking",
+        "healthy",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Unibic Sugar Free Cashew , 75g",
+      "traits": [
+        "snack"
+      ],
+      "graph_score": 60,
+      "intent_score": 60,
+      "utility_score": 60,
+      "utility_reasons": [
+        "Easy serving suitability (+10)"
+      ],
+      "final_score": 180,
+      "is_retained_intent": true
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "traits": [
+        "requires_cooking",
+        "cooking_ingredient"
+      ],
+      "graph_score": 60,
+      "intent_score": 80,
+      "utility_score": 10,
+      "utility_reasons": [
+        "Requires preparation/mixing (-20)",
+        "Heavy preparation effort (-20)"
+      ],
+      "final_score": 150,
+      "is_retained_intent": true
+    }
+  ]
+}

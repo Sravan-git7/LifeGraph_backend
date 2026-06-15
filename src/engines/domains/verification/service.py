@@ -6,6 +6,12 @@ import json
 import os
 import re
 
+from intelligence.human_intelligence.goal_engine import get_mission_goals
+from intelligence.human_intelligence.readiness_engine import calculate_mission_readiness
+from intelligence.human_intelligence.human_relevance import evaluate_human_preference
+from intelligence.human_intelligence.gap_analysis import generate_recommendations_from_gaps
+from intelligence.human_intelligence.product_knowledge import infer_product_knowledge
+
 class VerificationService:
     def __init__(self):
         self.graph_repo = GraphRepository()
@@ -23,176 +29,70 @@ class VerificationService:
         return self._blueprints
 
     def verify(self, data: VerificationRequest) -> VerificationResponseData:
-        blueprints = self._load_blueprints()
-        bp = blueprints.get(data.mission_id, {})
+        all_product_knowledge = {}
+        all_products_full = {}
         
-        # Pull graph edges for the mission
-        requires_edges = self.graph_repo.query_by_pk(f"MISSION#{data.mission_id}", "REQUIRES#")
-        optional_edges = self.graph_repo.query_by_pk(f"MISSION#{data.mission_id}", "OPTIONAL#")
-        
-        # Filter edges using category safety & UUID title resolution
-        graph_required_items = []
-        for edge in requires_edges:
-            sk = edge.get('SK', '')
-            if sk:
-                pid = sk.split('#')[-1]
-                meta = self.graph_repo.get_item(f"PRODUCT#{pid}", "METADATA") or {}
-                title = display_title_resolution(pid, meta)
-                if title:
-                    prod_info = dict(meta)
-                    prod_info["title"] = title
-                    prod_info["id"] = pid
-                    mismatch, _ = check_mismatch(data.mission_id, prod_info)
-                    if not mismatch:
-                        graph_required_items.append(pid)
-                        
-        graph_optional_items = []
-        for edge in optional_edges:
-            sk = edge.get('SK', '')
-            if sk:
-                pid = sk.split('#')[-1]
-                meta = self.graph_repo.get_item(f"PRODUCT#{pid}", "METADATA") or {}
-                title = display_title_resolution(pid, meta)
-                if title:
-                    prod_info = dict(meta)
-                    prod_info["title"] = title
-                    prod_info["id"] = pid
-                    mismatch, _ = check_mismatch(data.mission_id, prod_info)
-                    if not mismatch:
-                        graph_optional_items.append(pid)
-        
-        # Fetch DEPENDS_ON for each required item
-        depends_on_items = []
-        for req in graph_required_items:
-            deps = self.graph_repo.query_by_pk(f"PRODUCT#{req}", "DEPENDS_ON#")
-            for d in deps:
-                target = d.get('SK', '').split('#')[-1]
-                if target:
-                    meta = self.graph_repo.get_item(f"PRODUCT#{target}", "METADATA") or {}
-                    title = display_title_resolution(target, meta)
-                    if title:
-                        prod_info = dict(meta)
-                        prod_info["title"] = title
-                        prod_info["id"] = target
-                        mismatch, _ = check_mismatch(data.mission_id, prod_info)
-                        if not mismatch:
-                            depends_on_items.append(target)
-                            
-        # Total required scope
-        all_required = list(set(graph_required_items + depends_on_items))
-        
-        cart_set = set(data.cart_products)
-        missing_items = [item for item in all_required if item not in cart_set]
-        
-        critical_missing = []
-        important_missing = []
-        optional_missing = []
-        
-        product_metadata = {}
-        for item in missing_items + [o for o in graph_optional_items if o not in cart_set]:
-            meta = self.graph_repo.get_item(f"PRODUCT#{item}", "METADATA") or {}
-            title = display_title_resolution(item, meta) or item.replace("_", " ").title()
-            product_metadata[item] = title.lower()
+        response = self.graph_repo.table.scan()
+        items = response.get('Items', [])
+        while 'LastEvaluatedKey' in response:
+            response = self.graph_repo.table.scan(ExclusiveStartKey=response['LastEvaluatedKey'])
+            items.extend(response.get('Items', []))
             
-        bp_critical = [x.lower() for x in bp.get("critical", [])]
-        bp_important = [x.lower() for x in bp.get("important", [])]
-        bp_optional = [x.lower() for x in bp.get("optional", [])]
-
-        for item in missing_items:
-            title = product_metadata.get(item, "").lower()
-            is_critical = any(c in title for c in bp_critical)
-            is_important = any(c in title for c in bp_important)
-            
-            if is_critical:
-                critical_missing.append(item)
-            elif is_important:
-                important_missing.append(item)
-            else:
-                critical_missing.append(item)
-                
-        for item in graph_optional_items:
-            if item not in cart_set:
-                optional_missing.append(item)
-                
-        # Fetch cart products metadata to check keyword matching
-        cart_products_data = []
-        for pid in data.cart_products:
-            meta = self.graph_repo.get_item(f"PRODUCT#{pid}", "METADATA") or {}
-            title = display_title_resolution(pid, meta)
-            if title:
-                prod_info = dict(meta)
+        for item in items:
+            pk = item.get('PK', '')
+            sk = item.get('SK', '')
+            if pk.startswith('PRODUCT#') and sk == 'METADATA':
+                pid = pk.split('#')[1]
+                title = display_title_resolution(pid, item) or pid
+                all_product_knowledge[pid] = infer_product_knowledge(pid, title)
+                prod_info = dict(item)
                 prod_info["title"] = title
-                prod_info["id"] = pid
-                mismatch, _ = check_mismatch(data.mission_id, prod_info)
-                if not mismatch:
-                    tags = meta.get("semanticTags", [])
-                    cart_products_data.append({"title": title, "tags": tags})
-
-        def matches_kw(product_title, product_tags, kw):
-            title = product_title.lower()
-            tags = [t.lower() for t in product_tags]
-            kw = kw.lower()
-            if kw in title:
-                if len(kw) <= 3:
-                    return bool(re.search(r'\b' + re.escape(kw) + r'\b', title))
-                return True
-            if any(kw == t or (len(kw) > 3 and kw in t) for t in tags):
-                return True
-            return False
-
-        completed_crit = 0
-        for kw in bp_critical:
-            if any(matches_kw(p["title"], p["tags"], kw) for p in cart_products_data):
-                completed_crit += 1
-
-        completed_imp = 0
-        for kw in bp_important:
-            if any(matches_kw(p["title"], p["tags"], kw) for p in cart_products_data):
-                completed_imp += 1
-
-        completed_opt = 0
-        for kw in bp_optional:
-            if any(matches_kw(p["title"], p["tags"], kw) for p in cart_products_data):
-                completed_opt += 1
-
-        crit_completion = int(completed_crit / len(bp_critical) * 100) if bp_critical else 100
-        important_completion = int(completed_imp / len(bp_important) * 100) if bp_important else 100
-        optional_completion = int(completed_opt / len(bp_optional) * 100) if bp_optional else 100
-
-        earned_points = completed_crit * 20 + completed_imp * 10 + completed_opt * 5
-        available_points = len(bp_critical) * 20 + len(bp_important) * 10 + len(bp_optional) * 5
-
-        readiness_score = int(earned_points / available_points * 100) if available_points > 0 else 100
-        readiness_breakdown = {
-            "critical_completion": crit_completion,
-            "important_completion": important_completion,
-            "optional_completion": optional_completion
-        }
+                all_products_full[pid] = prod_info
+                
+        # Get target capabilities
+        mission_goals = get_mission_goals(data.mission_id)
+        target_capabilities = mission_goals.get("capabilities", {"critical": [], "important": [], "optional": []})
         
-        # Recommendations
-        recommended_products = []
-        for missing in critical_missing + important_missing:
-            subs = self.graph_repo.query_by_pk(f"PRODUCT#{missing}", "SUBSTITUTES_FOR#")
-            for sub in subs:
-                target = sub.get("SK", "").split("#")[-1]
-                if target and target not in recommended_products and target not in cart_set:
-                    meta = self.graph_repo.get_item(f"PRODUCT#{target}", "METADATA") or {}
-                    title = display_title_resolution(target, meta)
-                    if title:
-                        prod_info = dict(meta)
-                        prod_info["title"] = title
-                        prod_info["id"] = target
-                        mismatch, _ = check_mismatch(data.mission_id, prod_info)
-                        if not mismatch:
-                            recommended_products.append(target)
+        all_caps = target_capabilities["critical"] + target_capabilities["important"] + target_capabilities["optional"]
+        all_caps = list(dict.fromkeys(all_caps))
+        
+        cart_product_infos = {pid: all_product_knowledge[pid] for pid in data.cart_products if pid in all_product_knowledge}
+        
+        resolved_capabilities = {}
+        for cap in all_caps:
+            best_score = 0
+            best_pid = None
+            for pid, pk in cart_product_infos.items():
+                pref = evaluate_human_preference(data.mission_id, cap, pk, ["general"])
+                if pref["preference_score"] > 0 and pref["preference_score"] > best_score:
+                    best_score = pref["preference_score"]
+                    best_pid = pid
+            
+            if best_pid:
+                resolved_capabilities[cap] = {
+                    "primary_candidate": {"product_id": best_pid}
+                }
+                
+        readiness = calculate_mission_readiness(data.mission_id, target_capabilities, resolved_capabilities)
+        missing_capabilities = readiness["missing_capabilities"]
+        
+        # Recommendations from gaps
+        recs = generate_recommendations_from_gaps(data.mission_id, missing_capabilities, all_products_full, ["general"])
+        
+        recommended_pids = [r["product_id"] for r in recs if r["product_id"] not in data.cart_products]
+        recommended_pids = list(dict.fromkeys(recommended_pids))
+        
+        missing_crit = [m["capability"] for m in missing_capabilities if m["tier"] == "critical"]
+        missing_imp = [m["capability"] for m in missing_capabilities if m["tier"] == "important"]
+        missing_opt = [m["capability"] for m in missing_capabilities if m["tier"] == "optional"]
         
         return VerificationResponseData(
-            readiness_score=readiness_score,
-            readiness_breakdown=readiness_breakdown,
-            required_items=all_required,
-            missing_items=missing_items,
-            critical_missing=critical_missing,
-            important_missing=important_missing,
-            optional_missing=optional_missing,
-            recommended_products=recommended_products
+            readiness_score=readiness["readiness_score"],
+            readiness_breakdown={"status": readiness["mission_status"]},
+            required_items=[],  
+            missing_items=missing_crit + missing_imp,
+            critical_missing=missing_crit,
+            important_missing=missing_imp,
+            optional_missing=missing_opt, 
+            recommended_products=recommended_pids
         )

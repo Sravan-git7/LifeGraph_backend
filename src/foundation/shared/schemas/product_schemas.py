@@ -9,7 +9,7 @@ class ProductBase(BaseModel):
     category: str
     subcategory: str | None = None
     semanticTags: List[str] | None = None
-    missionHints: List[dict] | None = None
+    missionHints: List[str] | None = None
     embeddingText: str | None = None
 
 class ProductCreate(ProductBase):

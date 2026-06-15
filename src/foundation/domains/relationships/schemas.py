@@ -7,6 +7,12 @@ class RelationshipType(str, Enum):
     COMPATIBLE_WITH = "COMPATIBLE_WITH"
     SUBSTITUTES_FOR = "SUBSTITUTES_FOR"
     PART_OF_MISSION = "PART_OF_MISSION"
+    INTENT_TO = "INTENT_TO"
+    SERVES = "SERVES"
+    USES_PARAMETER = "USES_PARAMETER"
+    OPTIONAL = "OPTIONAL"
+    INDICATES = "INDICATES"
+    CONTAINS = "CONTAINS"
 
 class RelationshipBase(BaseModel):
     source_type: str

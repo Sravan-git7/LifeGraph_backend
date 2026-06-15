@@ -27,8 +27,8 @@ class VerificationAgent(BaseAgent):
         * Apply weighted readiness formula: CRITICAL=70%, IMPORTANT=20%, OPTIONAL=10%.
         * Return enriched response with priority breakdowns.
         """
-        from graph.service import GraphService
-        from domains.carts.repository import CartRepository
+        from foundation.graph.service import GraphService
+        from foundation.domains.carts.repository import CartRepository
         
         graph_service = GraphService()
         cart_repository = CartRepository()
@@ -111,6 +111,6 @@ class VerificationAgent(BaseAgent):
         """Diagnostic helper returning weighted mission requirements from GraphService.
         Used by audit scripts to verify the VerificationAgent consumes V2 data.
         """
-        from graph.service import GraphService
+        from foundation.graph.service import GraphService
         service = GraphService()
         return service.get_mission_requirements_weighted(mission_id)

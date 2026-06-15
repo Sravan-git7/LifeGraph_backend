@@ -1,8 +1,8 @@
 from typing import Any, Dict
 from engines.agents.base_agent import BaseAgent
-from engines.domains.verification.service import VerificationService
-from engines.domains.risk.service import RiskService
-from engines.domains.prevention.service import PreventionService
+from engines.agents.verification_agent import VerificationAgent
+from engines.agents.risk_agent import RiskAgent
+from engines.agents.prevention_agent import PreventionAgent
 from engines.agents.memory_agent import MemoryAgent
 from engines.agents.adaptive_agent import AdaptiveAgent
 from engines.agents.simulator_agent import SimulatorAgent
@@ -11,18 +11,18 @@ from foundation.shared.schemas.engine_schemas import VerificationRequest, RiskRe
 class OrchestratorAgent(BaseAgent):
     def __init__(self):
         super().__init__(name="OrchestratorAgent")
-        self.verification_service = VerificationService()
-        self.risk_service = RiskService()
-        self.prevention_service = PreventionService()
+        self.verification_service = VerificationAgent()
+        self.risk_service = RiskAgent()
+        self.prevention_service = PreventionAgent()
         self.memory_agent = MemoryAgent()
         self.adaptive_agent = AdaptiveAgent()
         self.simulator_agent = SimulatorAgent()
 
-    def execute(self, action: str, payload: Any) -> Any:
-        if action == "run_checkout_workflow":
+    def execute(self, task: str, payload: Any) -> Any:
+        if task == "run_checkout_workflow":
             return self.run_checkout_workflow(payload)
         else:
-            raise ValueError(f"Unknown action {action} for OrchestratorAgent")
+            raise ValueError(f"Unknown action {task} for OrchestratorAgent")
 
     def run_checkout_workflow(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         """
@@ -31,12 +31,12 @@ class OrchestratorAgent(BaseAgent):
         and adaptive planning using V2 graph data.
         """
         user_id = payload.get("user_id", "anonymous")
-        cart_id = payload.get("cart_id")
+        cart_id = payload.get("cart_id") or ""
         mission_id = payload.get("mission_id", "birthday_party")
         context = payload.get("context", {})
         
         # 1. Adapt rules based on user + mission context
-        from graph.service import GraphService
+        from foundation.graph.service import GraphService
         gs = GraphService()
         metadata = gs.get_mission_metadata(mission_id)
         mission_category = metadata.get("category", "") if metadata else ""
@@ -65,13 +65,13 @@ class OrchestratorAgent(BaseAgent):
         risk_res = self.risk_service.analyze(risk_req)
         
         # 4. Prevention check (uses V2 graph dependencies)
-        prevention_req = PreventionRequest(cartId=cart_id)
+        prevention_req = PreventionRequest(cartId=cart_id, missionId=mission_id)
         prevention_res = self.prevention_service.evaluate(prevention_req)
         
         # 5. Outcome simulation (V2 graph-driven)
         cart_products = []
         try:
-            from domains.carts.repository import CartRepository
+            from foundation.domains.carts.repository import CartRepository
             cart_repo = CartRepository()
             cart_items = cart_repo.get_cart_items(cart_id)
             cart_products = [{"product": ci.product_id, "quantity": int(ci.quantity)} for ci in cart_items]

@@ -1,0 +1,1295 @@
+{
+  "monthly grocery refill": {
+    "mission": {
+      "detected_mission": "monthly_grocery_refill",
+      "parameters": {
+        "guest_count": null,
+        "budget": null,
+        "event_date": null,
+        "travel_date": null,
+        "age": null,
+        "family_size": null
+      },
+      "confidence": 0.8045533772735622
+    },
+    "cart": {
+      "estimated_total_cost": 4760.0,
+      "estimated_serving_capacity": 1,
+      "items_count": 14,
+      "mission_coherence_score": 100,
+      "products": [
+        {
+          "product_id": "koko_krunch_nestle_cereal_1kg_choco_flakes_made_with_3_grains_and_no_maida_contains_immuno_nutrients",
+          "title": "KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made with 3 Grains and No Maida | Contains Immuno-Nutrients",
+          "quantity": 2,
+          "estimated_cost": 736.0,
+          "reason": "Capability: bulk_staple | Goal: household replenishment | Why Selected: Selected to is a bulk staple for household stock. strong primary match. | Evidence: trait=flour | Alternatives: Aashirvaad Nature\u2019s Superfoods Gluten Free Flour,  / Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat  | Reason Preferred: Equal score; selected first alphabetically over 'Aashirvaad Nature\u2019s Superfoods Glut'."
+        },
+        {
+          "product_id": "manna_kodo_millet_kodri_natural_grains_1kg_500g_x_2_packs_kodra_varagu_arikelu_hark_varigu_native_low_gi_mille",
+          "title": "Manna Kodo Millet | Kodri | Natural Grains 1kg (500g x 2 Packs) - (Kodra/Varagu/Arikelu/Hark/Varigu) | Native Low GI Mille...",
+          "quantity": 2,
+          "estimated_cost": 358.0,
+          "reason": "Capability: bulk_staple | Goal: household replenishment | Why Selected: Selected to is a bulk staple for household stock. strong primary match. | Evidence: trait=staple | Alternatives: KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made  / Aashirvaad Nature\u2019s Superfoods Gluten Free Flour,  | Reason Preferred: Equal score; selected first alphabetically over 'KOKO KRUNCH NESTLE Cereal 1kg | Cho'."
+        },
+        {
+          "product_id": "more_bengal_gram_dal_roasted_500g_loose",
+          "title": "More Bengal Gram Dal - Roasted, 500g (Loose)",
+          "quantity": 1,
+          "estimated_cost": 99.0,
+          "reason": "Capability: bulk_staple | Goal: household replenishment | Why Selected: Selected to is a bulk staple for household stock. strong primary match. | Evidence: trait=staple | Alternatives: KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made  / Aashirvaad Nature\u2019s Superfoods Gluten Free Flour,  | Reason Preferred: Equal score; selected first alphabetically over 'KOKO KRUNCH NESTLE Cereal 1kg | Cho'."
+        },
+        {
+          "product_id": "more_brown_rice_loose_1_kg",
+          "title": "More Brown Rice Loose 1 Kg",
+          "quantity": 2,
+          "estimated_cost": 340.0,
+          "reason": "Capability: bulk_staple | Goal: household replenishment | Why Selected: Selected to is a bulk staple for household stock. strong primary match. | Evidence: trait=rice | Alternatives: KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made  / Aashirvaad Nature\u2019s Superfoods Gluten Free Flour,  | Reason Preferred: Equal score; selected first alphabetically over 'KOKO KRUNCH NESTLE Cereal 1kg | Cho'."
+        },
+        {
+          "product_id": "fortune_xpert_pro_sugar_conscious_edible_oil_pouch_1_l",
+          "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+          "quantity": 1,
+          "estimated_cost": 167.0,
+          "reason": "Capability: cooking_oil | Goal: household replenishment | Why Selected: Selected to is the essential cooking medium. strong primary match. | Evidence: trait=cooking_oil | Alternatives: LB RAY Cooking Spray Sunflower Oil - Low-Calorie,  / Freedom Refined Sunflower Oil, 1L | Reason Preferred: Equal score; selected first alphabetically over 'LB RAY Cooking Spray Sunflower Oil '."
+        },
+        {
+          "product_id": "aashirvaad_nature_s_superfoods_gluten_free_flour_500g_pack_super_nutritious_flour",
+          "title": "Aashirvaad Nature\u2019s Superfoods Gluten Free Flour, 500g Pack, Super Nutritious Flour",
+          "quantity": 2,
+          "estimated_cost": 198.0,
+          "reason": "Capability: grain_or_flour | Goal: household replenishment | Why Selected: Selected to provides grain staples for daily cooking. strong primary match. | Evidence: trait=flour | Alternatives: Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat  / Nature Fresh Sampoorna Atta, superior MP Atta , 10 | Reason Preferred: Equal score; selected first alphabetically over 'Qonty Defatted Soya Flour | 52% Pro'."
+        },
+        {
+          "product_id": "qonty_defatted_soya_flour_52_protein_1_5_fat_lab_tested_8_gm_protein_per_roti_no_preservatives_gluten_free",
+          "title": "Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat | Lab Tested | 8 gm Protein Per Roti | No Preservatives | Gluten Free | ...",
+          "quantity": 2,
+          "estimated_cost": 604.0,
+          "reason": "Capability: grain_or_flour | Goal: household replenishment | Why Selected: Selected to provides grain staples for daily cooking. strong primary match. | Evidence: trait=flour | Alternatives: Aashirvaad Nature\u2019s Superfoods Gluten Free Flour,  / Nature Fresh Sampoorna Atta, superior MP Atta , 10 | Reason Preferred: Equal score; selected first alphabetically over 'Aashirvaad Nature\u2019s Superfoods Glut'."
+        },
+        {
+          "product_id": "chetran_s_fresh_tofu_250_g_dairy_paneer_alternative_high_protein",
+          "title": "Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein",
+          "quantity": 1,
+          "estimated_cost": 54.0,
+          "reason": "Capability: dairy_or_alternative | Goal: household replenishment | Why Selected: Selected to fulfills dairy_or_alternative. strong primary match. | Evidence: trait=tofu | Alternatives: Alt Co. Oats Milk (1 liter) | Lactose-Free | Prese / LuvIt Cocoa Crush - Dark & Milk Compound Bars | Fr | Reason Preferred: Equal score; selected first alphabetically over 'Alt Co. Oats Milk (1 liter) | Lacto'."
+        },
+        {
+          "product_id": "haldiram_s_delhi_khatta_meetha_400g_40g_extra",
+          "title": "Haldiram's Delhi Khatta Meetha, 400g+40g extra",
+          "quantity": 1,
+          "estimated_cost": 83.0,
+          "reason": "Capability: spice | Goal: household replenishment | Why Selected: Selected to provides essential spices and flavoring. strong primary match. | Evidence: trait=turmeric | Alternatives: Malikaz' The Royale Taste Dry Whole Red Chilli | L / Prizex Natural Organic Poppy Seeds / Khus Khus / P | Reason Preferred: Equal score; selected first alphabetically over 'Malikaz' The Royale Taste Dry Whole'."
+        },
+        {
+          "product_id": "keya_combo_of_garlic_powder_55gm_onion_powder_50gm_pack_2",
+          "title": "Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, Pack 2",
+          "quantity": 1,
+          "estimated_cost": 185.0,
+          "reason": "Capability: condiment | Goal: household replenishment | Why Selected: Selected to provides flavor base for cooking. strong primary match. | Evidence: trait=condiment | Alternatives: Saffola Fittify Himalayan Apple Cider Vinegar with / Dr Trust Organic Raw Unfiltered Apple Cider Vinega | Reason Preferred: Equal score; selected first alphabetically over 'Saffola Fittify Himalayan Apple Cid'."
+        },
+        {
+          "product_id": "finish_dishwasher_powerball_classic_110_tablets",
+          "title": "Finish Dishwasher Powerball Classic - 110 Tablets",
+          "quantity": 1,
+          "estimated_cost": 1239.0,
+          "reason": "Capability: cleaning_supply | Goal: household replenishment | Why Selected: Selected to maintains household hygiene. | Evidence: trait=cleaning_supply | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "colgate_active_salt_toothpaste_germ_fighting_toothpaste_for_healthy_gums_and_teeth_500gm_200g_x_2_and_100g_x_1",
+          "title": "Colgate Active Salt Toothpaste, Germ Fighting Toothpaste for Healthy Gums and Teeth, 500gm (200g X 2 and 100g X 1)",
+          "quantity": 1,
+          "estimated_cost": 257.0,
+          "reason": "Capability: personal_care_product | Goal: household replenishment | Why Selected: Selected to provides personal care essentials. strong primary match. | Evidence: trait=personal_care | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "tata_tea_gold_darjeeling_fine_long_leaf_authentic_darjeeling_tea_black_tea_75g",
+          "title": "Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g",
+          "quantity": 1,
+          "estimated_cost": 119.0,
+          "reason": "Capability: beverage | Goal: household replenishment | Why Selected: Selected to fulfills beverage. strong primary match. | Evidence: trait=beverage | Alternatives: CHAI POINT Instant Tea | Incredibly Authentic | El / Coco Mama Coconut Water Tetrapak, 250 ml | Reason Preferred: Equal score; selected first alphabetically over 'CHAI POINT Instant Tea | Incredibly'."
+        },
+        {
+          "product_id": "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary",
+          "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+          "quantity": 1,
+          "estimated_cost": 321.0,
+          "reason": "Capability: snack | Goal: household replenishment | Why Selected: Selected to fulfills snack. strong primary match. | Evidence: trait=snack | Alternatives: Parle Platina Hide & Seek Black Bourbon Vanilla 30 / Karachi Bakery Fruit Nankatai Biscuit, 400g | Reason Preferred: Equal score; selected first alphabetically over 'Parle Platina Hide & Seek Black Bou'."
+        }
+      ]
+    },
+    "verification": {
+      "readiness_score": 60,
+      "readiness_breakdown": {
+        "status": "PARTIAL"
+      },
+      "required_items": [],
+      "missing_items": [
+        "spice",
+        "condiment",
+        "dairy_or_alternative"
+      ],
+      "critical_missing": [],
+      "important_missing": [
+        "spice",
+        "condiment",
+        "dairy_or_alternative"
+      ],
+      "optional_missing": [
+        "beverage",
+        "snack"
+      ],
+      "recommended_products": [
+        "spice",
+        "condiment",
+        "dairy_or_alternative",
+        "haldiram_s_delhi_khatta_meetha_400g_40g_extra",
+        "malikaz_the_royale_taste_dry_whole_red_chilli_lal_mirch_pouch_100_g_fiery_100_natural_no_additives_easy_to_ad",
+        "prizex_natural_organic_poppy_seeds_khus_khus_posta_dana_250gm",
+        "mother_s_recipe_chana_masala_papad_7_pouch_180_g",
+        "ceres_foods_bengali_mustard_fish_instant_liquid_masala_shipped_fresh_fish_cooking_paste_curry_paste_curry_mix_ceres_f",
+        "catch_chat_masala_sprinkler_100_gms_pack_of_2_200_gms",
+        "wagh_bakri_ginger_instant_tea_premix_140g",
+        "mtr_3_mins_breakfast_magic_masala_upma_pouch_60g",
+        "haldiram_s_nagpur_bhel_puri_150g",
+        "eastern_biriyani_masala_powder_100_g",
+        "shan_nihari_masala_2_pack_2_x_60_g",
+        "amazon_brand_vedaka_poppy_seeds_khus_khus_200g",
+        "aachi_coriander_powder_100g",
+        "supathya_milagai_podi_idli_dosa_powder_chutney_podi_masala_gun_powder_karam_molaga_podi_200g_spice_medium_text",
+        "timios_carrot_and_cumin_sticks_healthy_snack_for_kids_natural_energy_food_product_for_toddlers_party_snack_for_schoo",
+        "keya_combo_of_garlic_powder_55gm_onion_powder_50gm_pack_2",
+        "saffola_fittify_himalayan_apple_cider_vinegar_with_the_mother_of_vinegar_500_ml",
+        "dr_trust_organic_raw_unfiltered_apple_cider_vinegar_with_mother_750_ml_pack_of_2",
+        "kapiva_himalayan_apple_cider_vinegar_with_mother_vinegar_500ml",
+        "plix_the_plant_fix_apple_cider_vinegar_15_effervescent_tablet_with_mother_for_weight_loss_vitamin_b6_b12_pack_of_4",
+        "chetran_s_fresh_tofu_250_g_dairy_paneer_alternative_high_protein",
+        "alt_co_oats_milk_1_liter_lactose_free_preservatives_free_no_added_sugar_soya_free_no_trans_fat_low_calorie",
+        "luvit_cocoa_crush_dark_milk_compound_bars_frosting_chocolate_making_perfect_for_baking_no_preservatives_pack_o",
+        "mamie_yova_french_yogurt_strawberry_90_g",
+        "almarai_feta_cheese_full_cream_7_05_oz_200_g",
+        "prabhat_regular_home_taste_cup_dahi_400_g",
+        "nestle_a_greek_yoghurt_strawberry_90_g",
+        "amul_cheese_sauce_mexican_200_g",
+        "soyfit_soya_paneer_garlic_pepper_200_g",
+        "chetran_s_herbal_tofu_200g_masala_flavor_fresh_paneer_alternative_high_protein",
+        "sam_yang_carbo_cheese_hot_chicken_flavour_raman_cup_noodles_70_grams_2_pack_pack_of_2_imported",
+        "nestle_a_nourish_dahi_400_g",
+        "the_laughing_cow_creamy_cheese_triangles_5_essential_vitamins_mineral_protein_goodness_of_cow_s_milk_24_creamy_ch",
+        "cavin_s_vanilla_milkshake_200_ml",
+        "raw_pressery_lactose_free_skimmed_milk_1_litre",
+        "tata_tea_gold_darjeeling_fine_long_leaf_authentic_darjeeling_tea_black_tea_75g",
+        "boost_chocolate_energy_sports_nutrition_drink_500_g_pet_jar_for_3x_stamina_builds_bone_muscle_strength",
+        "chai_point_instant_tea_incredibly_authentic_elaichi_flavor_10_sachets_elaichi_tea_instant_tea_premix_tea_assam",
+        "coco_mama_coconut_water_tetrapak_250_ml",
+        "wagh_bakri_premium_leaf_tea_poly_pack_500g",
+        "horlicks_health_and_nutrition_drink_500_g_pet_jar_chocolate_flavor",
+        "fresh_honest_awake_filter_coffee_powder_70_30_blend_200g",
+        "paperboat_swing_lush_lychee_juice_with_vitamin_d_600_ml_each_pack_of_6",
+        "horlicks_health_nutrition_drink_chocolate_pouch_500_g",
+        "colombian_brew_3_in_1_cappuccino_caf_latte_instant_coffee_powder_premix_10_sachets_box_pack_of_2",
+        "tata_coffee_gold_100_pure_coffee_original_50g",
+        "bru_instant_with_great_aroma_of_freshly_roasted_coffee_beans_authentic_taste_of_coffee_from_south_indian_plantations_1",
+        "sunbean_beaten_caffe_instant_coffee_paste_250g_jar_rich_creamy_and_frothy_beaten_coffee_make_hot_coffee_cappuccino",
+        "black_reaper_shoreditch_blend_dark_roast_250g_freshly_ground_coffee_beans_powder_strong",
+        "auric_men_s_energy_tea_with_pure_shilajit_resin_for_stamina_endurance_performance_natural_ayurvedic_herbs_taste_of",
+        "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary",
+        "parle_platina_hide_seek_black_bourbon_vanilla_300g",
+        "karachi_bakery_fruit_nankatai_biscuit_400g",
+        "lotus_biscoff_cookies_caramelized_biscuit_cookie_250_gram_non_gmo_project_verified_and_vegan",
+        "ritebite_max_protein_choco_delite_energy_snack_bar_with_oats_almonds_dark_chocolate_480g_pack_of_12",
+        "mr_makhana_roasted_makhana_foxnuts_pudina_party_cream_onion_butter_tomato_pack_of_3x75_gm_gluten_free_msg_f",
+        "lotus_biscoff_cookies_caramelized_biscuit_cookie_2p_x_8_counts_124_gram_non_gmo_project_verified_and_vegan",
+        "act_ii_instant_popcorn_golden_sizzle_60g_pack_of_3",
+        "exotes_popular_almonds_vacuum_pouch_250_g",
+        "hershey_s_chocolate_syrup_200g",
+        "unibic_snack_bar_fruit_nut_360g_pack_of_12_360g",
+        "britannia_vita_marie_gold_biscuits_978g",
+        "amazon_brand_solimo_premium_cashews_250_g",
+        "godrej_yummiez_aloo_tikki_pouch_400_g",
+        "early_foods_dry_fruit_jaggery_cookies_2_x_150_g",
+        "beverage",
+        "snack"
+      ]
+    },
+    "risk": {
+      "risk_score": 28,
+      "risk_level": "MEDIUM",
+      "risks": [
+        {
+          "type": "MISSION_DEPENDENCY_MISSING",
+          "severity": "HIGH",
+          "reason": "2 dependent accessory items are missing from the cart."
+        }
+      ]
+    },
+    "regret_prevention": {
+      "forgotten_items": [
+        "go_desi_popz_with_bits_masala_jamun_50_pcs_fruit_snacks_400_gm",
+        "nescafe_gold_decaf_coffee_200g",
+        "figaro_olive_oil_100ml_bottle",
+        "grb_ghee_pillow_pouch_500ml"
+      ],
+      "impact_score": 45
+    },
+    "simulation": {
+      "current_success": 85,
+      "optimized_success": 96,
+      "improvement": 11,
+      "recommended_additions": [
+        "boost_chocolate_energy_sports_nutrition_drink_500_g_pet_jar_for_3x_stamina_builds_bone_muscle_strength",
+        "lotus_biscoff_cookies_caramelized_biscuit_cookie_250_gram_non_gmo_project_verified_and_vegan",
+        "mr_makhana_roasted_makhana_foxnuts_pudina_party_cream_onion_butter_tomato_pack_of_3x75_gm_gluten_free_msg_f",
+        "act_ii_instant_popcorn_golden_sizzle_60g_pack_of_3",
+        "wagh_bakri_premium_leaf_tea_poly_pack_500g",
+        "figaro_olive_oil_100ml_bottle",
+        "sunbean_beaten_caffe_instant_coffee_paste_250g_jar_rich_creamy_and_frothy_beaten_coffee_make_hot_coffee_cappuccino",
+        "exotes_popular_almonds_vacuum_pouch_250_g",
+        "mtr_3_mins_breakfast_magic_masala_upma_pouch_60g",
+        "britannia_vita_marie_gold_biscuits_978g",
+        "tata_tea_gold_darjeeling_fine_long_leaf_authentic_darjeeling_tea_black_tea_75g",
+        "nescafe_gold_decaf_coffee_200g",
+        "paperboat_swing_lush_lychee_juice_with_vitamin_d_600_ml_each_pack_of_6",
+        "malikaz_the_royale_taste_dry_whole_red_chilli_lal_mirch_pouch_100_g_fiery_100_natural_no_additives_easy_to_ad",
+        "lotus_biscoff_cookies_caramelized_biscuit_cookie_2p_x_8_counts_124_gram_non_gmo_project_verified_and_vegan",
+        "amul_cheese_sauce_mexican_200_g",
+        "keya_combo_of_garlic_powder_55gm_onion_powder_50gm_pack_2",
+        "chetran_s_fresh_tofu_250_g_dairy_paneer_alternative_high_protein",
+        "godrej_yummiez_aloo_tikki_pouch_400_g",
+        "spice",
+        "prabhat_regular_home_taste_cup_dahi_400_g",
+        "bru_instant_with_great_aroma_of_freshly_roasted_coffee_beans_authentic_taste_of_coffee_from_south_indian_plantations_1",
+        "colombian_brew_3_in_1_cappuccino_caf_latte_instant_coffee_powder_premix_10_sachets_box_pack_of_2",
+        "alt_co_oats_milk_1_liter_lactose_free_preservatives_free_no_added_sugar_soya_free_no_trans_fat_low_calorie",
+        "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary",
+        "early_foods_dry_fruit_jaggery_cookies_2_x_150_g",
+        "aachi_coriander_powder_100g",
+        "hershey_s_chocolate_syrup_200g",
+        "condiment",
+        "eastern_biriyani_masala_powder_100_g",
+        "coco_mama_coconut_water_tetrapak_250_ml",
+        "auric_men_s_energy_tea_with_pure_shilajit_resin_for_stamina_endurance_performance_natural_ayurvedic_herbs_taste_of",
+        "nestle_a_greek_yoghurt_strawberry_90_g",
+        "karachi_bakery_fruit_nankatai_biscuit_400g",
+        "cavin_s_vanilla_milkshake_200_ml",
+        "tata_coffee_gold_100_pure_coffee_original_50g",
+        "almarai_feta_cheese_full_cream_7_05_oz_200_g",
+        "grb_ghee_pillow_pouch_500ml",
+        "go_desi_popz_with_bits_masala_jamun_50_pcs_fruit_snacks_400_gm",
+        "saffola_fittify_himalayan_apple_cider_vinegar_with_the_mother_of_vinegar_500_ml",
+        "haldiram_s_delhi_khatta_meetha_400g_40g_extra",
+        "supathya_milagai_podi_idli_dosa_powder_chutney_podi_masala_gun_powder_karam_molaga_podi_200g_spice_medium_text",
+        "luvit_cocoa_crush_dark_milk_compound_bars_frosting_chocolate_making_perfect_for_baking_no_preservatives_pack_o",
+        "chai_point_instant_tea_incredibly_authentic_elaichi_flavor_10_sachets_elaichi_tea_instant_tea_premix_tea_assam",
+        "the_laughing_cow_creamy_cheese_triangles_5_essential_vitamins_mineral_protein_goodness_of_cow_s_milk_24_creamy_ch",
+        "ritebite_max_protein_choco_delite_energy_snack_bar_with_oats_almonds_dark_chocolate_480g_pack_of_12",
+        "sam_yang_carbo_cheese_hot_chicken_flavour_raman_cup_noodles_70_grams_2_pack_pack_of_2_imported",
+        "snack",
+        "horlicks_health_and_nutrition_drink_500_g_pet_jar_chocolate_flavor",
+        "shan_nihari_masala_2_pack_2_x_60_g",
+        "amazon_brand_vedaka_poppy_seeds_khus_khus_200g",
+        "beverage",
+        "plix_the_plant_fix_apple_cider_vinegar_15_effervescent_tablet_with_mother_for_weight_loss_vitamin_b6_b12_pack_of_4",
+        "prizex_natural_organic_poppy_seeds_khus_khus_posta_dana_250gm",
+        "chetran_s_herbal_tofu_200g_masala_flavor_fresh_paneer_alternative_high_protein",
+        "timios_carrot_and_cumin_sticks_healthy_snack_for_kids_natural_energy_food_product_for_toddlers_party_snack_for_schoo",
+        "black_reaper_shoreditch_blend_dark_roast_250g_freshly_ground_coffee_beans_powder_strong",
+        "nestle_a_nourish_dahi_400_g",
+        "ceres_foods_bengali_mustard_fish_instant_liquid_masala_shipped_fresh_fish_cooking_paste_curry_paste_curry_mix_ceres_f",
+        "haldiram_s_nagpur_bhel_puri_150g",
+        "mother_s_recipe_chana_masala_papad_7_pouch_180_g",
+        "parle_platina_hide_seek_black_bourbon_vanilla_300g",
+        "catch_chat_masala_sprinkler_100_gms_pack_of_2_200_gms",
+        "mamie_yova_french_yogurt_strawberry_90_g",
+        "kapiva_himalayan_apple_cider_vinegar_with_mother_vinegar_500ml",
+        "soyfit_soya_paneer_garlic_pepper_200_g",
+        "dr_trust_organic_raw_unfiltered_apple_cider_vinegar_with_mother_750_ml_pack_of_2",
+        "dairy_or_alternative",
+        "raw_pressery_lactose_free_skimmed_milk_1_litre",
+        "fresh_honest_awake_filter_coffee_powder_70_30_blend_200g",
+        "horlicks_health_nutrition_drink_chocolate_pouch_500_g",
+        "unibic_snack_bar_fruit_nut_360g_pack_of_12_360g",
+        "amazon_brand_solimo_premium_cashews_250_g",
+        "wagh_bakri_ginger_instant_tea_premix_140g"
+      ]
+    },
+    "final_recommendation": {
+      "status": "OPTIMIZED",
+      "action": "Proceed to Checkout",
+      "message": "Identified 74 optimizations and 4 forgotten items to improve success probability from 85% to 96%."
+    },
+    "reasoning": [
+      "Mission 'monthly_grocery_refill' detected because the query matched relevant keywords: refill, grocery, shopping, weekly.",
+      "'KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made with 3 Grains and No Maida | Contains Immuno-Nutrients' selected because it is a critical requirement for monthly grocery refill",
+      "'Manna Kodo Millet | Kodri | Natural Grains 1kg (500g x 2 Packs) - (Kodra/Varagu/Arikelu/Hark/Varigu) | Native Low GI Mille...' selected because it is a critical requirement for monthly grocery refill",
+      "'More Bengal Gram Dal - Roasted, 500g (Loose)' selected because it is a critical requirement for monthly grocery refill",
+      "'More Brown Rice Loose 1 Kg' selected because mission requires staple grains",
+      "'Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L' selected because it is a critical cooking medium/ingredient",
+      "'Aashirvaad Nature\u2019s Superfoods Gluten Free Flour, 500g Pack, Super Nutritious Flour' selected because it is a staple flour/atta",
+      "'Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat | Lab Tested | 8 gm Protein Per Roti | No Preservatives | Gluten Free | ...' selected because it is a staple flour/atta",
+      "'Finish Dishwasher Powerball Classic - 110 Tablets' selected because it is a critical requirement for monthly grocery refill",
+      "'Colgate Active Salt Toothpaste, Germ Fighting Toothpaste for Healthy Gums and Teeth, 500gm (200g X 2 and 100g X 1)' selected because it is a critical requirement for monthly grocery refill",
+      "Readiness score is 60% because some critical and important requirements are missing.",
+      "Readiness affected by missing important items: Spice, Condiment, Dairy Or Alternative",
+      "Risk level assessed as MEDIUM (score: 28).",
+      "Risk factor: 2 dependent accessory items are missing from the cart.",
+      "Projected success probability can be improved from 85% to 96% (+11%) by adding recommended optimizations."
+    ],
+    "mission_coherence_score": 100
+  },
+  "weight loss journey": {
+    "mission": {
+      "detected_mission": "weight_loss_journey",
+      "parameters": {
+        "guest_count": null,
+        "budget": null,
+        "event_date": null,
+        "travel_date": null,
+        "age": null,
+        "family_size": null
+      },
+      "confidence": 0.712232184238947
+    },
+    "cart": {
+      "estimated_total_cost": 5720.5,
+      "estimated_serving_capacity": 1,
+      "items_count": 20,
+      "mission_coherence_score": 100,
+      "products": [
+        {
+          "product_id": "sundrop_natural_peanut_butter_creamy_924g_unsweetened_peanut_butter_29_vegan_protein_high_protein_vegan_peanut_but",
+          "title": "Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But...",
+          "quantity": 1,
+          "estimated_cost": 249.0,
+          "reason": "Capability: protein_source | Goal: fat loss | Why Selected: Selected to provides protein for muscle repair and satiety. strong primary match. | Evidence: trait=protein | Alternatives: Chetran's Fresh Tofu, 250 g | Dairy Paneer Alterna / Yogabar Protein Bars Assorted Pack of 6 | 20g Prot | Reason Preferred: Equal score; selected first alphabetically over 'Chetran's Fresh Tofu, 250 g | Dairy'."
+        },
+        {
+          "product_id": "chetran_s_fresh_tofu_250_g_dairy_paneer_alternative_high_protein",
+          "title": "Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein",
+          "quantity": 1,
+          "estimated_cost": 54.0,
+          "reason": "Capability: protein_source | Goal: fat loss | Why Selected: Selected to provides protein for muscle repair and satiety. strong primary match. | Evidence: trait=tofu | Alternatives: Sundrop Natural Peanut Butter | Creamy 924g, Unswe / Yogabar Protein Bars Assorted Pack of 6 | 20g Prot | Reason Preferred: Equal score; selected first alphabetically over 'Sundrop Natural Peanut Butter | Cre'."
+        },
+        {
+          "product_id": "yogabar_protein_bars_assorted_pack_of_6_20g_protein_bar_energy_bars_added_probiotics_whey_20g_protein_10g_fibr",
+          "title": "Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr...",
+          "quantity": 1,
+          "estimated_cost": 599.0,
+          "reason": "Capability: protein_source | Goal: fat loss | Why Selected: Selected to provides protein for muscle repair and satiety. strong primary match. | Evidence: trait=protein_bar | Alternatives: Sundrop Natural Peanut Butter | Creamy 924g, Unswe / Chetran's Fresh Tofu, 250 g | Dairy Paneer Alterna | Reason Preferred: Equal score; selected first alphabetically over 'Sundrop Natural Peanut Butter | Cre'."
+        },
+        {
+          "product_id": "more_bengal_gram_dal_roasted_500g_loose",
+          "title": "More Bengal Gram Dal - Roasted, 500g (Loose)",
+          "quantity": 1,
+          "estimated_cost": 99.0,
+          "reason": "Capability: protein_source | Goal: fat loss | Why Selected: Selected to provides protein for muscle repair and satiety. strong primary match. | Evidence: trait=lentil | Alternatives: Sundrop Natural Peanut Butter | Creamy 924g, Unswe / Chetran's Fresh Tofu, 250 g | Dairy Paneer Alterna | Reason Preferred: Equal score; selected first alphabetically over 'Sundrop Natural Peanut Butter | Cre'."
+        },
+        {
+          "product_id": "true_elements_antioxidant_seeds_mix_250g_seeds_for_eating_diet_snacks_roasted_mix_seeds",
+          "title": "True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds",
+          "quantity": 1,
+          "estimated_cost": 269.0,
+          "reason": "Capability: fiber_source | Goal: fat loss | Why Selected: Selected to provides dietary fiber for digestion and fullness. strong primary match. | Evidence: trait=seeds | Alternatives: SFT Fennel Seeds Big (Saunf) 200 Gm / Birju Mahavir Khubkala Seeds 100 GR - Khoobkala -  | Reason Preferred: Equal score; selected first alphabetically over 'SFT Fennel Seeds Big (Saunf) 200 Gm'."
+        },
+        {
+          "product_id": "the_whole_truth_breakfast_muesli_quinoa_choco_crunch_muesli_320grams_vegan_dairy_free_no_artificial_sweeteners",
+          "title": "The Whole Truth - Breakfast Muesli | Quinoa Choco Crunch Muesli | 320grams | Vegan | Dairy-free | No Artificial Sweeteners...",
+          "quantity": 1,
+          "estimated_cost": 315.0,
+          "reason": "Capability: fiber_source | Goal: fat loss | Why Selected: Selected to provides dietary fiber for digestion and fullness. strong primary match. | Evidence: trait=whole_grain | Alternatives: True Elements Antioxidant Seeds Mix 250g - Seeds f / SFT Fennel Seeds Big (Saunf) 200 Gm | Reason Preferred: Equal score; selected first alphabetically over 'True Elements Antioxidant Seeds Mix'."
+        },
+        {
+          "product_id": "kellogg_s_crunchy_granola_chocolate_almonds_450g_15_almonds_baked_multigrain_golden_wheat_nutritious_oats_crispy",
+          "title": "Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy...",
+          "quantity": 1,
+          "estimated_cost": 343.0,
+          "reason": "Capability: fiber_source | Goal: fat loss | Why Selected: Selected to provides dietary fiber for digestion and fullness. strong primary match. | Evidence: trait=whole_grain | Alternatives: True Elements Antioxidant Seeds Mix 250g - Seeds f / SFT Fennel Seeds Big (Saunf) 200 Gm | Reason Preferred: Equal score; selected first alphabetically over 'True Elements Antioxidant Seeds Mix'."
+        },
+        {
+          "product_id": "ritebite_max_protein_muesli_munchies_choco_crunchy_pack_of_1_240g_10g_protein_5g_fiber_21_fruits_nuts_seeds_7_g",
+          "title": "RiteBite Max Protein Muesli Munchies Choco Crunchy (Pack of 1), 240g (10g Protein, 5g Fiber, 21% Fruits, Nuts & Seeds, 7 G...",
+          "quantity": 1,
+          "estimated_cost": 242.0,
+          "reason": "Capability: oats | Goal: fat loss | Why Selected: Selected to provides fiber-rich complex carbohydrates for breakfast. strong primary match. | Evidence: trait=indirect_match | Alternatives: Tata Soulfull Masala Oats+, Tasty Snack with Mille / JIWA healthy by nature Steel Cut Oats, 1 Kg (Glute | Reason Preferred: Equal score; selected first alphabetically over 'Tata Soulfull Masala Oats+, Tasty S'."
+        },
+        {
+          "product_id": "nestle_a_greek_yoghurt_strawberry_90_g",
+          "title": "Nestle A+ Greek Yoghurt Strawberry, 90 g",
+          "quantity": 1,
+          "estimated_cost": 37.5,
+          "reason": "Capability: lean_protein | Goal: fat loss | Why Selected: Selected to is a lean protein source with minimal fat. strong primary match. | Evidence: trait=greek_yogurt | Alternatives: Tur Dal Loose Selecta 1kg / 24 Mantra Organic Unpolished Bengalgram/Kandi papp | Reason Preferred: Equal score; selected first alphabetically over 'Tur Dal Loose Selecta 1kg'."
+        },
+        {
+          "product_id": "fresh_organic_ginger_100g",
+          "title": "Fresh Organic Ginger, 100g",
+          "quantity": 1,
+          "estimated_cost": 17.0,
+          "reason": "Capability: fresh_produce | Goal: fat loss | Why Selected: Selected to provides vitamins and minerals from fresh vegetables/fruits. strong primary match. | Evidence: trait=fresh_produce | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "sft_fennel_seeds_big_saunf_200_gm",
+          "title": "SFT Fennel Seeds Big (Saunf) 200 Gm",
+          "quantity": 1,
+          "estimated_cost": 161.0,
+          "reason": "Capability: healthy_fat | Goal: fat loss | Why Selected: Selected to provides healthy fats for sustained energy. strong primary match. | Evidence: trait=seeds | Alternatives: Birju Mahavir Khubkala Seeds 100 GR - Khoobkala -  / Amazon Brand - Vedaka Organic Raw Peanut, 1Kg | Reason Preferred: Equal score; selected first alphabetically over 'Birju Mahavir Khubkala Seeds 100 GR'."
+        },
+        {
+          "product_id": "coco_mama_coconut_water_tetrapak_250_ml",
+          "title": "Coco Mama Coconut Water Tetrapak, 250 ml",
+          "quantity": 1,
+          "estimated_cost": 37.0,
+          "reason": "Capability: hydration | Goal: fat loss | Why Selected: Selected to provides essential hydration. strong primary match. | Evidence: trait=coconut_water | Alternatives: Paperboat Swing Lush Lychee Juice with Vitamin D,  / Tropicana Mixed Fruit Juice, 1 Litre | Reason Preferred: Equal score; selected first alphabetically over 'Paperboat Swing Lush Lychee Juice w'."
+        },
+        {
+          "product_id": "tata_soulfull_masala_oats_tasty_snack_with_millets_tomato_twist_500g",
+          "title": "Tata Soulfull Masala Oats+, Tasty Snack with Millets, Tomato Twist, 500g",
+          "quantity": 1,
+          "estimated_cost": 175.0,
+          "reason": "Capability: low_calorie_food | Goal: fat loss | Why Selected: Selected to is low calorie to support fat loss. strong primary match. | Evidence: trait=oats | Alternatives: NUTMART Premium Sunflower Seeds || 1 KG || RS 375 / Malikaz' The Royale Taste Roasted Flax | Alsi Seed | Reason Preferred: Equal score; selected first alphabetically over 'NUTMART Premium Sunflower Seeds || '."
+        },
+        {
+          "product_id": "dry_fruit_hub_kimia_dates_500gms_fresh_kimia_dates_khajur_mazafati_khejur_soft_juicy_khajoor_for_healthy_snacks_pack",
+          "title": "Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ...",
+          "quantity": 1,
+          "estimated_cost": 279.0,
+          "reason": "Capability: healthy_snack | Goal: fat loss | Why Selected: Selected to is a healthy snack for between meals. strong primary match. | Evidence: trait=fruit | Alternatives: Amazon Brand - Vedaka Organic Raw Peanut, 1Kg / Saffola FITTIFY Tasty Peanut Butter | Dark Chocola | Reason Preferred: Equal score; selected first alphabetically over 'Amazon Brand - Vedaka Organic Raw P'."
+        },
+        {
+          "product_id": "mr_makhana_roasted_makhana_foxnuts_pudina_party_cream_onion_butter_tomato_pack_of_3x75_gm_gluten_free_msg_f",
+          "title": "Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F...",
+          "quantity": 1,
+          "estimated_cost": 342.0,
+          "reason": "Capability: healthy_snack | Goal: fat loss | Why Selected: Selected to is a healthy snack for between meals. strong primary match. | Evidence: trait=nuts_specific | Alternatives: Amazon Brand - Vedaka Organic Raw Peanut, 1Kg / Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Date | Reason Preferred: Equal score; selected first alphabetically over 'Amazon Brand - Vedaka Organic Raw P'."
+        },
+        {
+          "product_id": "exotes_popular_almonds_vacuum_pouch_250_g",
+          "title": "Exotes Popular Almonds Vacuum Pouch, 250 g",
+          "quantity": 1,
+          "estimated_cost": 193.0,
+          "reason": "Capability: healthy_snack | Goal: fat loss | Why Selected: Selected to is a healthy snack for between meals. strong primary match. | Evidence: trait=nuts_specific | Alternatives: Amazon Brand - Vedaka Organic Raw Peanut, 1Kg / Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Date | Reason Preferred: Equal score; selected first alphabetically over 'Amazon Brand - Vedaka Organic Raw P'."
+        },
+        {
+          "product_id": "ritebite_max_protein_daily_choco_almond_10g_protein_bars_pack_of_24_protein_blend_fiber_vitamins_minerals_no_prese",
+          "title": "RiteBite Max Protein Daily Choco Almond 10g Protein Bars [Pack of 24] Protein Blend, Fiber, Vitamins & Minerals , No Prese...",
+          "quantity": 1,
+          "estimated_cost": 1394.0,
+          "reason": "Capability: protein_bar | Goal: fat loss | Why Selected: Selected to provides portable, convenient protein. | Evidence: trait=protein_bar | Alternatives: Yogabar Protein Bars Assorted Pack of 6 | 20g Prot | Reason Preferred: Equal score; selected first alphabetically over 'Yogabar Protein Bars Assorted Pack '."
+        },
+        {
+          "product_id": "birju_mahavir_khubkala_seeds_100_gr_khoobkala_sisymbrium_irio_hedge_mustard_seeds",
+          "title": "Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds",
+          "quantity": 1,
+          "estimated_cost": 169.0,
+          "reason": "Capability: nuts_and_seeds | Goal: fat loss | Why Selected: Selected to provides healthy fats, fiber, and micronutrients. strong primary match. | Evidence: trait=seeds | Alternatives: Amazon Brand - Vedaka Organic Raw Peanut, 1Kg / R R AGRO FOODS Chia Seeds 1 KG - Premium Organic C | Reason Preferred: Equal score; selected first alphabetically over 'Amazon Brand - Vedaka Organic Raw P'."
+        },
+        {
+          "product_id": "tgl_co_the_good_life_company_kashmiri_kahwa_green_tea_16_tea_bags_15_tea_bags_with_1_exotic_sample",
+          "title": "TGL Co. The Good Life Company Kashmiri Kahwa Green Tea, 16 Tea Bags (15 Tea Bags with 1 Exotic Sample)",
+          "quantity": 1,
+          "estimated_cost": 247.0,
+          "reason": "Capability: green_tea | Goal: fat loss | Why Selected: Selected to provides antioxidants and metabolism support. strong primary match. | Evidence: trait=green_tea | Alternatives: Typhoo Uplifting Lemon Grass Green Tea Bags (25 Te / Nikunj Premium Green Tea Jar, 250g | Reason Preferred: Equal score; selected first alphabetically over 'Typhoo Uplifting Lemon Grass Green '."
+        },
+        {
+          "product_id": "r_r_agro_foods_chia_seeds_1_kg_premium_organic_chia_seed_healthy_snacks_chia_seeds_for_weight_loss_pack_of_1",
+          "title": "R R AGRO FOODS Chia Seeds 1 KG - Premium Organic Chia Seed | Healthy Snacks | Chia Seeds for Weight Loss Pack of 1",
+          "quantity": 1,
+          "estimated_cost": 499.0,
+          "reason": "Capability: superfood | Goal: fat loss | Why Selected: Selected to fulfills superfood. strong primary match. | Evidence: trait=chia | Alternatives: NUTMART Premium Sunflower Seeds || 1 KG || RS 375 / Malikaz' The Royale Taste Roasted Flax | Alsi Seed | Reason Preferred: Equal score; selected first alphabetically over 'NUTMART Premium Sunflower Seeds || '."
+        }
+      ]
+    },
+    "verification": {
+      "readiness_score": 90,
+      "readiness_breakdown": {
+        "status": "PARTIAL"
+      },
+      "required_items": [],
+      "missing_items": [
+        "fresh_produce"
+      ],
+      "critical_missing": [],
+      "important_missing": [
+        "fresh_produce"
+      ],
+      "optional_missing": [
+        "green_tea"
+      ],
+      "recommended_products": [
+        "fresh_produce",
+        "fresh_organic_ginger_100g",
+        "tgl_co_the_good_life_company_kashmiri_kahwa_green_tea_16_tea_bags_15_tea_bags_with_1_exotic_sample",
+        "typhoo_uplifting_lemon_grass_green_tea_bags_25_tea_bags",
+        "nikunj_premium_green_tea_jar_250g",
+        "fearless_green_tea_original_pure_200g_natural_loose_leaves_non_bitter_assam_tea_silver_tips_exported_worldwid",
+        "te_a_me_purify_green_tea_100_tea_bags_green_tea_bags_100_pcs_green_tea_green_tea_100_tea_bag_pack",
+        "teabox_organic_rose_green_tea_25_teabags_relieves_stress_and_enhances_mood_made_with_100_whole_leaf_natural_rose_pe",
+        "shapen_you_28_days_slim_blend_for_improved_digestion_and_weight_management_2_pack_of_green_tea_and_green_coffee_100g_each",
+        "teabox_organic_turmeric_ginger_tulsi_green_tea_25_teabags_for_immunity_boosting_digestion_and_sore_throat_100_whole",
+        "vahdam_organic_green_tea_bags_15_units_green_tea_for_weight_loss_usda_certified_zero_calories_improves_metabolism",
+        "tgl_co_the_good_life_company_100_natural_immunity_boosting_green_tea_sampler_tea_gift_10_pyramid_tea_bags_of_10_differe",
+        "lipton_honey_lemon_green_tea_bags_25_pieces",
+        "vahdam_organic_lemon_tea_with_ginger_50_units_100_organic_detox_green_tea_bags_green_tea_for_weight_loss_50_pyramid",
+        "organic_india_the_original_tulsi_green_tea_antioxidant_rich_net_wgt_100gm",
+        "tea_culture_of_the_world_kashmiri_kahwa_green_tea_promotes_stress_relief_improves_immunity_cleanse_detox_slim_ski",
+        "dabur_vedic_suraksha_green_tea_builds_immunity_contains_ayurvedic_herbs_like_tulsi_daalchini_shunthi_black_pepper",
+        "green_tea"
+      ]
+    },
+    "risk": {
+      "risk_score": 22,
+      "risk_level": "LOW",
+      "risks": [
+        {
+          "type": "MISSION_DEPENDENCY_MISSING",
+          "severity": "HIGH",
+          "reason": "3 dependent accessory items are missing from the cart."
+        }
+      ]
+    },
+    "regret_prevention": {
+      "forgotten_items": [
+        "capilano_honey_500_g",
+        "nutraj_chironji_nuts_100_g",
+        "sft_sunflower_seeds_1_kg",
+        "grb_ghee_pillow_pouch_500ml",
+        "klf_nirmal_100_pure_coconut_oil_1l_jar"
+      ],
+      "impact_score": 60
+    },
+    "simulation": {
+      "current_success": 95,
+      "optimized_success": 100,
+      "improvement": 5,
+      "recommended_additions": [
+        "vahdam_organic_green_tea_bags_15_units_green_tea_for_weight_loss_usda_certified_zero_calories_improves_metabolism",
+        "tea_culture_of_the_world_kashmiri_kahwa_green_tea_promotes_stress_relief_improves_immunity_cleanse_detox_slim_ski",
+        "teabox_organic_turmeric_ginger_tulsi_green_tea_25_teabags_for_immunity_boosting_digestion_and_sore_throat_100_whole",
+        "organic_india_the_original_tulsi_green_tea_antioxidant_rich_net_wgt_100gm",
+        "klf_nirmal_100_pure_coconut_oil_1l_jar",
+        "nikunj_premium_green_tea_jar_250g",
+        "nutraj_chironji_nuts_100_g",
+        "shapen_you_28_days_slim_blend_for_improved_digestion_and_weight_management_2_pack_of_green_tea_and_green_coffee_100g_each",
+        "tgl_co_the_good_life_company_100_natural_immunity_boosting_green_tea_sampler_tea_gift_10_pyramid_tea_bags_of_10_differe",
+        "capilano_honey_500_g",
+        "vahdam_organic_lemon_tea_with_ginger_50_units_100_organic_detox_green_tea_bags_green_tea_for_weight_loss_50_pyramid",
+        "typhoo_uplifting_lemon_grass_green_tea_bags_25_tea_bags",
+        "green_tea",
+        "tgl_co_the_good_life_company_kashmiri_kahwa_green_tea_16_tea_bags_15_tea_bags_with_1_exotic_sample",
+        "teabox_organic_rose_green_tea_25_teabags_relieves_stress_and_enhances_mood_made_with_100_whole_leaf_natural_rose_pe",
+        "lipton_honey_lemon_green_tea_bags_25_pieces",
+        "grb_ghee_pillow_pouch_500ml",
+        "fresh_produce",
+        "fresh_organic_ginger_100g",
+        "fearless_green_tea_original_pure_200g_natural_loose_leaves_non_bitter_assam_tea_silver_tips_exported_worldwid",
+        "sft_sunflower_seeds_1_kg",
+        "dabur_vedic_suraksha_green_tea_builds_immunity_contains_ayurvedic_herbs_like_tulsi_daalchini_shunthi_black_pepper",
+        "te_a_me_purify_green_tea_100_tea_bags_green_tea_bags_100_pcs_green_tea_green_tea_100_tea_bag_pack"
+      ]
+    },
+    "final_recommendation": {
+      "status": "OPTIMIZED",
+      "action": "Proceed to Checkout",
+      "message": "Identified 23 optimizations and 5 forgotten items to improve success probability from 95% to 100%."
+    },
+    "reasoning": [
+      "Mission 'weight_loss_journey' detected because the query matched relevant keywords: loss, journey, weight.",
+      "'Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But...' selected because it is a key dairy/breakfast component",
+      "'Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein' selected because it is a key dairy/breakfast component",
+      "'Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr...' selected because it is a critical requirement for weight loss journey",
+      "'More Bengal Gram Dal - Roasted, 500g (Loose)' selected because it is a critical requirement for weight loss journey",
+      "'True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds' selected because it is a critical requirement for weight loss journey",
+      "'The Whole Truth - Breakfast Muesli | Quinoa Choco Crunch Muesli | 320grams | Vegan | Dairy-free | No Artificial Sweeteners...' selected because it is a critical requirement for weight loss journey",
+      "'Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy...' selected because it is a critical requirement for weight loss journey",
+      "'Coco Mama Coconut Water Tetrapak, 250 ml' selected because it is a critical requirement for weight loss journey",
+      "'Tata Soulfull Masala Oats+, Tasty Snack with Millets, Tomato Twist, 500g' selected because it is a key flavoring/masala ingredient",
+      "Readiness score is 90% because some critical and important requirements are missing.",
+      "Readiness affected by missing important items: Fresh Produce",
+      "Risk level assessed as LOW (score: 22).",
+      "Risk factor: 3 dependent accessory items are missing from the cart.",
+      "Projected success probability can be improved from 95% to 100% (+5%) by adding recommended optimizations."
+    ],
+    "mission_coherence_score": 100
+  },
+  "birthday party": {
+    "mission": {
+      "detected_mission": "birthday_party",
+      "parameters": {
+        "guest_count": null,
+        "budget": null,
+        "event_date": null,
+        "travel_date": null,
+        "age": null,
+        "family_size": null
+      },
+      "confidence": 0.8686500951393558
+    },
+    "cart": {
+      "estimated_total_cost": 15307.0,
+      "estimated_serving_capacity": 1,
+      "items_count": 14,
+      "mission_coherence_score": 100,
+      "products": [
+        {
+          "product_id": "delight_foods_original_agra_petha_350g_indian_sweets_agra_famous_petha_mithai_kesar_angoori_petha",
+          "title": "Delight Foods Original Agra Petha 350g | Indian Sweets | Agra Famous Petha | Mithai (Kesar Angoori Petha)",
+          "quantity": 1,
+          "estimated_cost": 186.0,
+          "reason": "Capability: cake | Goal: celebration | Why Selected: Selected to is the centerpiece celebration item. strong primary match. | Evidence: trait=indirect_match | Alternatives: Cadbury Dairy Milk Chocolate Home Treats Pack, 126 / The Whole Truth Dark Chocolate - Hazelnut | Pack o | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Chocolate Home T'."
+        },
+        {
+          "product_id": "too_yumm_multigrain_chips_dahi_papdi_chaat_54g",
+          "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+          "quantity": 10,
+          "estimated_cost": 190.0,
+          "reason": "Capability: party_snack | Goal: celebration | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=chips | Alternatives: Desire Popcorn Seasonings Combo (Cheese,Tomato & M / Nutty Yogi Ragi Chips | Healthy and tasty | Crunch | Reason Preferred: Equal score; selected first alphabetically over 'Desire Popcorn Seasonings Combo (Ch'."
+        },
+        {
+          "product_id": "desire_popcorn_seasonings_combo_cheese_tomato_mexican_100_gram_each",
+          "title": "Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each",
+          "quantity": 4,
+          "estimated_cost": 1396.0,
+          "reason": "Capability: party_snack | Goal: celebration | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=popcorn | Alternatives: Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g / Nutty Yogi Ragi Chips | Healthy and tasty | Crunch | Reason Preferred: Equal score; selected first alphabetically over 'Too Yumm! Multigrain Chips, Dahi Pa'."
+        },
+        {
+          "product_id": "lay_s_gourmet_kettle_chips_55g_thai_sweet_chilli_flavour_premium_slow_cooked_potato_chips_chips_and_snacks",
+          "title": "Lay\u2019s Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks",
+          "quantity": 10,
+          "estimated_cost": 280.0,
+          "reason": "Capability: party_snack | Goal: celebration | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=chips | Alternatives: Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g / Desire Popcorn Seasonings Combo (Cheese,Tomato & M | Reason Preferred: Equal score; selected first alphabetically over 'Too Yumm! Multigrain Chips, Dahi Pa'."
+        },
+        {
+          "product_id": "nutty_yogi_ragi_chips_healthy_and_tasty_crunchy_100gm_pack_of_2",
+          "title": "Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2)",
+          "quantity": 5,
+          "estimated_cost": 875.0,
+          "reason": "Capability: savory_snack | Goal: celebration | Why Selected: Selected to satisfies savory snacking requirements. strong primary match. | Evidence: trait=chips | Alternatives: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin / Orion Turtle Chips Party snack - Hot Lime 130g (Pa | Reason Preferred: Equal score; selected first alphabetically over '4700BC Gourmet Popcorn, Belgian Cho'."
+        },
+        {
+          "product_id": "4700bc_gourmet_popcorn_belgian_choco_caramel_tin_150g",
+          "title": "4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g",
+          "quantity": 3,
+          "estimated_cost": 540.0,
+          "reason": "Capability: savory_snack | Goal: celebration | Why Selected: Selected to satisfies savory snacking requirements. strong primary match. | Evidence: trait=popcorn | Alternatives: Nutty Yogi Ragi Chips | Healthy and tasty | Crunch / Orion Turtle Chips Party snack - Hot Lime 130g (Pa | Reason Preferred: Equal score; selected first alphabetically over 'Nutty Yogi Ragi Chips | Healthy and'."
+        },
+        {
+          "product_id": "thums_up_soft_drink_pet_bottle_1_25_l",
+          "title": "Thums Up Soft Drink PET Bottle, 1.25 L",
+          "quantity": 3,
+          "estimated_cost": 192.0,
+          "reason": "Capability: party_beverage | Goal: celebration | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=soft_drink | Alternatives: Shunya Fizz Lime & Lemon & Classic Cola Combo | Su / Tropicana Mixed Fruit Juice, 1 Litre | Reason Preferred: Slightly higher relevance (100 vs 99). 'Shunya Fizz Lime & Lemon & Classic ' is a secondary option."
+        },
+        {
+          "product_id": "tropicana_mixed_fruit_juice_1_litre",
+          "title": "Tropicana Mixed Fruit Juice, 1 Litre",
+          "quantity": 3,
+          "estimated_cost": 405.0,
+          "reason": "Capability: party_beverage | Goal: celebration | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=juice | Alternatives: Thums Up Soft Drink PET Bottle, 1.25 L / Shunya Fizz Lime & Lemon & Classic Cola Combo | Su | Reason Preferred: 'Thums Up Soft Drink PET Bottle, 1.2' considered but [GOLD] class='fruit_juice' in CAPABILITY_CLASSES['party_beverage'] drove selection."
+        },
+        {
+          "product_id": "manna_istrong_chocolate_flavoured_multi_grain_energy_drink_200g_pack_of_2_clinically_proven_to_tackle_anemia_in_90_d",
+          "title": "Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D...",
+          "quantity": 10,
+          "estimated_cost": 1890.0,
+          "reason": "Capability: party_beverage | Goal: celebration | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=energy_drink | Alternatives: Thums Up Soft Drink PET Bottle, 1.25 L / Shunya Fizz Lime & Lemon & Classic Cola Combo | Su | Reason Preferred: 'Thums Up Soft Drink PET Bottle, 1.2' considered but [GOLD] class='energy_drink' in CAPABILITY_CLASSES['party_beverage'] drove selection."
+        },
+        {
+          "product_id": "the_whole_truth_dark_chocolate_hazelnut_pack_of_2_x80g_no_added_sugar_sweetened_only_with_dates_47_cocoa_38_d",
+          "title": "The Whole Truth Dark Chocolate - Hazelnut | Pack of 2 x80g | No Added Sugar | Sweetened Only with Dates | 47% Cocoa, 38% D...",
+          "quantity": 1,
+          "estimated_cost": 473.0,
+          "reason": "Capability: dessert | Goal: celebration | Why Selected: Selected to satisfies the sweet course requirement. strong primary match. | Evidence: trait=dessert | Alternatives: Cadbury Dairy Milk Bites Hazelnut, 40 g / Happy Jars Chocolate Hazelnut Spread, 265g | Real  | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Bites Hazelnut, '."
+        },
+        {
+          "product_id": "cadbury_dairy_milk_chocolate_home_treats_pack_126g",
+          "title": "Cadbury Dairy Milk Chocolate Home Treats Pack, 126g",
+          "quantity": 10,
+          "estimated_cost": 1240.0,
+          "reason": "Capability: sweet_snack | Goal: celebration | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=chocolate_bar | Alternatives: Organic Purify Orange Candy | Narangee Candy | Nar / The Whole Truth Dark Chocolate - Hazelnut | Pack o | Reason Preferred: Equal score; selected first alphabetically over 'Organic Purify Orange Candy | Naran'."
+        },
+        {
+          "product_id": "organic_purify_orange_candy_narangee_candy_narangee_toffee_santratoffee_vegetarian_orange_flavoured_toffee_pack",
+          "title": "Organic Purify Orange Candy | Narangee Candy | Narangee Toffee | SantraToffee | Vegetarian | Orange Flavoured Toffee (Pack...",
+          "quantity": 10,
+          "estimated_cost": 1650.0,
+          "reason": "Capability: sweet_snack | Goal: celebration | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=candy | Alternatives: Cadbury Dairy Milk Chocolate Home Treats Pack, 126 / The Whole Truth Dark Chocolate - Hazelnut | Pack o | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Chocolate Home T'."
+        },
+        {
+          "product_id": "bake_king_cake_gel_300gm_cake_sponge_improver_useful_when_making_eggless_cakes_emulsifier_and_stabilizer_mix",
+          "title": "BAKE KING Cake Gel 300gm, Cake Sponge Improver, Useful When Making Eggless Cakes, Emulsifier and Stabilizer Mix",
+          "quantity": 10,
+          "estimated_cost": 2350.0,
+          "reason": "Capability: sweet_snack | Goal: celebration | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=sweet_snack | Alternatives: Cadbury Dairy Milk Chocolate Home Treats Pack, 126 / Organic Purify Orange Candy | Narangee Candy | Nar | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Chocolate Home T'."
+        },
+        {
+          "product_id": "hot_wheels_5_car_pack_of_1_64_scale_vehicles_gift_for_collectors_kids_ages_3_yrs_up_color_design_may_vary",
+          "title": "Hot Wheels 5-Car Pack of 1:64 Scale Vehicles, Gift for Collectors & Kids Ages 3 Yrs & Up - Color & Design may vary",
+          "quantity": 10,
+          "estimated_cost": 3640.0,
+          "reason": "Capability: return_gift | Goal: celebration | Why Selected: Selected to fulfills return_gift. strong primary match. | Evidence: trait=gift | Alternatives: Cadbury Celebrations Premium Selections Chocolate  / Kaameri Bazaar Happy Birthday to You Gift for Moth | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Celebrations Premium Select'."
+        }
+      ]
+    },
+    "verification": {
+      "readiness_score": 62,
+      "readiness_breakdown": {
+        "status": "FAILED"
+      },
+      "required_items": [],
+      "missing_items": [
+        "cake",
+        "disposable_tableware"
+      ],
+      "critical_missing": [
+        "cake"
+      ],
+      "important_missing": [
+        "disposable_tableware"
+      ],
+      "optional_missing": [
+        "candle",
+        "decoration",
+        "ice_cream",
+        "return_gift"
+      ],
+      "recommended_products": [
+        "cake",
+        "disposable_tableware",
+        "hot_wheels_5_car_pack_of_1_64_scale_vehicles_gift_for_collectors_kids_ages_3_yrs_up_color_design_may_vary",
+        "cadbury_celebrations_premium_selections_chocolate_gift_pack_assorted_2_x_217_8_g",
+        "kaameri_bazaar_happy_birthday_to_you_gift_for_mother_birthday_gift_gift_for_brother_combo_pack_12_x_12_cushion_co",
+        "cadbury_silk_valentines_potli_gift_pack_343_g",
+        "lindt_lindor_assorted_truffles_200g_pack_of_1_ideal_gift_for_cristmas_new_year",
+        "candle",
+        "decoration",
+        "ice_cream",
+        "return_gift"
+      ]
+    },
+    "risk": {
+      "risk_score": 37,
+      "risk_level": "MEDIUM",
+      "risks": [
+        {
+          "type": "MISSING_CRITICAL_ITEM",
+          "severity": "MEDIUM",
+          "reason": "Missing 1 critical items required for the mission."
+        },
+        {
+          "type": "LOW_SUBSTITUTION_COVERAGE",
+          "severity": "MEDIUM",
+          "reason": "1 missing critical items have no known substitutes in the graph."
+        },
+        {
+          "type": "MISSION_DEPENDENCY_MISSING",
+          "severity": "HIGH",
+          "reason": "2 dependent accessory items are missing from the cart."
+        }
+      ]
+    },
+    "regret_prevention": {
+      "forgotten_items": [
+        "amul_chocomini_chocolate_250_g",
+        "dry_fruit_hub_sprinkles_choco_chips_combo_450gms_sprinkles_for_cake_decoration_125gm_tutty_fruity_100gm_dark_choco_chip",
+        "hershey_s_chocolate_syrup_200g"
+      ],
+      "impact_score": 45
+    },
+    "simulation": {
+      "current_success": 80,
+      "optimized_success": 95,
+      "improvement": 15,
+      "recommended_additions": [
+        "cadbury_silk_valentines_potli_gift_pack_343_g",
+        "ice_cream",
+        "candle",
+        "disposable_tableware",
+        "dry_fruit_hub_sprinkles_choco_chips_combo_450gms_sprinkles_for_cake_decoration_125gm_tutty_fruity_100gm_dark_choco_chip",
+        "cadbury_celebrations_premium_selections_chocolate_gift_pack_assorted_2_x_217_8_g",
+        "hot_wheels_5_car_pack_of_1_64_scale_vehicles_gift_for_collectors_kids_ages_3_yrs_up_color_design_may_vary",
+        "decoration",
+        "amul_chocomini_chocolate_250_g",
+        "hershey_s_chocolate_syrup_200g",
+        "kaameri_bazaar_happy_birthday_to_you_gift_for_mother_birthday_gift_gift_for_brother_combo_pack_12_x_12_cushion_co",
+        "lindt_lindor_assorted_truffles_200g_pack_of_1_ideal_gift_for_cristmas_new_year",
+        "cake",
+        "return_gift"
+      ]
+    },
+    "final_recommendation": {
+      "status": "OPTIMIZED",
+      "action": "Proceed to Checkout",
+      "message": "Identified 14 optimizations and 3 forgotten items to improve success probability from 80% to 95%."
+    },
+    "reasoning": [
+      "Mission 'birthday_party' detected because the query matched relevant keywords: party, birthday, celebration, gathering.",
+      "'Delight Foods Original Agra Petha 350g | Indian Sweets | Agra Famous Petha | Mithai (Kesar Angoori Petha)' selected because it is a critical requirement for birthday party",
+      "'Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g' selected because it is a critical requirement for birthday party",
+      "'Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each' selected because it is a key dairy/breakfast component",
+      "'Lay\u2019s Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks' selected because it is a critical requirement for birthday party",
+      "'Thums Up Soft Drink PET Bottle, 1.25 L' selected because it is a required beverage/energizer",
+      "'Tropicana Mixed Fruit Juice, 1 Litre' selected because it is a critical requirement for birthday party",
+      "'Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D...' selected because it is a required beverage/energizer",
+      "Readiness score is 62% because some critical and important requirements are missing.",
+      "Readiness reduced due to missing critical items: Cake",
+      "Readiness affected by missing important items: Disposable Tableware",
+      "Risk level assessed as MEDIUM (score: 37).",
+      "Risk factor: Missing 1 critical items required for the mission.",
+      "Risk factor: 1 missing critical items have no known substitutes in the graph.",
+      "Risk factor: 2 dependent accessory items are missing from the cart.",
+      "Projected success probability can be improved from 80% to 95% (+15%) by adding recommended optimizations."
+    ],
+    "mission_coherence_score": 100
+  },
+  "house party": {
+    "mission": {
+      "detected_mission": "house_party",
+      "parameters": {
+        "guest_count": null,
+        "budget": null,
+        "event_date": null,
+        "travel_date": null,
+        "age": null,
+        "family_size": null
+      },
+      "confidence": 0.686328838095849
+    },
+    "cart": {
+      "estimated_total_cost": 15174.0,
+      "estimated_serving_capacity": 1,
+      "items_count": 13,
+      "mission_coherence_score": 100,
+      "products": [
+        {
+          "product_id": "too_yumm_multigrain_chips_dahi_papdi_chaat_54g",
+          "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+          "quantity": 14,
+          "estimated_cost": 266.0,
+          "reason": "Capability: party_snack | Goal: entertaining guests | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=chips | Alternatives: Desire Popcorn Seasonings Combo (Cheese,Tomato & M / Nutty Yogi Ragi Chips | Healthy and tasty | Crunch | Reason Preferred: Equal score; selected first alphabetically over 'Desire Popcorn Seasonings Combo (Ch'."
+        },
+        {
+          "product_id": "desire_popcorn_seasonings_combo_cheese_tomato_mexican_100_gram_each",
+          "title": "Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each",
+          "quantity": 6,
+          "estimated_cost": 2094.0,
+          "reason": "Capability: party_snack | Goal: entertaining guests | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=popcorn | Alternatives: Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g / Nutty Yogi Ragi Chips | Healthy and tasty | Crunch | Reason Preferred: Equal score; selected first alphabetically over 'Too Yumm! Multigrain Chips, Dahi Pa'."
+        },
+        {
+          "product_id": "lay_s_gourmet_kettle_chips_55g_thai_sweet_chilli_flavour_premium_slow_cooked_potato_chips_chips_and_snacks",
+          "title": "Lay\u2019s Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks",
+          "quantity": 14,
+          "estimated_cost": 392.0,
+          "reason": "Capability: party_snack | Goal: entertaining guests | Why Selected: Selected to provides savory snacking for guests. strong primary match. | Evidence: trait=chips | Alternatives: Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g / Desire Popcorn Seasonings Combo (Cheese,Tomato & M | Reason Preferred: Equal score; selected first alphabetically over 'Too Yumm! Multigrain Chips, Dahi Pa'."
+        },
+        {
+          "product_id": "nutty_yogi_ragi_chips_healthy_and_tasty_crunchy_100gm_pack_of_2",
+          "title": "Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2)",
+          "quantity": 8,
+          "estimated_cost": 1400.0,
+          "reason": "Capability: savory_snack | Goal: entertaining guests | Why Selected: Selected to satisfies savory snacking requirements. strong primary match. | Evidence: trait=chips | Alternatives: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin / Orion Turtle Chips Party snack - Hot Lime 130g (Pa | Reason Preferred: Equal score; selected first alphabetically over '4700BC Gourmet Popcorn, Belgian Cho'."
+        },
+        {
+          "product_id": "4700bc_gourmet_popcorn_belgian_choco_caramel_tin_150g",
+          "title": "4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g",
+          "quantity": 4,
+          "estimated_cost": 720.0,
+          "reason": "Capability: savory_snack | Goal: entertaining guests | Why Selected: Selected to satisfies savory snacking requirements. strong primary match. | Evidence: trait=popcorn | Alternatives: Nutty Yogi Ragi Chips | Healthy and tasty | Crunch / Orion Turtle Chips Party snack - Hot Lime 130g (Pa | Reason Preferred: Equal score; selected first alphabetically over 'Nutty Yogi Ragi Chips | Healthy and'."
+        },
+        {
+          "product_id": "delight_foods_original_agra_petha_350g_indian_sweets_agra_famous_petha_mithai_kesar_angoori_petha",
+          "title": "Delight Foods Original Agra Petha 350g | Indian Sweets | Agra Famous Petha | Mithai (Kesar Angoori Petha)",
+          "quantity": 1,
+          "estimated_cost": 186.0,
+          "reason": "Capability: sweet_snack | Goal: entertaining guests | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=indian_sweet | Alternatives: Cadbury Dairy Milk Chocolate Home Treats Pack, 126 / Organic Purify Orange Candy | Narangee Candy | Nar | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Chocolate Home T'."
+        },
+        {
+          "product_id": "cadbury_dairy_milk_chocolate_home_treats_pack_126g",
+          "title": "Cadbury Dairy Milk Chocolate Home Treats Pack, 126g",
+          "quantity": 15,
+          "estimated_cost": 1860.0,
+          "reason": "Capability: sweet_snack | Goal: entertaining guests | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=chocolate_bar | Alternatives: Delight Foods Original Agra Petha 350g | Indian Sw / Organic Purify Orange Candy | Narangee Candy | Nar | Reason Preferred: Equal score; selected first alphabetically over 'Delight Foods Original Agra Petha 3'."
+        },
+        {
+          "product_id": "organic_purify_orange_candy_narangee_candy_narangee_toffee_santratoffee_vegetarian_orange_flavoured_toffee_pack",
+          "title": "Organic Purify Orange Candy | Narangee Candy | Narangee Toffee | SantraToffee | Vegetarian | Orange Flavoured Toffee (Pack...",
+          "quantity": 15,
+          "estimated_cost": 2475.0,
+          "reason": "Capability: sweet_snack | Goal: entertaining guests | Why Selected: Selected to satisfies the sweet snack requirement. strong primary match. | Evidence: trait=candy | Alternatives: Delight Foods Original Agra Petha 350g | Indian Sw / Cadbury Dairy Milk Chocolate Home Treats Pack, 126 | Reason Preferred: Equal score; selected first alphabetically over 'Delight Foods Original Agra Petha 3'."
+        },
+        {
+          "product_id": "thums_up_soft_drink_pet_bottle_1_25_l",
+          "title": "Thums Up Soft Drink PET Bottle, 1.25 L",
+          "quantity": 5,
+          "estimated_cost": 320.0,
+          "reason": "Capability: party_beverage | Goal: entertaining guests | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=soft_drink | Alternatives: Shunya Fizz Lime & Lemon & Classic Cola Combo | Su / Paperboat Swing Lush Lychee Juice with Vitamin D,  | Reason Preferred: Slightly higher relevance (100 vs 99). 'Shunya Fizz Lime & Lemon & Classic ' is a secondary option."
+        },
+        {
+          "product_id": "paperboat_swing_lush_lychee_juice_with_vitamin_d_600_ml_each_pack_of_6",
+          "title": "Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6",
+          "quantity": 7,
+          "estimated_cost": 1631.0,
+          "reason": "Capability: party_beverage | Goal: entertaining guests | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=juice | Alternatives: Thums Up Soft Drink PET Bottle, 1.25 L / Shunya Fizz Lime & Lemon & Classic Cola Combo | Su | Reason Preferred: 'Thums Up Soft Drink PET Bottle, 1.2' considered but [GOLD] class='fruit_juice' in CAPABILITY_CLASSES['party_beverage'] drove selection."
+        },
+        {
+          "product_id": "manna_istrong_chocolate_flavoured_multi_grain_energy_drink_200g_pack_of_2_clinically_proven_to_tackle_anemia_in_90_d",
+          "title": "Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D...",
+          "quantity": 15,
+          "estimated_cost": 2835.0,
+          "reason": "Capability: party_beverage | Goal: entertaining guests | Why Selected: Selected to provides drinks for guests. strong primary match. | Evidence: trait=energy_drink | Alternatives: Thums Up Soft Drink PET Bottle, 1.25 L / Shunya Fizz Lime & Lemon & Classic Cola Combo | Su | Reason Preferred: 'Thums Up Soft Drink PET Bottle, 1.2' considered but [GOLD] class='energy_drink' in CAPABILITY_CLASSES['party_beverage'] drove selection."
+        },
+        {
+          "product_id": "haldiram_s_nagpur_bhujia_sev_200g",
+          "title": "Haldiram's Nagpur Bhujia Sev, 200g",
+          "quantity": 1,
+          "estimated_cost": 49.0,
+          "reason": "Capability: finger_food | Goal: entertaining guests | Why Selected: Selected to fulfills finger_food. identified via 'namkeen' tag. qualified match. | Evidence: trait=namkeen | Alternatives: Orion Turtle Chips Party snack - Hot Lime 130g (Pa / TAGZ Popped Potato Chips | Not Fried, Not Baked -  | Reason Preferred: 'Orion Turtle Chips Party snack - Ho' considered but [T2] Matches 'finger_food' via 'namkeen' drove selection."
+        },
+        {
+          "product_id": "the_whole_truth_dark_chocolate_hazelnut_pack_of_2_x80g_no_added_sugar_sweetened_only_with_dates_47_cocoa_38_d",
+          "title": "The Whole Truth Dark Chocolate - Hazelnut | Pack of 2 x80g | No Added Sugar | Sweetened Only with Dates | 47% Cocoa, 38% D...",
+          "quantity": 2,
+          "estimated_cost": 946.0,
+          "reason": "Capability: dessert | Goal: entertaining guests | Why Selected: Selected to satisfies the sweet course requirement. strong primary match. | Evidence: trait=dessert | Alternatives: Cadbury Dairy Milk Bites Hazelnut, 40 g / Happy Jars Chocolate Hazelnut Spread, 265g | Real  | Reason Preferred: Equal score; selected first alphabetically over 'Cadbury Dairy Milk Bites Hazelnut, '."
+        }
+      ]
+    },
+    "verification": {
+      "readiness_score": 63,
+      "readiness_breakdown": {
+        "status": "PARTIAL"
+      },
+      "required_items": [],
+      "missing_items": [
+        "sweet_snack",
+        "disposable_tableware"
+      ],
+      "critical_missing": [],
+      "important_missing": [
+        "sweet_snack",
+        "disposable_tableware"
+      ],
+      "optional_missing": [
+        "dessert",
+        "dip"
+      ],
+      "recommended_products": [
+        "sweet_snack",
+        "disposable_tableware",
+        "dry_fruit_hub_sprinkles_choco_chips_combo_450gms_sprinkles_for_cake_decoration_125gm_tutty_fruity_100gm_dark_choco_chip",
+        "delight_foods_original_agra_petha_350g_indian_sweets_agra_famous_petha_mithai_kesar_angoori_petha",
+        "cadbury_dairy_milk_chocolate_home_treats_pack_126g",
+        "organic_purify_orange_candy_narangee_candy_narangee_toffee_santratoffee_vegetarian_orange_flavoured_toffee_pack",
+        "the_whole_truth_dark_chocolate_hazelnut_pack_of_2_x80g_no_added_sugar_sweetened_only_with_dates_47_cocoa_38_d",
+        "cadbury_dairy_milk_bites_hazelnut_40_g",
+        "happy_jars_chocolate_hazelnut_spread_265g_real_dark_chocolate_pure_hazelnuts_40_less_sugar_no_added_palm_oil_n",
+        "go_desi_desi_twistz_imli_twist_candy_from_the_makers_of_imli_pop_imli_candy_khatti_meethi_imli_250gm",
+        "cadbury_dairy_milk_silk_bubbly_chocolate_bar_pack_of_6_x_50g",
+        "go_desi_spicy_lemon_chaat_desi_chaat_dried_fruits_fruit_snack_dehydrated_fruit_candy_pack_of_10",
+        "bake_king_cake_gel_300gm_cake_sponge_improver_useful_when_making_eggless_cakes_emulsifier_and_stabilizer_mix",
+        "dulal_chandra_bhar_s_palm_candy_organic_palm_candy_made_in_natural_traditional_method_1_kg",
+        "go_desi_popz_kaccha_aam_100_pieces_aam_candy_fruit_snacks_sour_candies_lollipop_raw_mango_candy",
+        "haldiram_s_kesar_gujia_desi_ghee_bag_400_g",
+        "la_malove_puffee_toffee_marshmallows_twisted_shape_160g",
+        "haldiram_s_kesar_gujiya_400_g_x_1_box_made_with_100_desi_ghee",
+        "cadbury_dairy_milk_silk_chocolate_bar_250g_pack_of_2_x_250g",
+        "gits_open_eat_rasgulla_tin_16_pieces_per_can_mouth_watering_indian_mithai_1kg",
+        "lindt_excellence_caramel_sea_salt_touch_chocolate_bar_100_grams_pack_of_2",
+        "galaxy_fusions_silky_smooth_dark_chocolate_pack_made_with_70_cocoa_luxuriously_smooth_deliciously_intense_chocolate",
+        "ferrero_rocher_premium_milk_chocolate_300g_24_pieces",
+        "dessert",
+        "dip"
+      ]
+    },
+    "risk": {
+      "risk_score": 38,
+      "risk_level": "MEDIUM",
+      "risks": [
+        {
+          "type": "MISSION_DEPENDENCY_MISSING",
+          "severity": "HIGH",
+          "reason": "4 dependent accessory items are missing from the cart."
+        }
+      ]
+    },
+    "regret_prevention": {
+      "forgotten_items": [
+        "gits_instant_rabdi_dessert_mix_100g",
+        "hershey_s_chocolate_syrup_200g",
+        "nesquik_chocolate_drink_300_g"
+      ],
+      "impact_score": 45
+    },
+    "simulation": {
+      "current_success": 90,
+      "optimized_success": 97,
+      "improvement": 7,
+      "recommended_additions": [
+        "sweet_snack",
+        "haldiram_s_kesar_gujiya_400_g_x_1_box_made_with_100_desi_ghee",
+        "ferrero_rocher_premium_milk_chocolate_300g_24_pieces",
+        "gits_open_eat_rasgulla_tin_16_pieces_per_can_mouth_watering_indian_mithai_1kg",
+        "bake_king_cake_gel_300gm_cake_sponge_improver_useful_when_making_eggless_cakes_emulsifier_and_stabilizer_mix",
+        "disposable_tableware",
+        "gits_instant_rabdi_dessert_mix_100g",
+        "cadbury_dairy_milk_chocolate_home_treats_pack_126g",
+        "cadbury_dairy_milk_silk_bubbly_chocolate_bar_pack_of_6_x_50g",
+        "hershey_s_chocolate_syrup_200g",
+        "cadbury_dairy_milk_silk_chocolate_bar_250g_pack_of_2_x_250g",
+        "go_desi_popz_kaccha_aam_100_pieces_aam_candy_fruit_snacks_sour_candies_lollipop_raw_mango_candy",
+        "go_desi_spicy_lemon_chaat_desi_chaat_dried_fruits_fruit_snack_dehydrated_fruit_candy_pack_of_10",
+        "dip",
+        "la_malove_puffee_toffee_marshmallows_twisted_shape_160g",
+        "lindt_excellence_caramel_sea_salt_touch_chocolate_bar_100_grams_pack_of_2",
+        "go_desi_desi_twistz_imli_twist_candy_from_the_makers_of_imli_pop_imli_candy_khatti_meethi_imli_250gm",
+        "dessert",
+        "the_whole_truth_dark_chocolate_hazelnut_pack_of_2_x80g_no_added_sugar_sweetened_only_with_dates_47_cocoa_38_d",
+        "nesquik_chocolate_drink_300_g",
+        "delight_foods_original_agra_petha_350g_indian_sweets_agra_famous_petha_mithai_kesar_angoori_petha",
+        "happy_jars_chocolate_hazelnut_spread_265g_real_dark_chocolate_pure_hazelnuts_40_less_sugar_no_added_palm_oil_n",
+        "dry_fruit_hub_sprinkles_choco_chips_combo_450gms_sprinkles_for_cake_decoration_125gm_tutty_fruity_100gm_dark_choco_chip",
+        "organic_purify_orange_candy_narangee_candy_narangee_toffee_santratoffee_vegetarian_orange_flavoured_toffee_pack",
+        "haldiram_s_kesar_gujia_desi_ghee_bag_400_g",
+        "dulal_chandra_bhar_s_palm_candy_organic_palm_candy_made_in_natural_traditional_method_1_kg",
+        "galaxy_fusions_silky_smooth_dark_chocolate_pack_made_with_70_cocoa_luxuriously_smooth_deliciously_intense_chocolate",
+        "cadbury_dairy_milk_bites_hazelnut_40_g"
+      ]
+    },
+    "final_recommendation": {
+      "status": "OPTIMIZED",
+      "action": "Proceed to Checkout",
+      "message": "Identified 28 optimizations and 3 forgotten items to improve success probability from 90% to 97%."
+    },
+    "reasoning": [
+      "Mission 'house_party' detected because the query matched relevant keywords: party, house.",
+      "'Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g' selected because it is a critical requirement for house party",
+      "'Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each' selected because it is a key dairy/breakfast component",
+      "'Lay\u2019s Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks' selected because it is a critical requirement for house party",
+      "'Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2)' selected because it is a critical requirement for house party",
+      "'4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g' selected because it is a critical requirement for house party",
+      "'Thums Up Soft Drink PET Bottle, 1.25 L' selected because it is a required beverage/energizer",
+      "'Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D...' selected because it is a required beverage/energizer",
+      "Readiness score is 63% because some critical and important requirements are missing.",
+      "Readiness affected by missing important items: Sweet Snack, Disposable Tableware",
+      "Risk level assessed as MEDIUM (score: 38).",
+      "Risk factor: 4 dependent accessory items are missing from the cart.",
+      "Projected success probability can be improved from 90% to 97% (+7%) by adding recommended optimizations."
+    ],
+    "mission_coherence_score": 100
+  },
+  "chicken biryani": {
+    "mission": {
+      "detected_mission": "chicken_biryani",
+      "parameters": {
+        "guest_count": null,
+        "budget": null,
+        "event_date": null,
+        "travel_date": null,
+        "age": null,
+        "family_size": null
+      },
+      "confidence": 0.9147061099971596
+    },
+    "cart": {
+      "estimated_total_cost": 1664.0,
+      "estimated_serving_capacity": 1,
+      "items_count": 9,
+      "mission_coherence_score": 0,
+      "products": [
+        {
+          "product_id": "daawat_pulav_long_grains_fluffy_basmati_for_finest_pulav_1_kg",
+          "title": "Daawat Pulav, Long Grains, Fluffy Basmati for finest Pulav, 1 Kg",
+          "quantity": 1,
+          "estimated_cost": 138.0,
+          "reason": "Capability: basmati_rice | Goal: authentic recipe completion | Why Selected: Selected to is the essential long-grain rice for authentic biryani. strong primary match. | Evidence: trait=basmati_rice | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "fortune_xpert_pro_sugar_conscious_edible_oil_pouch_1_l",
+          "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+          "quantity": 1,
+          "estimated_cost": 167.0,
+          "reason": "Capability: cooking_oil | Goal: authentic recipe completion | Why Selected: Selected to is the essential cooking medium. strong primary match. | Evidence: trait=cooking_oil | Alternatives: LB RAY Cooking Spray Sunflower Oil - Low-Calorie,  / Freedom Refined Sunflower Oil, 1L | Reason Preferred: Equal score; selected first alphabetically over 'LB RAY Cooking Spray Sunflower Oil '."
+        },
+        {
+          "product_id": "brij_gwala_desi_cow_ghee_made_traditionally_from_curd_pure_cow_ghee_for_better_digestion_and_immunity_1ltr_tetrapack",
+          "title": "Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack",
+          "quantity": 1,
+          "estimated_cost": 450.0,
+          "reason": "Capability: ghee | Goal: authentic recipe completion | Why Selected: Selected to adds richness and authentic flavor to biryani. strong primary match. | Evidence: trait=ghee | Alternatives: GRB Ghee Pillow Pouch, 500ml / Himalayan Natives Organic Bilona Cow Ghee | 100% N | Reason Preferred: Equal score; selected first alphabetically over 'GRB Ghee Pillow Pouch, 500ml'."
+        },
+        {
+          "product_id": "maggi_magic_cubes_chicken_masala_40g_ready_masala_for_rice_dishes_biryani_curries_more",
+          "title": "MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More",
+          "quantity": 1,
+          "estimated_cost": 35.0,
+          "reason": "Capability: biryani_masala | Goal: authentic recipe completion | Why Selected: Selected to provides the authentic spice blend for biryani. strong primary match. | Evidence: trait=biryani_masala | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "fresh_organic_ginger_100g",
+          "title": "Fresh Organic Ginger, 100g",
+          "quantity": 1,
+          "estimated_cost": 17.0,
+          "reason": "Capability: ginger_garlic_paste | Goal: authentic recipe completion | Why Selected: Selected to provides the essential aromatic base. strong primary match. | Evidence: trait=ginger | Alternatives: Veeba Garlic Mayonnaise, 250g | Reason Preferred: Equal score; selected first alphabetically over 'Veeba Garlic Mayonnaise, 250g'."
+        },
+        {
+          "product_id": "aachi_coriander_powder_100g",
+          "title": "Aachi Coriander Powder, 100g",
+          "quantity": 1,
+          "estimated_cost": 119.0,
+          "reason": "Capability: coriander | Goal: authentic recipe completion | Why Selected: Selected to provides fresh herb garnish. strong primary match. | Evidence: trait=indirect_match | Alternatives: None | Reason Preferred: No alternatives found for this capability in the catalog."
+        },
+        {
+          "product_id": "prabhat_regular_home_taste_cup_dahi_400_g",
+          "title": "Prabhat Regular Home Taste Cup Dahi, 400 g",
+          "quantity": 1,
+          "estimated_cost": 40.0,
+          "reason": "Capability: yogurt | Goal: authentic recipe completion | Why Selected: Selected to tenderizes the chicken and adds creaminess. strong primary match. | Evidence: trait=curd | Alternatives: Nestle A+ Nourish Dahi, 400 g | Reason Preferred: Equal score; selected first alphabetically over 'Nestle A+ Nourish Dahi, 400 g'."
+        },
+        {
+          "product_id": "theforresto_pure_kashmiri_saffron_kesar_1gm_natural_and_finest_a_grade_pack_of_1",
+          "title": "TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural and Finest A++ Grade , Pack of 1",
+          "quantity": 1,
+          "estimated_cost": 399.0,
+          "reason": "Capability: saffron | Goal: authentic recipe completion | Why Selected: Selected to provides authentic color and premium aroma. strong primary match. | Evidence: trait=saffron | Alternatives: House of Saffron 1 gram Pure Kashmir Mogra Kesar | / The Tea Heaven | Tea Gift - Kashmiri Kahwa| 100 Gr | Reason Preferred: Equal score; selected first alphabetically over 'House of Saffron 1 gram Pure Kashmi'."
+        },
+        {
+          "product_id": "amazon_brand_solimo_premium_cashews_250_g",
+          "title": "Amazon Brand - Solimo Premium Cashews, 250 g",
+          "quantity": 1,
+          "estimated_cost": 299.0,
+          "reason": "Capability: cashew | Goal: authentic recipe completion | Why Selected: Selected to provides richness and texture as garnish. strong primary match. | Evidence: trait=cashew | Alternatives: Happilo Premium International Healthy Nutmix 350g  / BOLA Jumbo Sized Cashew Nuts, 500 Grams (W180) | Reason Preferred: Slightly higher relevance (90 vs 87). 'Happilo Premium International Healt' is a secondary option."
+        }
+      ]
+    },
+    "verification": {
+      "readiness_score": 48,
+      "readiness_breakdown": {
+        "status": "PARTIAL"
+      },
+      "required_items": [],
+      "missing_items": [
+        "chicken",
+        "onion",
+        "tomato",
+        "ginger_garlic_paste",
+        "yogurt",
+        "mint",
+        "coriander"
+      ],
+      "critical_missing": [
+        "chicken"
+      ],
+      "important_missing": [
+        "onion",
+        "tomato",
+        "ginger_garlic_paste",
+        "yogurt",
+        "mint",
+        "coriander"
+      ],
+      "optional_missing": [
+        "saffron",
+        "cashew"
+      ],
+      "recommended_products": [
+        "chicken",
+        "onion",
+        "tomato",
+        "ginger_garlic_paste",
+        "yogurt",
+        "mint",
+        "coriander",
+        "fresh_organic_ginger_100g",
+        "veeba_garlic_mayonnaise_250g",
+        "prabhat_regular_home_taste_cup_dahi_400_g",
+        "nestle_a_nourish_dahi_400_g",
+        "aachi_coriander_powder_100g",
+        "theforresto_pure_kashmiri_saffron_kesar_1gm_natural_and_finest_a_grade_pack_of_1",
+        "house_of_saffron_1_gram_pure_kashmir_mogra_kesar_premium_original_saffron_for_pregnant_women_milk_biryani_cooking_sk",
+        "the_tea_heaven_tea_gift_kashmiri_kahwa_100_grams_tea_gift_pack_blended_with_saffron_almonds_spices_100_natural",
+        "amazon_brand_solimo_premium_cashews_250_g",
+        "happilo_premium_international_healthy_nutmix_350g_value_pack_almonds_black_raisins_cashewnuts_cranberries_green_rais",
+        "bola_jumbo_sized_cashew_nuts_500_grams_w180",
+        "saffron",
+        "cashew"
+      ]
+    },
+    "risk": {
+      "risk_score": 30,
+      "risk_level": "MEDIUM",
+      "risks": [
+        {
+          "type": "MISSING_CRITICAL_ITEM",
+          "severity": "MEDIUM",
+          "reason": "Missing 1 critical items required for the mission."
+        },
+        {
+          "type": "INSUFFICIENT_QUANTITY",
+          "severity": "MEDIUM",
+          "reason": "Cart readiness is low (48%), indicating insufficient mission coverage."
+        },
+        {
+          "type": "LOW_SUBSTITUTION_COVERAGE",
+          "severity": "MEDIUM",
+          "reason": "1 missing critical items have no known substitutes in the graph."
+        }
+      ]
+    },
+    "regret_prevention": {
+      "forgotten_items": [
+        "nature_purify_dry_fruits_festival_gift_pack_1_kg_almond_cashew_raisins_apricot_250g_each",
+        "theforresto_pure_kashmiri_saffron_kesar_1gm_natural_and_finest_a_grade_pack_of_1",
+        "unibic_sugar_free_cashew_75g"
+      ],
+      "impact_score": 15
+    },
+    "simulation": {
+      "current_success": 5,
+      "optimized_success": 45,
+      "improvement": 40,
+      "recommended_additions": [
+        "saffron",
+        "coriander",
+        "house_of_saffron_1_gram_pure_kashmir_mogra_kesar_premium_original_saffron_for_pregnant_women_milk_biryani_cooking_sk",
+        "cashew",
+        "veeba_garlic_mayonnaise_250g",
+        "happilo_premium_international_healthy_nutmix_350g_value_pack_almonds_black_raisins_cashewnuts_cranberries_green_rais",
+        "prabhat_regular_home_taste_cup_dahi_400_g",
+        "unibic_sugar_free_cashew_75g",
+        "aachi_coriander_powder_100g",
+        "nature_purify_dry_fruits_festival_gift_pack_1_kg_almond_cashew_raisins_apricot_250g_each",
+        "fresh_organic_ginger_100g",
+        "the_tea_heaven_tea_gift_kashmiri_kahwa_100_grams_tea_gift_pack_blended_with_saffron_almonds_spices_100_natural",
+        "onion",
+        "nestle_a_nourish_dahi_400_g",
+        "yogurt",
+        "bola_jumbo_sized_cashew_nuts_500_grams_w180",
+        "ginger_garlic_paste",
+        "amazon_brand_solimo_premium_cashews_250_g",
+        "mint",
+        "chicken",
+        "tomato",
+        "theforresto_pure_kashmiri_saffron_kesar_1gm_natural_and_finest_a_grade_pack_of_1"
+      ]
+    },
+    "final_recommendation": {
+      "status": "OPTIMIZED",
+      "action": "Review Cart",
+      "message": "Identified 22 optimizations and 3 forgotten items to improve success probability from 5% to 45%."
+    },
+    "reasoning": [
+      "Mission 'chicken_biryani' detected because the query matched relevant keywords: biryani, chicken, cooking, meal.",
+      "'Daawat Pulav, Long Grains, Fluffy Basmati for finest Pulav, 1 Kg' selected because it is a critical requirement for chicken biryani",
+      "'Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L' selected because it is a critical cooking medium/ingredient",
+      "'Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack' selected because it is a critical cooking medium/ingredient",
+      "'MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More' selected because mission requires staple grains",
+      "Readiness score is 48% because some critical and important requirements are missing.",
+      "Readiness reduced due to missing critical items: Chicken",
+      "Readiness affected by missing important items: Onion, Tomato, Ginger Garlic Paste",
+      "Risk level assessed as MEDIUM (score: 30).",
+      "Risk factor: Missing 1 critical items required for the mission.",
+      "Risk factor: Cart readiness is low (48%), indicating insufficient mission coverage.",
+      "Risk factor: 1 missing critical items have no known substitutes in the graph.",
+      "Projected success probability can be improved from 5% to 45% (+40%) by adding recommended optimizations."
+    ],
+    "mission_coherence_score": 0
+  }
+}

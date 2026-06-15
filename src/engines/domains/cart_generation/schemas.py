@@ -4,6 +4,7 @@ from typing import List, Dict, Any, Optional
 class CartGenerationRequest(BaseModel):
     mission_id: str
     parameters: Dict[str, Any]
+    request_text: Optional[str] = ""
 
 class CartProduct(BaseModel):
     product_id: str

@@ -31,8 +31,8 @@ class RiskAgent(BaseAgent):
         
         Overall risk = weighted average: completion(40%) + quantity(25%) + compatibility(15%) + timing(10%) + budget(10%)
         """
-        from graph.service import GraphService
-        from domains.carts.repository import CartRepository
+        from foundation.graph.service import GraphService
+        from foundation.domains.carts.repository import CartRepository
 
         graph_service = GraphService()
 

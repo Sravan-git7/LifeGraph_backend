@@ -12,6 +12,9 @@ class RelationshipType(str, Enum):
     PART_OF_MISSION = "PART_OF_MISSION"
     INTENT_TO = "INTENT_TO"
     SERVES = "SERVES"
+    USES_PARAMETER = "USES_PARAMETER"
+    INDICATES = "INDICATES"
+    CONTAINS = "CONTAINS"
 
 class RelationshipBase(BaseModel):
     source_type: str

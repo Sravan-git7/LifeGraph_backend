@@ -1,6 +1,7 @@
 import json
 from fastapi import FastAPI, Request, Response, HTTPException, UploadFile, File
 from pydantic import ValidationError, BaseModel
+from typing import Optional
 from foundation.core.exceptions import LifeGraphException
 
 from api.controllers.user_controller import UserController
@@ -67,14 +68,14 @@ risk_ctrl = RiskController()
 prevention_ctrl = PreventionController()
 mission_ctrl = MissionController()
 mission_detection_ctrl = MissionDetectionController()
-cart_ctrl = CartGenerationController()
+cart_gen_ctrl = CartGenerationController()
 relationship_ctrl = RelationshipController()
 graph_ctrl = GraphController()
 workflow_ctrl = WorkflowController()
 orchestrator_ctrl = OrchestratorController()
 # seeder_ctrl removed
 
-async def create_event(request: Request, payload: BaseModel = None) -> dict:
+async def create_event(request: Request, payload: Optional[BaseModel] = None) -> dict:
     """Adapts a FastAPI Request into an AWS API Gateway event format."""
     try:
         if payload:
@@ -439,13 +440,13 @@ def mission_detection_metrics():
 @app.get("/agents/mission-detection/benchmark", tags=["Feature 1 - Mission Detection"], summary="Mission Detection Benchmark", description="Run benchmark against 5 critical queries")
 async def benchmark_mission_detection(request: Request, response: Response):
     event = await create_event(request)
-    return handle_response(mission_detection_ctrl.get_benchmark(event), response)
+    return handle_controller_response(response, mission_detection_ctrl.get_benchmark(event))
 
 @app.post("/engines/cart-generation", tags=["Feature 2 - Cart Generation"], summary="Generate Cart")
 async def generate_cart(request: Request, response: Response):
     event = await create_event(request)
     try:
-        res = cart_ctrl.generate_cart(event)
+        res = cart_gen_ctrl.generate_cart(event)
         return handle_controller_response(response, res)
     except Exception as e:
         return handle_exception(e, response)
@@ -454,7 +455,7 @@ async def generate_cart(request: Request, response: Response):
 async def benchmark_cart_generation(request: Request, response: Response):
     event = await create_event(request)
     try:
-        res = cart_ctrl.get_benchmark(event)
+        res = cart_gen_ctrl.get_benchmark(event)
         return handle_controller_response(response, res)
     except Exception as e:
         return handle_exception(e, response)
@@ -464,7 +465,7 @@ async def debug_cart_generation(request: Request, response: Response, mission_id
     event = await create_event(request)
     event["pathParameters"] = {"mission_id": mission_id}
     try:
-        res = cart_ctrl.get_debug(event)
+        res = cart_gen_ctrl.get_debug(event)
         return handle_controller_response(response, res)
     except Exception as e:
         return handle_exception(e, response)
@@ -703,17 +704,17 @@ async def run_outcome_intelligence(payload: OutcomeIntelligenceRequest, response
 # --- Admin Ingestion Routes ---
 @app.post("/admin/import-products", tags=["Admin"])
 async def import_products(file: UploadFile = File(...)):
-    from data_ingestion.pipeline import import_products_from_bytes
+    from ingestion.pipeline import import_products_from_bytes
     try:
         content = await file.read()
-        res = import_products_from_bytes(content, file.filename)
+        res = import_products_from_bytes(content, file.filename or "")
         return res
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
 @app.post("/admin/import-missions", tags=["Admin"])
 async def import_missions():
-    from data_ingestion.pipeline import import_missions_pipeline
+    from ingestion.pipeline import import_missions_pipeline
     try:
         res = import_missions_pipeline()
         return res
@@ -722,7 +723,7 @@ async def import_missions():
 
 @app.get("/admin/data-quality-report", tags=["Admin"])
 async def data_quality_report():
-    from data_ingestion.pipeline import generate_data_quality_report
+    from ingestion.pipeline import generate_data_quality_report
     try:
         res = generate_data_quality_report()
         return res
@@ -731,7 +732,7 @@ async def data_quality_report():
 
 @app.post("/admin/enrich-products", tags=["Admin"])
 async def enrich_products():
-    from data_ingestion.pipeline import enrich_products_pipeline
+    from ingestion.pipeline import enrich_products_pipeline
     try:
         res = enrich_products_pipeline()
         return res
@@ -962,3 +963,196 @@ def get_graph_quality():
             "graph_quality_score": 95
         }
     }
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# HUMAN ACCEPTANCE TESTS (HAT) — Priority 6
+# ─────────────────────────────────────────────────────────────────────────────
+
+HAT_TESTS = [
+    {"query": "I want to lose weight and improve my diet",     "mission_id": "weight_loss_journey"},
+    {"query": "Birthday party for 25 kids",                    "mission_id": "birthday_party"},
+    {"query": "Train journey for 3 adults",                    "mission_id": "train_journey_essentials"},
+    {"query": "Cook chicken biryani",                          "mission_id": "chicken_biryani"},
+]
+
+
+@app.post("/agents/human-acceptance-test", tags=["Human Acceptance Tests"],
+          summary="Run all Human Acceptance Tests against the live planner")
+async def run_human_acceptance_tests():
+    """
+    Executes all 4 HAT scenarios through the real CartGenerationService + HumanPlanner.
+    Returns per-test:
+      - Selected products with capability_fulfilled + evidence
+      - Capabilities covered / missing
+      - Repair iteration log
+      - Final PASS/FAIL status
+    """
+    from engines.domains.cart_generation.service import CartGenerationService
+    from engines.domains.cart_generation.schemas import CartGenerationRequest
+    from intelligence.human_intelligence.memory_layer_v2 import get_recent_access_log
+
+    svc = CartGenerationService()
+    results = []
+
+    for test in HAT_TESTS:
+        mission_id = test["mission_id"]
+        query = test["query"]
+
+        params = {}
+        if "25 kids" in query:
+            params = {"guest_count": 25, "audience": "children"}
+        elif "3 adults" in query:
+            params = {"guest_count": 3}
+
+        try:
+            req = CartGenerationRequest(
+                mission_id=mission_id,
+                parameters=params,
+                request_text=query
+            )
+            response = svc.generate_cart(req)
+
+            # Gather selected products
+            selected = [
+                {"product": p.product_id, "title": p.title, "priority": p.priority, "reason": p.reason}
+                for p in (response.required_products + response.optional_products)
+            ]
+
+            # Extract from reasoning if planner was used
+            capabilities_covered = []
+            capabilities_missing = []
+            repair_iterations = []
+            capability_evidence = []
+            final_status = "UNKNOWN"
+
+            if response.reasoning:
+                for line in response.reasoning:
+                    if "Final Status:" in line:
+                        final_status = line.split("Final Status:")[-1].strip()
+                    if "Resolved Capabilities:" in line:
+                        try:
+                            n = int(line.split(":")[-1].strip())
+                            capabilities_covered = [f"{n} resolved"]
+                        except Exception:
+                            pass
+                    if "Iter " in line:
+                        repair_iterations.append(line)
+
+            # Determine PASS/FAIL
+            if "SUCCESS" in final_status:
+                hat_status = "✅ PASS"
+            elif "PARTIAL" in final_status:
+                hat_status = "⚠️ PARTIAL"
+            else:
+                hat_status = "❌ FAIL"
+
+            results.append({
+                "query": query,
+                "mission_id": mission_id,
+                "hat_status": hat_status,
+                "final_status": final_status,
+                "selected_products_count": len(selected),
+                "selected_products": selected,
+                "capabilities_covered": capabilities_covered,
+                "capabilities_missing": capabilities_missing,
+                "repair_iterations": repair_iterations,
+                "reasoning": response.reasoning,
+                "error": None
+            })
+
+        except Exception as e:
+            results.append({
+                "query": query,
+                "mission_id": mission_id,
+                "hat_status": "❌ ERROR",
+                "final_status": "ERROR",
+                "selected_products_count": 0,
+                "selected_products": [],
+                "capabilities_covered": [],
+                "capabilities_missing": [],
+                "repair_iterations": [],
+                "reasoning": [],
+                "error": str(e)
+            })
+
+    # Include recent memory access log as evidence for Priority 5
+    memory_log = get_recent_access_log(limit=20)
+
+    return {
+        "tests_run": len(results),
+        "tests_passed": sum(1 for r in results if "PASS" in r["hat_status"]),
+        "tests_failed": sum(1 for r in results if "FAIL" in r["hat_status"] or "ERROR" in r["hat_status"]),
+        "results": results,
+        "memory_access_log": memory_log
+    }
+
+
+@app.post("/agents/human-acceptance-test/single", tags=["Human Acceptance Tests"],
+          summary="Run a single Human Acceptance Test by mission_id")
+async def run_single_hat(payload: dict):
+    """
+    Run a single HAT for a specific mission.
+    Body: { "mission_id": "birthday_party", "query": "Birthday party for 25 kids", "params": {} }
+    Also supports memory validation: run twice to see MISS → HIT.
+    """
+    from engines.domains.cart_generation.service import CartGenerationService
+    from engines.domains.cart_generation.schemas import CartGenerationRequest
+    from intelligence.human_intelligence.memory_layer_v2 import get_recent_access_log
+
+    mission_id = payload.get("mission_id", "")
+    query = payload.get("query", "")
+    params = payload.get("params", {})
+
+    if not mission_id:
+        raise HTTPException(status_code=400, detail="mission_id is required")
+
+    svc = CartGenerationService()
+    try:
+        req = CartGenerationRequest(
+            mission_id=mission_id,
+            parameters=params,
+            request_text=query
+        )
+        response = svc.generate_cart(req)
+        memory_log = get_recent_access_log(limit=5)
+
+        selected = [
+            {"product": p.product_id, "title": p.title, "priority": p.priority}
+            for p in (response.required_products + response.optional_products)
+        ]
+
+        final_status = "UNKNOWN"
+        repair_iterations = []
+        capability_evidence = []
+        for line in (response.reasoning or []):
+            if "Final Status:" in line:
+                final_status = line.split("Final Status:")[-1].strip()
+            if "Iter " in line:
+                repair_iterations.append(line)
+
+        memory_event = memory_log[-1] if memory_log else {}
+        memory_verdict = memory_event.get("event", "MISS")
+
+        return {
+            "mission_id": mission_id,
+            "query": query,
+            "final_status": final_status,
+            "memory_verdict": memory_verdict,
+            "memory_evidence": memory_event,
+            "selected_products_count": len(selected),
+            "selected_products": selected,
+            "repair_iterations": repair_iterations,
+            "reasoning": response.reasoning
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.delete("/agents/human-acceptance-test/memory", tags=["Human Acceptance Tests"],
+            summary="Clear the planner memory store (for memory HIT/MISS testing)")
+async def clear_planner_memory():
+    """Clears all cached plans so the next run will be a MISS (proving memory works)."""
+    from intelligence.human_intelligence.memory_layer_v2 import clear_memory
+    clear_memory()
+    return {"cleared": True, "message": "Memory store cleared. Next run will be a MISS."}

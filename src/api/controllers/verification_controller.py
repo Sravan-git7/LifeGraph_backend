@@ -1,10 +1,10 @@
 import json
-from engines.domains.verification.service import VerificationService
+from engines.agents.verification_agent import VerificationAgent
 from foundation.shared.schemas.engine_schemas import VerificationRequest
 
 class VerificationController:
     def __init__(self):
-        self.service = VerificationService()
+        self.service = VerificationAgent()
 
     def verify(self, event: dict) -> dict:
         body = json.loads(event.get('body', '{}'))

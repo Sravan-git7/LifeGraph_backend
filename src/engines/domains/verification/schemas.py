@@ -7,7 +7,7 @@ class VerificationRequest(BaseModel):
 
 class VerificationResponseData(BaseModel):
     readiness_score: int
-    readiness_breakdown: Dict[str, int]
+    readiness_breakdown: Dict[str, Any]
     required_items: List[str]
     missing_items: List[str]
     critical_missing: List[str]

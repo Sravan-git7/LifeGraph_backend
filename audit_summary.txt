@@ -1,0 +1,571 @@
+============================================================
+MISSION: weight_loss_journey
+============================================================
+  Capability: protein_source
+    Winner: 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 100)
+    Top 3 Candidates:
+      1. 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 100)
+      2. 24 Mantra Organic Unpolished Urad Dal White Whole/Minapa Pappu - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pesti... (Score: 100)
+      3. Amazon Brand - Vedaka Organic Black Chana 1kg (Score: 100)
+  Capability: fiber_source
+    Winner: Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+    Top 3 Candidates:
+      1. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+      2. Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds (Score: 100)
+      3. Dried Treats Premium Seeds (Musk Melon Seeds (kharbooj), 200g) (Score: 100)
+  Capability: hydration
+    Winner: Coco Mama Coconut Water Tetrapak, 250 ml (Score: 90)
+    Top 3 Candidates:
+      1. Coco Mama Coconut Water Tetrapak, 250 ml (Score: 90)
+      2. MOGU MOGU Multi Flavour Mix Fruit Juice with 25% NATA De Coco | Energy Booster Drink | Full of Natural Fruit Fibres | No A... (Score: 90)
+      3. Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6 (Score: 90)
+  Capability: low_calorie_food
+    Winner: Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+    Top 3 Candidates:
+      1. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+      2. Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds (Score: 100)
+      3. Dried Treats Premium Seeds (Musk Melon Seeds (kharbooj), 200g) (Score: 100)
+  Capability: lean_protein
+    Winner: 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 100)
+    Top 3 Candidates:
+      1. 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 100)
+      2. 24 Mantra Organic Unpolished Urad Dal White Whole/Minapa Pappu - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pesti... (Score: 100)
+      3. Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein (Score: 100)
+  Capability: oats
+    Winner: JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 100)
+    Top 3 Candidates:
+      1. JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 100)
+      2. Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy... (Score: 100)
+      3. Namo Organics - Rolled Oats 1 Kg - Gluten Free Oats | 100% Whole Grain | Breakfast Cereal | Diet Food (Score: 100)
+  Capability: fresh_produce
+    Winner: Fresh Organic Ginger, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 90)
+  Capability: healthy_fat
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      2. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 100)
+      3. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+  Capability: green_tea
+    Winner: DABUR Vedic Suraksha Green Tea | Builds Immunity |Contains Ayurvedic Herbs Like Tulsi , Daalchini , Shunthi , Black Pepper... (Score: 90)
+    Top 3 Candidates:
+      1. DABUR Vedic Suraksha Green Tea | Builds Immunity |Contains Ayurvedic Herbs Like Tulsi , Daalchini , Shunthi , Black Pepper... (Score: 90)
+      2. Fearless Green Tea Original & Pure | 200g | Natural Loose Leaves | Non Bitter Assam Tea | Silver Tips | Exported Worldwid... (Score: 90)
+      3. Lipton Honey Lemon Green Tea Bags, 25 Pieces (Score: 90)
+  Capability: healthy_snack
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      2. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 100)
+      3. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 100)
+  Capability: protein_bar
+    Winner: Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr... (Score: 100)
+    Top 3 Candidates:
+      1. Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr... (Score: 100)
+      2. RiteBite Max Protein Daily Choco Almond 10g Protein Bars [Pack of 24] Protein Blend, Fiber, Vitamins & Minerals , No Prese... (Score: 50)
+  Capability: superfood
+    Winner: Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+    Top 3 Candidates:
+      1. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+      2. Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds (Score: 100)
+      3. Dried Treats Premium Seeds (Musk Melon Seeds (kharbooj), 200g) (Score: 100)
+  Capability: nuts_and_seeds
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      2. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 100)
+      3. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+
+============================================================
+MISSION: healthy_lifestyle_start
+============================================================
+  Capability: healthy_food
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      2. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+      3. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 100)
+  Capability: fresh_produce
+    Winner: Fresh Organic Ginger, 100g (Score: 100)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 100)
+  Capability: whole_grain
+    Winner: Eat Millet Multi Millet IDLI RAVA Pack of 2 (Score: 100)
+    Top 3 Candidates:
+      1. Eat Millet Multi Millet IDLI RAVA Pack of 2 (Score: 100)
+      2. JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 100)
+      3. KWALITY Golden Corn Flakes - Crispy and Delicious Breakfast Cereal Made with 100% Natural Corn - 99% Fat Free, No Preserva... (Score: 100)
+  Capability: lean_protein
+    Winner: 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 90)
+    Top 3 Candidates:
+      1. 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 90)
+      2. 24 Mantra Organic Unpolished Urad Dal White Whole/Minapa Pappu - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pesti... (Score: 90)
+      3. Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein (Score: 90)
+  Capability: healthy_fat
+    Winner: Agile Organic Whole Cranberry 500g - Cranberries Dry Fruit | Antioxidant Rich, Non-GMO, Gluten Free & Vegan | Healthy Snack (Score: 100)
+    Top 3 Candidates:
+      1. Agile Organic Whole Cranberry 500g - Cranberries Dry Fruit | Antioxidant Rich, Non-GMO, Gluten Free & Vegan | Healthy Snack (Score: 100)
+      2. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      3. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 100)
+  Capability: oats
+    Winner: JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 100)
+    Top 3 Candidates:
+      1. JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 100)
+      2. KWALITY Golden Corn Flakes - Crispy and Delicious Breakfast Cereal Made with 100% Natural Corn - 99% Fat Free, No Preserva... (Score: 100)
+      3. Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy... (Score: 100)
+  Capability: green_tea
+    Winner: DABUR Vedic Suraksha Green Tea | Builds Immunity |Contains Ayurvedic Herbs Like Tulsi , Daalchini , Shunthi , Black Pepper... (Score: 90)
+    Top 3 Candidates:
+      1. DABUR Vedic Suraksha Green Tea | Builds Immunity |Contains Ayurvedic Herbs Like Tulsi , Daalchini , Shunthi , Black Pepper... (Score: 90)
+      2. Fearless Green Tea Original & Pure | 200g | Natural Loose Leaves | Non Bitter Assam Tea | Silver Tips | Exported Worldwid... (Score: 90)
+      3. Lipton Honey Lemon Green Tea Bags, 25 Pieces (Score: 90)
+  Capability: superfood
+    Winner: Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+    Top 3 Candidates:
+      1. Attar Ayurveda Sabja Basil Seeds - 500 gm (Reduces Body Heat) (Score: 100)
+      2. Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds (Score: 100)
+      3. Dried Treats Premium Seeds (Musk Melon Seeds (kharbooj), 200g) (Score: 100)
+  Capability: nuts_and_seeds
+    Winner: Agile Organic Whole Cranberry 500g - Cranberries Dry Fruit | Antioxidant Rich, Non-GMO, Gluten Free & Vegan | Healthy Snack (Score: 100)
+    Top 3 Candidates:
+      1. Agile Organic Whole Cranberry 500g - Cranberries Dry Fruit | Antioxidant Rich, Non-GMO, Gluten Free & Vegan | Healthy Snack (Score: 100)
+      2. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+      3. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 100)
+  Capability: probiotic
+    Winner: Mamie Yova French Yogurt Strawberry, 90 g (Score: 90)
+    Top 3 Candidates:
+      1. Mamie Yova French Yogurt Strawberry, 90 g (Score: 90)
+      2. Nestle A+ Greek Yoghurt Strawberry, 90 g (Score: 90)
+      3. Nestle A+ Nourish Dahi, 400 g (Score: 90)
+  Capability: multivitamin
+    Winner: NONE
+
+============================================================
+MISSION: monthly_grocery_refill
+============================================================
+  Capability: bulk_staple
+    Winner: 24 Mantra Organic 7 Grain Multigrain Atta, 1000 g (Score: 90)
+    Top 3 Candidates:
+      1. 24 Mantra Organic 7 Grain Multigrain Atta, 1000 g (Score: 90)
+      2. 24 Mantra Organic Bajra Flour/Pearl Millet Flour/Sajjalu - 500gms | Pack of 1 | Chemical Free & Pesticides Free | Naturall... (Score: 90)
+      3. 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 90)
+  Capability: cooking_oil
+    Winner: Anjali Sunflower Oil (1 Lt. Pouch M3) (Score: 90)
+    Top 3 Candidates:
+      1. Anjali Sunflower Oil (1 Lt. Pouch M3) (Score: 90)
+      2. Anveshan Wood Pressed Coconut Oil - 1 Litre | Plastic Bottle | Kolhu/Kacchi Ghani/Chekku | Natural | Chemical-Free | Cold ... (Score: 90)
+      3. BNB Roasted Sesame Oil | Toasted Sesame Oil | Sesame Oil for Chinese, Japanese & Korean Cooking | Salad Dressing | Ideal f... (Score: 90)
+  Capability: grain_or_flour
+    Winner: 24 Mantra Organic 7 Grain Multigrain Atta, 1000 g (Score: 90)
+    Top 3 Candidates:
+      1. 24 Mantra Organic 7 Grain Multigrain Atta, 1000 g (Score: 90)
+      2. 24 Mantra Organic Bajra Flour/Pearl Millet Flour/Sajjalu - 500gms | Pack of 1 | Chemical Free & Pesticides Free | Naturall... (Score: 90)
+      3. Aashirvaad Nature’s Superfoods Gluten Free Flour, 1kg Pack, Super Nutritious Flour (Score: 90)
+  Capability: cleaning_supply
+    Winner: Finish Dishwasher Powerball Classic - 110 Tablets (Score: 30)
+    Top 3 Candidates:
+      1. Finish Dishwasher Powerball Classic - 110 Tablets (Score: 30)
+  Capability: personal_care_product
+    Winner: Colgate Active Salt Toothpaste, Germ Fighting Toothpaste for Healthy Gums and Teeth, 500gm (200g X 2 and 100g X 1) (Score: 90)
+    Top 3 Candidates:
+      1. Colgate Active Salt Toothpaste, Germ Fighting Toothpaste for Healthy Gums and Teeth, 500gm (200g X 2 and 100g X 1) (Score: 90)
+      2. Colgate Kids Strawberry 40g Toothpaste, Cavity Protection (Score: 90)
+  Capability: spice
+    Winner: ASLI Black Poppy Seeds Basil Posta Dhana Khus Khus 100 Grams (Score: 90)
+    Top 3 Candidates:
+      1. ASLI Black Poppy Seeds Basil Posta Dhana Khus Khus 100 Grams (Score: 90)
+      2. Aachi Coriander Powder, 100g (Score: 90)
+      3. Amazon Brand - Vedaka Poppy Seeds (Khus Khus), 200g (Score: 90)
+  Capability: condiment
+    Winner: Dr Trust Organic Raw Unfiltered Apple Cider Vinegar with Mother - 750 ml (Pack of 2) (Score: 90)
+    Top 3 Candidates:
+      1. Dr Trust Organic Raw Unfiltered Apple Cider Vinegar with Mother - 750 ml (Pack of 2) (Score: 90)
+      2. Kapiva Himalayan Apple Cider Vinegar with Mother Vinegar 500ml (Score: 90)
+      3. Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, Pack 2 (Score: 90)
+  Capability: dairy_or_alternative
+    Winner: Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+    Top 3 Candidates:
+      1. Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+      2. Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... (Score: 90)
+      3. Amul Cheese Sauce Mexican, 200 g (Score: 90)
+  Capability: beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+      3. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+  Capability: snack
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      2. Act II Instant Popcorn - Golden Sizzle, 60g (Pack of 3) (Score: 90)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+
+============================================================
+MISSION: weekly_grocery_shopping
+============================================================
+  Capability: fresh_produce
+    Winner: Fresh Organic Ginger, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 90)
+      2. Impact Products Impact Sugar free Mints- Strong Mint, 14g (Score: 90)
+  Capability: dairy_or_alternative
+    Winner: Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+    Top 3 Candidates:
+      1. Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+      2. Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... (Score: 90)
+      3. Amul Cheese Sauce Mexican, 200 g (Score: 90)
+  Capability: cooking_ingredient
+    Winner: ASLI Black Poppy Seeds Basil Posta Dhana Khus Khus 100 Grams (Score: 90)
+    Top 3 Candidates:
+      1. ASLI Black Poppy Seeds Basil Posta Dhana Khus Khus 100 Grams (Score: 90)
+      2. Amazon Brand - Vedaka Poppy Seeds (Khus Khus), 200g (Score: 90)
+      3. Anjali Sunflower Oil (1 Lt. Pouch M3) (Score: 90)
+  Capability: snack
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      3. Act II Instant Popcorn - Golden Sizzle, 60g (Pack of 3) (Score: 90)
+  Capability: beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+      3. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+  Capability: bakery_item
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 60)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 60)
+      2. Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) (Score: 60)
+      3. Britannia NutriChoice Digestive High Fibre Biscuits, 200g (Score: 60)
+  Capability: ready_to_eat_food
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      3. Act II Instant Popcorn - Golden Sizzle, 60g (Pack of 3) (Score: 90)
+  Capability: dessert
+    Winner: Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 90)
+    Top 3 Candidates:
+      1. Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 90)
+      2. Cadbury Dairy Milk Chocolate Home Treats Pack, 126g (Score: 90)
+      3. Cadbury Dairy Milk Silk Bubbly Chocolate Bar, Pack of 6 x 50g (Score: 90)
+
+============================================================
+MISSION: birthday_party
+============================================================
+  Capability: cake
+    Winner: NONE
+  Capability: party_snack
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+      2. Beyond Snáck Natural Kerala Banana Chips Healthy and Delicious Snacks- No Hand Touch- Original Style Salted 600gms (Score: 100)
+      3. Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each (Score: 100)
+  Capability: party_beverage
+    Winner: Thums Up Soft Drink PET Bottle, 1.25 L (Score: 100)
+    Top 3 Candidates:
+      1. Thums Up Soft Drink PET Bottle, 1.25 L (Score: 100)
+      2. Shunya Fizz Lime & Lemon & Classic Cola Combo | Sugar Free Soft Drink | 0 Calories & No Aspartame | Supercharged with Gree... (Score: 99)
+      3. Coco Mama Coconut Water Tetrapak, 250 ml (Score: 90)
+  Capability: dessert
+    Winner: Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 100)
+    Top 3 Candidates:
+      1. Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 100)
+      2. Cadbury Dairy Milk Chocolate Home Treats Pack, 126g (Score: 100)
+      3. Cadbury Dairy Milk Silk Bubbly Chocolate Bar, Pack of 6 x 50g (Score: 100)
+  Capability: savory_snack
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+      2. Beyond Snáck Natural Kerala Banana Chips Healthy and Delicious Snacks- No Hand Touch- Original Style Salted 600gms (Score: 100)
+      3. Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each (Score: 100)
+  Capability: disposable_tableware
+    Winner: NONE
+  Capability: candle
+    Winner: NONE
+  Capability: decoration
+    Winner: NONE
+  Capability: ice_cream
+    Winner: NONE
+  Capability: return_gift
+    Winner: Cadbury Celebrations Premium Selections Chocolate Gift Pack, Assorted, 2 x 217.8 g (Score: 90)
+    Top 3 Candidates:
+      1. Cadbury Celebrations Premium Selections Chocolate Gift Pack, Assorted, 2 x 217.8 g (Score: 90)
+      2. Hot Wheels 5-Car Pack of 1:64 Scale Vehicles, Gift for Collectors & Kids Ages 3 Yrs & Up - Color & Design may vary (Score: 90)
+      3. Kaameri Bazaar Happy Birthday to You Gift for Mother | Birthday Gift | Gift for Brother | Combo Pack (12" x 12" Cushion Co... (Score: 90)
+  Capability: sweet_snack
+    Winner: Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 100)
+    Top 3 Candidates:
+      1. Cadbury Dairy Milk Bites Hazelnut, 40 g (Score: 100)
+      2. Cadbury Dairy Milk Chocolate Home Treats Pack, 126g (Score: 100)
+      3. Cadbury Dairy Milk Silk Bubbly Chocolate Bar, Pack of 6 x 50g (Score: 100)
+
+============================================================
+MISSION: train_journey_essentials
+============================================================
+  Capability: hydration
+    Winner: Coco Mama Coconut Water Tetrapak, 250 ml (Score: 100)
+    Top 3 Candidates:
+      1. Coco Mama Coconut Water Tetrapak, 250 ml (Score: 100)
+      2. MOGU MOGU Multi Flavour Mix Fruit Juice with 25% NATA De Coco | Energy Booster Drink | Full of Natural Fruit Fibres | No A... (Score: 100)
+      3. Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6 (Score: 100)
+  Capability: portable_snack
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 100)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+  Capability: ready_to_eat_food
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 100)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 100)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 100)
+  Capability: biscuit
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 100)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 100)
+      2. Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) (Score: 100)
+      3. Britannia NutriChoice Digestive High Fibre Biscuits, 200g (Score: 100)
+  Capability: wet_wipes
+    Winner: NONE
+  Capability: mints
+    Winner: Delight Foods Banarasi Meetha Paan (Without Supari & Areca Nut) (300g) (Score: 100)
+    Top 3 Candidates:
+      1. Delight Foods Banarasi Meetha Paan (Without Supari & Areca Nut) (300g) (Score: 100)
+      2. Hungry Harvest Punjabi Mukhwas | Colorful Mixed Mouth Freshener [Jar Pack] (300 Grams (Pack of 1 of 300 Grams)) (Score: 75)
+      3. LB RAY 100% Sugar-Free Meetha Paan Mukhwas, After Meal Snack, Mouth Freshener- Made with Natural Plant Sweetener Stevia (1... (Score: 75)
+  Capability: sanitizer
+    Winner: NONE
+
+============================================================
+MISSION: family_breakfast
+============================================================
+  Capability: breakfast_cereal
+    Winner: JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 90)
+    Top 3 Candidates:
+      1. JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 90)
+      2. Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy... (Score: 90)
+      3. Namo Organics - Rolled Oats 1 Kg - Gluten Free Oats | 100% Whole Grain | Breakfast Cereal | Diet Food (Score: 90)
+  Capability: dairy_or_alternative
+    Winner: Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+    Top 3 Candidates:
+      1. Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+      2. Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... (Score: 90)
+      3. Amul Cheese Sauce Mexican, 200 g (Score: 90)
+  Capability: beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+      3. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+  Capability: fresh_produce
+    Winner: Fresh Organic Ginger, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 90)
+      2. Impact Products Impact Sugar free Mints- Strong Mint, 14g (Score: 90)
+  Capability: bakery_item
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 60)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 60)
+      2. Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) (Score: 60)
+      3. Britannia NutriChoice Digestive High Fibre Biscuits, 200g (Score: 60)
+  Capability: protein_source
+    Winner: 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 90)
+    Top 3 Candidates:
+      1. 24 Mantra Organic Unpolished Bengalgram/Kandi pappu/Chana Dal - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pestic... (Score: 90)
+      2. 24 Mantra Organic Unpolished Urad Dal White Whole/Minapa Pappu - 500gms | Pack of 1 | 100% Organic | Chemical Free & Pesti... (Score: 90)
+      3. Amazon Brand - Vedaka Organic Black Chana 1kg (Score: 90)
+  Capability: healthy_snack
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      2. Amazon Brand - Vedaka Organic Raw Peanut, 1Kg (Score: 90)
+      3. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 90)
+  Capability: morning_beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+      3. BLUE TEA - Chamomile Flower Tea | Pure Whole Flower Buds of Chamomile || SLEEP TEA & STRESS RELIEF || Herbal Tea - Caffein... (Score: 90)
+  Capability: fruit_bowl
+    Winner: AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+    Top 3 Candidates:
+      1. AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+      2. Baidyanath Jhansi Wheat Grass Juice 1000ml Tulsi and Giloy (Praben Free, Safe Diabetic and No Added Sugar) (Score: 90)
+      3. Baidyanath Karela Jamun Juice | Diabetes Care| All Natural| No Sugar| Maintain Healthy Sugar Levels - 1L (Pack of 2) (Score: 90)
+
+============================================================
+MISSION: office_lunch
+============================================================
+  Capability: protein_source
+    Winner: Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein (Score: 90)
+    Top 3 Candidates:
+      1. Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein (Score: 90)
+      2. Chetran’s Herbal Tofu 200G | Masala Flavor | Fresh Paneer Alternative | High Protein (Score: 90)
+      3. Fresh Groundnut, 500g (Score: 90)
+  Capability: whole_grain
+    Winner: JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 90)
+    Top 3 Candidates:
+      1. JIWA healthy by nature Steel Cut Oats, 1 Kg (Gluten Free) (Score: 90)
+      2. KWALITY Golden Corn Flakes - Crispy and Delicious Breakfast Cereal Made with 100% Natural Corn - 99% Fat Free, No Preserva... (Score: 90)
+      3. Kellogg's Chocos Variety Pack 168g | Breakfast Cereal for Kids (Score: 90)
+  Capability: fresh_produce
+    Winner: Fresh Organic Ginger, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 90)
+      2. Impact Products Impact Sugar free Mints- Strong Mint, 14g (Score: 90)
+  Capability: dairy_or_alternative
+    Winner: Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+    Top 3 Candidates:
+      1. Almarai Feta Cheese Full Cream, 7.05 oz / 200 g (Score: 90)
+      2. Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... (Score: 90)
+      3. Amul Cheese Sauce Mexican, 200 g (Score: 90)
+  Capability: beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. AVG Giloy, Tulsi, Amla & Ashwagandha Premium Herbal Juice, Immunity Booster, 1l (Score: 90)
+      3. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+  Capability: desk_snack
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      2. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      3. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 90)
+  Capability: healthy_snack
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      2. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 90)
+      3. Britannia Good Day Pista Badam Cookies, 200g (Score: 90)
+  Capability: morning_beverage
+    Winner: ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+    Top 3 Candidates:
+      1. ATLANTIS Kadak Cardamom Premix Tea for Vending Machine - 1kg (Score: 90)
+      2. Auric Men's Energy Tea with Pure Shilajit Resin for Stamina, Endurance & Performance | Natural Ayurvedic Herbs | Taste of ... (Score: 90)
+      3. BLUE TEA - Chamomile Flower Tea | Pure Whole Flower Buds of Chamomile || SLEEP TEA & STRESS RELIEF || Herbal Tea - Caffein... (Score: 90)
+  Capability: nuts_and_seeds
+    Winner: Add me Home Made Lasode Gunda Pickle Achar 500gm Rajasthani lasoda Fruit ka achaar Glass Jar (Score: 90)
+    Top 3 Candidates:
+      1. Add me Home Made Lasode Gunda Pickle Achar 500gm Rajasthani lasoda Fruit ka achaar Glass Jar (Score: 90)
+      2. Add me Punjabi Mix Pickle 500gm Mango Chilli Lemon Carrot ker Ginger karonda lasoda Fruit Mix Achar Pickles Glass Pack, 50... (Score: 90)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+
+============================================================
+MISSION: road_trip
+============================================================
+  Capability: hydration
+    Winner: Coco Mama Coconut Water Tetrapak, 250 ml (Score: 90)
+    Top 3 Candidates:
+      1. Coco Mama Coconut Water Tetrapak, 250 ml (Score: 90)
+      2. MOGU MOGU Multi Flavour Mix Fruit Juice with 25% NATA De Coco | Energy Booster Drink | Full of Natural Fruit Fibres | No A... (Score: 90)
+      3. Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6 (Score: 90)
+  Capability: portable_snack
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+  Capability: ready_to_eat_food
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+  Capability: biscuit
+    Winner: ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+    Top 3 Candidates:
+      1. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      2. Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) (Score: 90)
+      3. Britannia NutriChoice Digestive High Fibre Biscuits, 200g (Score: 90)
+  Capability: portable_food
+    Winner: 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+    Top 3 Candidates:
+      1. 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g (Score: 90)
+      2. ARNOTT'S Tim TAM Smooth and Crunchy Classic Chocolate Sandwich Biscuit with Selected Cocoa Beans 81GM(Imported) (Score: 90)
+      3. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+  Capability: wet_wipes
+    Winner: NONE
+  Capability: mints
+    Winner: Delight Foods Banarasi Meetha Paan (Without Supari & Areca Nut) (300g) (Score: 90)
+    Top 3 Candidates:
+      1. Delight Foods Banarasi Meetha Paan (Without Supari & Areca Nut) (300g) (Score: 90)
+      2. Hungry Harvest Punjabi Mukhwas | Colorful Mixed Mouth Freshener [Jar Pack] (300 Grams (Pack of 1 of 300 Grams)) (Score: 90)
+      3. LB RAY 100% Sugar-Free Meetha Paan Mukhwas, After Meal Snack, Mouth Freshener- Made with Natural Plant Sweetener Stevia (1... (Score: 90)
+  Capability: sanitizer
+    Winner: NONE
+  Capability: nuts_and_seeds
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      2. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 90)
+      3. Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds (Score: 90)
+  Capability: healthy_snack
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      2. Birju Mahavir Kadwa Badam - Bitter Almonds 400 Gr (Score: 90)
+      3. Britannia Good Day Pista Badam Cookies, 200g (Score: 90)
+
+============================================================
+MISSION: chicken_biryani
+============================================================
+  Capability: chicken
+    Winner: NONE
+  Capability: basmati_rice
+    Winner: Daawat Pulav, Long Grains, Fluffy Basmati for finest Pulav, 1 Kg (Score: 100)
+    Top 3 Candidates:
+      1. Daawat Pulav, Long Grains, Fluffy Basmati for finest Pulav, 1 Kg (Score: 100)
+  Capability: biryani_masala
+    Winner: MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More (Score: 100)
+    Top 3 Candidates:
+      1. MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More (Score: 100)
+  Capability: cooking_oil
+    Winner: Anjali Sunflower Oil (1 Lt. Pouch M3) (Score: 90)
+    Top 3 Candidates:
+      1. Anjali Sunflower Oil (1 Lt. Pouch M3) (Score: 90)
+      2. Anveshan Wood Pressed Coconut Oil - 1 Litre | Plastic Bottle | Kolhu/Kacchi Ghani/Chekku | Natural | Chemical-Free | Cold ... (Score: 90)
+      3. BNB Roasted Sesame Oil | Toasted Sesame Oil | Sesame Oil for Chinese, Japanese & Korean Cooking | Salad Dressing | Ideal f... (Score: 90)
+  Capability: ghee
+    Winner: Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack (Score: 100)
+    Top 3 Candidates:
+      1. Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack (Score: 100)
+      2. GRB Ghee Pillow Pouch, 500ml (Score: 100)
+      3. Himalayan Natives Organic Bilona Cow Ghee | 100% Natural Organic Cow Ghee |100% Pure Natural Organic Cow Ghee | Organic Co... (Score: 94)
+  Capability: onion
+    Winner: NONE
+  Capability: tomato
+    Winner: NONE
+  Capability: ginger_garlic_paste
+    Winner: Fresh Organic Ginger, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Fresh Organic Ginger, 100g (Score: 90)
+      2. Veeba Garlic Mayonnaise, 250g (Score: 90)
+  Capability: yogurt
+    Winner: Nestle A+ Nourish Dahi, 400 g (Score: 90)
+    Top 3 Candidates:
+      1. Nestle A+ Nourish Dahi, 400 g (Score: 90)
+      2. Prabhat Regular Home Taste Cup Dahi, 400 g (Score: 90)
+  Capability: mint
+    Winner: NONE
+  Capability: coriander
+    Winner: Aachi Coriander Powder, 100g (Score: 90)
+    Top 3 Candidates:
+      1. Aachi Coriander Powder, 100g (Score: 90)
+  Capability: saffron
+    Winner: House of Saffron 1 gram Pure Kashmir Mogra Kesar | Premium Original Saffron for Pregnant Women, Milk, Biryani, Cooking, Sk... (Score: 90)
+    Top 3 Candidates:
+      1. House of Saffron 1 gram Pure Kashmir Mogra Kesar | Premium Original Saffron for Pregnant Women, Milk, Biryani, Cooking, Sk... (Score: 90)
+      2. The Tea Heaven | Tea Gift - Kashmiri Kahwa| 100 Grams | Tea Gift Pack-Blended with Saffron, Almonds, Spices -100% Natural ... (Score: 90)
+      3. TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural and Finest A++ Grade , Pack of 1 (Score: 90)
+  Capability: cashew
+    Winner: Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+    Top 3 Candidates:
+      1. Amazon Brand - Solimo Premium Cashews, 250 g (Score: 90)
+      2. Unibic Sugar Free Cashew , 75g (Score: 90)
+      3. Happilo Premium International Healthy Nutmix 350g Value Pack, ‎Almonds, Black Raisins, Cashewnuts, Cranberries, Green Rais... (Score: 87)
+

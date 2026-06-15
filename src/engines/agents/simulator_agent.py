@@ -24,7 +24,7 @@ class SimulatorAgent(BaseAgent):
         * Derive success_probability from coverage, weighting critical products higher.
         * Generate human-readable assumptions.
         """
-        from graph.service import GraphService
+        from foundation.graph.service import GraphService
         
         graph_service = GraphService()
         

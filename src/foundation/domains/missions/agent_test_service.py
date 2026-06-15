@@ -305,7 +305,7 @@ class AgentTestService:
         completion_rate = len(completed) / total if total > 0 else 0.0
 
         # Determine persona
-        from agents.adaptive_agent import AdaptiveAgent
+        from engines.agents.adaptive_agent import AdaptiveAgent
         agent = AdaptiveAgent()
         result = agent.execute("adapt", {
             "user_id": user_id,

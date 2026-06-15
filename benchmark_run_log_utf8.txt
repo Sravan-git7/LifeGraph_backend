@@ -1,0 +1,631 @@
+Loading catalog...
+Loaded 753 products.
+
+========================================================================
+  MISSION : WEIGHT_LOSS_JOURNEY
+  GUESTS  : 1
+  REQUEST : I want to lose weight and eat healthy
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 6202.50
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Breakfast: High-protein and fiber-rich breakfast options to maintain morning satiety.
+  2. Lunch: A balanced, calorie-controlled midday meal.
+  3. Snacking: Healthy, calorie-controlled snacks to avoid cravings.
+  4. Hydration: Sufficient calorie-free hydration and wellness supplements.
+  
+  Products:
+  * Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But... selected for Breakfast protein
+  * Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein selected for Breakfast protein
+  * Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr... selected for Breakfast protein
+  * More Bengal Gram Dal - Roasted, 500g (Loose) selected for Breakfast protein
+  * True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds selected for Breakfast fiber
+  * The Whole Truth - Breakfast Muesli | Quinoa Choco Crunch Muesli | 320grams | Vegan | Dairy-free | No Artificial Sweeteners... selected for Breakfast fiber
+  * Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy... selected for Breakfast fiber
+  * RiteBite Max Protein Muesli Munchies Choco Crunchy (Pack of 1), 240g (10g Protein, 5g Fiber, 21% Fruits, Nuts & Seeds, 7 G... selected for Breakfast breakfast oats
+  * Nestle A+ Greek Yoghurt Strawberry, 90 g selected for Lunch protein
+  * Keya Onion Powder 50 Gm, Pack of 2 selected for Lunch fresh produce
+  * Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ... selected for Snacking healthy snack
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Snacking healthy snack
+  * Exotes Popular Almonds Vacuum Pouch, 250 g selected for Snacking healthy snack
+  * SFT Fennel Seeds Big (Saunf) 200 Gm selected for Snacking healthy fat
+  * RiteBite Max Protein Daily Choco Almond 10g Protein Bars [Pack of 24] Protein Blend, Fiber, Vitamins & Minerals , No Prese... selected for Snacking protein bar
+  * Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sisymbrium Irio - Hedge Mustard Seeds selected for Snacking nuts and seeds
+  * Coco Mama Coconut Water Tetrapak, 250 ml selected for Hydration hydration
+  * TGL Co. The Good Life Company Kashmiri Kahwa Green Tea, 16 Tea Bags (15 Tea Bags with 1 Exotic Sample) selected for Hydration green tea
+  * Prizex Natural Organic Poppy Seeds / Khus Khus / Posta Dana, 250gmΓÇª selected for Hydration superfood
+  * R R AGRO FOODS Chia Seeds 1 KG - Premium Organic Chia Seed | Healthy Snacks | Chia Seeds for Weight Loss Pack of 1 selected for Hydration calorie control
+
+  Resolved caps : ['protein_source', 'fiber_source', 'hydration', 'low_calorie_food', 'lean_protein', 'oats', 'fresh_produce', 'healthy_fat', 'green_tea', 'healthy_snack', 'protein_bar', 'superfood', 'nuts_and_seeds']
+  Recovered caps: []
+
+  CART (20 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   1     Rs249    Sundrop Natural Peanut Butter | Creamy 924g, Unsweete
+  2   CRITICAL   1     Rs54     Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternativ
+  3   CRITICAL   1     Rs599    Yogabar Protein Bars Assorted Pack of 6 | 20g Protein
+  4   CRITICAL   1     Rs99     More Bengal Gram Dal - Roasted, 500g (Loose)
+  5   CRITICAL   1     Rs269    True Elements Antioxidant Seeds Mix 250g - Seeds for 
+  6   CRITICAL   1     Rs315    The Whole Truth - Breakfast Muesli | Quinoa Choco Cru
+  7   CRITICAL   1     Rs343    Kellogg's Crunchy Granola Chocolate & Almonds 450g | 
+  8   IMPORTANT  1     Rs242    RiteBite Max Protein Muesli Munchies Choco Crunchy (P
+  9   IMPORTANT  1     Rs38     Nestle A+ Greek Yoghurt Strawberry, 90 g
+  10  IMPORTANT  1     Rs175    Keya Onion Powder 50 Gm, Pack of 2
+  11  IMPORTANT  1     Rs161    SFT Fennel Seeds Big (Saunf) 200 Gm
+  12  CRITICAL   1     Rs37     Coco Mama Coconut Water Tetrapak, 250 ml
+  13  CRITICAL   1     Rs499    R R AGRO FOODS Chia Seeds 1 KG - Premium Organic Chia
+  14  OPTIONAL   1     Rs279    Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, 
+  15  OPTIONAL   1     Rs342    Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+  16  OPTIONAL   1     Rs193    Exotes Popular Almonds Vacuum Pouch, 250 g
+  17  OPTIONAL   1     Rs1394   RiteBite Max Protein Daily Choco Almond 10g Protein B
+  18  OPTIONAL   1     Rs169    Birju Mahavir Khubkala Seeds 100 GR - Khoobkala - Sis
+  19  OPTIONAL   1     Rs247    TGL Co. The Good Life Company Kashmiri Kahwa Green Te
+  20  OPTIONAL   1     Rs499    Prizex Natural Organic Poppy Seeds / Khus Khus / Post
+
+  TOTAL: Rs 6202.50
+
+  SAMPLE EVIDENCE:
+    Product   : Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Pea
+    Capability: protein_source
+    Evidence  : trait=protein
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : BIRTHDAY_PARTY
+  GUESTS  : 25
+  REQUEST : Birthday party for 25 kids
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 35315.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Main Attraction: The centerpieces of the party: cake, candles, and decorations.
+  2. Snacks: Kid-friendly snacks and treats.
+  3. Drinks: Refreshing party beverages and ice creams.
+  4. Tableware And Gifts: Disposable tableware and return gifts for the young guests.
+  
+  Products:
+  * Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Sprinkles for Cake Decoration 125gm, Tutty Fruity 100gm, Dark Choco Chip... selected for Main Attraction birthday cake
+  * Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g selected for Snacks party snack
+  * Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each selected for Snacks party snack
+  * LayΓÇÖs Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks selected for Snacks party snack
+  * Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2) selected for Snacks savory snack
+  * 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g selected for Snacks savory snack
+  * Delight Foods Original Agra Petha 350g | Indian Sweets | Agra Famous Petha | Mithai (Kesar Angoori Petha) selected for Snacks sweet snack
+  * Cadbury Dairy Milk Chocolate Home Treats Pack, 126g selected for Snacks sweet snack
+  * Organic Purify Orange Candy | Narangee Candy | Narangee Toffee | SantraToffee | Vegetarian | Orange Flavoured Toffee (Pack... selected for Snacks sweet snack
+  * Thums Up Soft Drink PET Bottle, 1.25 L selected for Drinks party beverage
+  * Coco Mama Coconut Water Tetrapak, 250 ml selected for Drinks party beverage
+  * Tropicana Mixed Fruit Juice, 1 Litre selected for Drinks party beverage
+  * Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D... selected for Drinks party beverage
+  * The Whole Truth Dark Chocolate - Hazelnut | Pack of 2 x80g | No Added Sugar | Sweetened Only with Dates | 47% Cocoa, 38% D... selected for Drinks dessert
+  * Hot Wheels 5-Car Pack of 1:64 Scale Vehicles, Gift for Collectors & Kids Ages 3 Yrs & Up - Color & Design may vary selected for Tableware And Gifts return gift
+
+  Resolved caps : ['party_snack', 'party_beverage', 'dessert', 'savory_snack', 'return_gift', 'sweet_snack']
+  Recovered caps: ['cake']
+  [MISSING] : ['disposable_tableware', 'candle', 'decoration', 'ice_cream']
+
+  CART (15 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   10    Rs2690   Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Spr
+  2   CRITICAL   24    Rs456    Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g
+  3   CRITICAL   10    Rs3490   Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexi
+  4   CRITICAL   23    Rs644    LayΓÇÖs Gourmet Kettle Chips 55g, Thai Sweet Chilli fla
+  5   IMPORTANT  13    Rs2275   Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy |
+  6   IMPORTANT  7     Rs1260   4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 1
+  7   CRITICAL   7     Rs448    Thums Up Soft Drink PET Bottle, 1.25 L
+  8   CRITICAL   25    Rs925    Coco Mama Coconut Water Tetrapak, 250 ml
+  9   CRITICAL   7     Rs945    Tropicana Mixed Fruit Juice, 1 Litre
+  10  CRITICAL   25    Rs4725   Manna iStrong | Chocolate Flavoured Multi Grain Energ
+  11  IMPORTANT  2     Rs946    The Whole Truth Dark Chocolate - Hazelnut | Pack of 2
+  12  OPTIONAL   1     Rs186    Delight Foods Original Agra Petha 350g | Indian Sweet
+  13  OPTIONAL   25    Rs3100   Cadbury Dairy Milk Chocolate Home Treats Pack, 126g
+  14  OPTIONAL   25    Rs4125   Organic Purify Orange Candy | Narangee Candy | Narang
+  15  OPTIONAL   25    Rs9100   Hot Wheels 5-Car Pack of 1:64 Scale Vehicles, Gift fo
+
+  TOTAL: Rs 35315.00
+
+  SAMPLE EVIDENCE:
+    Product   : Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Sprinkles 
+    Capability: cake
+    Evidence  : trait=indirect_match
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : TRAIN_JOURNEY_ESSENTIALS
+  GUESTS  : 3
+  REQUEST : Train journey for 3 people
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 5194.10
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Travel Food: Convenient, portable, and ready-to-eat travel meals and snacks.
+  2. Travel Hydration: Sufficient bottled or packed hydration.
+  3. Travel Hygiene: Hygiene and sanitization essentials for the journey.
+  
+  Products:
+  * Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) selected for Travel Food portable snack
+  * Yogabar Protein Bars Assorted Pack of 6 | 20g Protein Bar | Energy Bars | Added Probiotics & Whey | 20g Protein & 10g Fibr... selected for Travel Food portable snack
+  * RiteBite Max Protein Choco Delite Energy Snack Bar with Oats, Almonds & Dark Chocolate 480g - Pack of 12 selected for Travel Food portable snack
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Travel Food ready-to-eat food
+  * Happilo Premium International Healthy Nutmix 350g Value Pack, ΓÇÄAlmonds, Black Raisins, Cashewnuts, Cranberries, Green Rais... selected for Travel Food ready-to-eat food
+  * Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g selected for Travel Food ready-to-eat food
+  * Britannia Vita Marie Gold Biscuits, 978g selected for Travel Food biscuit
+  * Coco Mama Coconut Water Tetrapak, 250 ml selected for Travel Hydration hydration
+  * Delight Foods Banarasi Meetha Paan (Without Supari & Areca Nut) (300g) selected for Travel Hygiene mints
+
+  Resolved caps : ['hydration', 'portable_snack', 'ready_to_eat_food', 'biscuit', 'mints']
+  Recovered caps: []
+  [MISSING] : ['wet_wipes', 'sanitizer']
+
+  CART (9 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   1     Rs321    Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (
+  2   CRITICAL   3     Rs1797   Yogabar Protein Bars Assorted Pack of 6 | 20g Protein
+  3   CRITICAL   1     Rs422    RiteBite Max Protein Choco Delite Energy Snack Bar wi
+  4   CRITICAL   3     Rs1026   Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+  5   CRITICAL   1     Rs533    Happilo Premium International Healthy Nutmix 350g Val
+  6   CRITICAL   3     Rs57     Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g
+  7   IMPORTANT  1     Rs132    Britannia Vita Marie Gold Biscuits, 978g
+  8   CRITICAL   3     Rs111    Coco Mama Coconut Water Tetrapak, 250 ml
+  9   OPTIONAL   3     Rs795    Delight Foods Banarasi Meetha Paan (Without Supari & 
+
+  TOTAL: Rs 5194.10
+
+  SAMPLE EVIDENCE:
+    Product   : Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight 
+    Capability: portable_snack
+    Evidence  : trait=biscuit
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : MONTHLY_GROCERY_REFILL
+  GUESTS  : 4
+  REQUEST : Monthly grocery for family of 4
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 5219.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Pantry Staples: Bulk staples, grains, flours, and cooking oils.
+  2. Dairy And Fresh: Dairy essentials, curd, and fresh produce fallbacks.
+  3. Herbs And Spices: Cooking spices, condiments, and other key ingredients.
+  4. Beverages And Snacks: Daily beverages (tea/coffee) and shelf-stable snacks.
+  5. Household And Personal: Household cleaners, detergents, and personal care products.
+  
+  Products:
+  * KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made with 3 Grains and No Maida | Contains Immuno-Nutrients selected for Pantry Staples staples
+  * Manna Kodo Millet | Kodri | Natural Grains 1kg (500g x 2 Packs) - (Kodra/Varagu/Arikelu/Hark/Varigu) | Native Low GI Mille... selected for Pantry Staples staples
+  * More Bengal Gram Dal - Roasted, 500g (Loose) selected for Pantry Staples staples
+  * More Brown Rice Loose 1 Kg selected for Pantry Staples staples
+  * Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L selected for Pantry Staples cooking oil
+  * Aashirvaad NatureΓÇÖs Superfoods Gluten Free Flour, 500g Pack, Super Nutritious Flour selected for Pantry Staples grains/flour
+  * Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat | Lab Tested | 8 gm Protein Per Roti | No Preservatives | Gluten Free | ... selected for Pantry Staples grains/flour
+  * Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein selected for Dairy And Fresh dairy or alternative
+  * Haldiram's Delhi Khatta Meetha, 400g+40g extra selected for Herbs And Spices spice
+  * Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, Pack 2 selected for Herbs And Spices condiment
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g selected for Beverages And Snacks beverage
+  * Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) selected for Beverages And Snacks snack
+  * Finish Dishwasher Powerball Classic - 110 Tablets selected for Household And Personal cleaning supply
+  * Colgate Active Salt Toothpaste, Germ Fighting Toothpaste for Healthy Gums and Teeth, 500gm (200g X 2 and 100g X 1) selected for Household And Personal personal care
+
+  Resolved caps : ['bulk_staple', 'cooking_oil', 'grain_or_flour', 'cleaning_supply', 'personal_care_product', 'spice', 'condiment', 'dairy_or_alternative', 'beverage', 'snack']
+  Recovered caps: []
+
+  CART (14 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   2     Rs736    KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made wit
+  2   CRITICAL   2     Rs358    Manna Kodo Millet | Kodri | Natural Grains 1kg (500g 
+  3   CRITICAL   4     Rs396    More Bengal Gram Dal - Roasted, 500g (Loose)
+  4   CRITICAL   2     Rs340    More Brown Rice Loose 1 Kg
+  5   CRITICAL   1     Rs167    Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 
+  6   CRITICAL   2     Rs198    Aashirvaad NatureΓÇÖs Superfoods Gluten Free Flour, 500
+  7   CRITICAL   2     Rs604    Qonty Defatted Soya Flour | 52% Protein, 1.5% Fat | L
+  8   IMPORTANT  4     Rs216    Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternativ
+  9   IMPORTANT  1     Rs83     Haldiram's Delhi Khatta Meetha, 400g+40g extra
+  10  IMPORTANT  1     Rs185    Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, 
+  11  CRITICAL   1     Rs1239   Finish Dishwasher Powerball Classic - 110 Tablets
+  12  CRITICAL   1     Rs257    Colgate Active Salt Toothpaste, Germ Fighting Toothpa
+  13  OPTIONAL   1     Rs119    Tata Tea Gold Darjeeling | Fine Long Leaf Authentic D
+  14  OPTIONAL   1     Rs321    Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (
+
+  TOTAL: Rs 5219.00
+
+  SAMPLE EVIDENCE:
+    Product   : KOKO KRUNCH NESTLE Cereal 1kg | Choco Flakes made with 3 Gra
+    Capability: bulk_staple
+    Evidence  : trait=flour
+    Score     : 90
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : CHICKEN_BIRYANI
+  GUESTS  : 4
+  REQUEST : Make chicken biryani for 4 people
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 3106.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Base Ingredients: The primary ingredients: fresh chicken and premium basmati rice.
+  2. Cooking Fats: Desi ghee and cooking oils for authentic flavor.
+  3. Spices And Masalas: Biryani masala, spices, and premium saffron.
+  4. Aromatics And Herbs: Ginger garlic paste, fresh onions, tomatoes, mint, and coriander.
+  5. Dairy And Garnish: Yogurt for marination, and premium cashews/raisins for garnish.
+  
+  Products:
+  * ITC Master Chef Desi Style Chicken Patty, 330 g| Non-Veg Frozen Snack| Ready to Cook selected for Base Ingredients chicken
+  * Daawat Pulav, Long Grains, Fluffy Basmati for finest Pulav, 1 Kg selected for Base Ingredients basmati rice
+  * Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L selected for Cooking Fats cooking oil
+  * Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack selected for Cooking Fats ghee
+  * MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More selected for Spices And Masalas biryani masala
+  * TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural and Finest A++ Grade , Pack of 1 selected for Spices And Masalas saffron
+  * Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, Pack 2 selected for Aromatics And Herbs ginger-garlic paste
+  * Keya Onion Powder 50 Gm, Pack of 2 selected for Aromatics And Herbs onion
+  * Urban Platter Lemon Pepper Seasoning Mix Shaker Jar, 100g (Sprinkle on Veggies, Salads and Anything of The Grill | Flavour... selected for Aromatics And Herbs tomato
+  * Aachi Coriander Powder, 100g selected for Aromatics And Herbs coriander
+  * Prabhat Regular Home Taste Cup Dahi, 400 g selected for Dairy And Garnish yogurt
+  * Amazon Brand - Solimo Premium Cashews, 250 g selected for Dairy And Garnish cashews
+
+  Resolved caps : ['chicken', 'basmati_rice', 'biryani_masala', 'cooking_oil', 'ghee', 'onion', 'ginger_garlic_paste', 'yogurt', 'coriander', 'saffron', 'cashew']
+  Recovered caps: ['tomato', 'mint']
+
+  CART (12 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   3     Rs399    ITC Master Chef Desi Style Chicken Patty, 330 g| Non-
+  2   CRITICAL   1     Rs138    Daawat Pulav, Long Grains, Fluffy Basmati for finest 
+  3   CRITICAL   1     Rs167    Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 
+  4   CRITICAL   1     Rs450    Brij Gwala Desi Cow Ghee |Made Traditionally from Cur
+  5   CRITICAL   1     Rs35     MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala 
+  6   IMPORTANT  1     Rs185    Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, 
+  7   IMPORTANT  1     Rs175    Keya Onion Powder 50 Gm, Pack of 2
+  8   IMPORTANT  4     Rs580    Urban Platter Lemon Pepper Seasoning Mix Shaker Jar, 
+  9   IMPORTANT  1     Rs119    Aachi Coriander Powder, 100g
+  10  IMPORTANT  4     Rs160    Prabhat Regular Home Taste Cup Dahi, 400 g
+  11  OPTIONAL   1     Rs399    TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural
+  12  OPTIONAL   1     Rs299    Amazon Brand - Solimo Premium Cashews, 250 g
+
+  TOTAL: Rs 3106.00
+
+  SAMPLE EVIDENCE:
+    Product   : ITC Master Chef Desi Style Chicken Patty, 330 g| Non-Veg Fro
+    Capability: chicken
+    Evidence  : trait=chicken
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : HEALTHY_LIFESTYLE_START
+  GUESTS  : 1
+  REQUEST : Start a healthy lifestyle
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 2014.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Nutrition Foundation: Whole grains, fresh produce, and baseline healthy foods.
+  2. Proteins And Fats: Lean proteins, healthy fats, oats, and legumes.
+  3. Daily Wellness: Green tea, wellness seeds, probiotics, and multivitamins.
+  
+  Products:
+  * True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds selected for Nutrition Foundation healthy food
+  * Fresh Organic Ginger, 100g selected for Nutrition Foundation fresh produce
+  * Manna Kodo Millet | Kodri | Natural Grains 1kg (500g x 2 Packs) - (Kodra/Varagu/Arikelu/Hark/Varigu) | Native Low GI Mille... selected for Nutrition Foundation whole grain
+  * Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein selected for Proteins And Fats protein
+  * Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But... selected for Proteins And Fats healthy fat
+  * Kellogg's Crunchy Granola Chocolate & Almonds 450g | 15% Almonds, Baked Multigrain | Golden Wheat, Nutritious Oats, Crispy... selected for Proteins And Fats breakfast oats
+  * TGL Co. The Good Life Company Kashmiri Kahwa Green Tea, 16 Tea Bags (15 Tea Bags with 1 Exotic Sample) selected for Daily Wellness green tea
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Daily Wellness superfood
+  * Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ... selected for Daily Wellness nuts and seeds
+  * Mamie Yova French Yogurt Strawberry, 90 g selected for Daily Wellness probiotic
+
+  Resolved caps : ['healthy_food', 'fresh_produce', 'whole_grain', 'lean_protein', 'healthy_fat', 'oats', 'green_tea', 'superfood', 'nuts_and_seeds', 'probiotic']
+  Recovered caps: []
+  [MISSING] : ['multivitamin']
+
+  CART (10 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   1     Rs269    True Elements Antioxidant Seeds Mix 250g - Seeds for 
+  2   CRITICAL   1     Rs17     Fresh Organic Ginger, 100g
+  3   CRITICAL   1     Rs179    Manna Kodo Millet | Kodri | Natural Grains 1kg (500g 
+  4   IMPORTANT  1     Rs54     Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternativ
+  5   IMPORTANT  1     Rs249    Sundrop Natural Peanut Butter | Creamy 924g, Unsweete
+  6   IMPORTANT  1     Rs343    Kellogg's Crunchy Granola Chocolate & Almonds 450g | 
+  7   OPTIONAL   1     Rs247    TGL Co. The Good Life Company Kashmiri Kahwa Green Te
+  8   OPTIONAL   1     Rs342    Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+  9   OPTIONAL   1     Rs279    Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, 
+  10  OPTIONAL   1     Rs35     Mamie Yova French Yogurt Strawberry, 90 g
+
+  TOTAL: Rs 2014.00
+
+  SAMPLE EVIDENCE:
+    Product   : True Elements Antioxidant Seeds Mix 250g - Seeds for Eating 
+    Capability: healthy_food
+    Evidence  : trait=seeds
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : HOUSE_PARTY
+  GUESTS  : 20
+  REQUEST : House party for 20 adults
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 22765.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Snacks And Food: A variety of party snacks, chips, popcorn, finger foods, and dips.
+  2. Beverages And Desserts: Refreshing party beverages and sweet desserts.
+  3. Tableware: Disposable plates, cups, and napkins.
+  
+  Products:
+  * Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g selected for Snacks And Food party snack
+  * Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexican) 100 Gram Each selected for Snacks And Food party snack
+  * LayΓÇÖs Gourmet Kettle Chips 55g, Thai Sweet Chilli flavour, Premium Slow-Cooked Potato Chips, Chips and Snacks selected for Snacks And Food party snack
+  * Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2) selected for Snacks And Food savory snack
+  * 4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 150g selected for Snacks And Food savory snack
+  * Delight Foods Original Agra Petha 350g | Indian Sweets | Agra Famous Petha | Mithai (Kesar Angoori Petha) selected for Snacks And Food sweet snack
+  * Cadbury Dairy Milk Chocolate Home Treats Pack, 126g selected for Snacks And Food sweet snack
+  * Organic Purify Orange Candy | Narangee Candy | Narangee Toffee | SantraToffee | Vegetarian | Orange Flavoured Toffee (Pack... selected for Snacks And Food sweet snack
+  * Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Sprinkles for Cake Decoration 125gm, Tutty Fruity 100gm, Dark Choco Chip... selected for Snacks And Food finger food
+  * Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, Pack 2 selected for Snacks And Food dip
+  * Thums Up Soft Drink PET Bottle, 1.25 L selected for Beverages And Desserts party beverage
+  * Coco Mama Coconut Water Tetrapak, 250 ml selected for Beverages And Desserts party beverage
+  * Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6 selected for Beverages And Desserts party beverage
+  * Manna iStrong | Chocolate Flavoured Multi Grain Energy Drink 200g (Pack of 2) | Clinically Proven to Tackle Anemia in 90 D... selected for Beverages And Desserts party beverage
+  * The Whole Truth Dark Chocolate - Hazelnut | Pack of 2 x80g | No Added Sugar | Sweetened Only with Dates | 47% Cocoa, 38% D... selected for Beverages And Desserts dessert
+
+  Resolved caps : ['party_snack', 'party_beverage', 'savory_snack', 'sweet_snack', 'dessert', 'dip', 'finger_food']
+  Recovered caps: []
+  [MISSING] : ['disposable_tableware']
+
+  CART (15 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   19    Rs361    Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g
+  2   CRITICAL   8     Rs2792   Desire Popcorn Seasonings Combo (Cheese,Tomato & Mexi
+  3   CRITICAL   19    Rs532    LayΓÇÖs Gourmet Kettle Chips 55g, Thai Sweet Chilli fla
+  4   CRITICAL   10    Rs1750   Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy |
+  5   CRITICAL   6     Rs1080   4700BC Gourmet Popcorn, Belgian Choco Caramel, Tin, 1
+  6   IMPORTANT  1     Rs186    Delight Foods Original Agra Petha 350g | Indian Sweet
+  7   IMPORTANT  20    Rs2480   Cadbury Dairy Milk Chocolate Home Treats Pack, 126g
+  8   IMPORTANT  20    Rs3300   Organic Purify Orange Candy | Narangee Candy | Narang
+  9   CRITICAL   6     Rs384    Thums Up Soft Drink PET Bottle, 1.25 L
+  10  CRITICAL   20    Rs740    Coco Mama Coconut Water Tetrapak, 250 ml
+  11  CRITICAL   9     Rs2097   Paperboat Swing Lush Lychee Juice with Vitamin D, 600
+  12  CRITICAL   20    Rs3780   Manna iStrong | Chocolate Flavoured Multi Grain Energ
+  13  OPTIONAL   8     Rs2152   Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Spr
+  14  OPTIONAL   1     Rs185    Keya Combo of Garlic Powder 55gm, Onion Powder 50gm, 
+  15  OPTIONAL   2     Rs946    The Whole Truth Dark Chocolate - Hazelnut | Pack of 2
+
+  TOTAL: Rs 22765.00
+
+  SAMPLE EVIDENCE:
+    Product   : Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g
+    Capability: party_snack
+    Evidence  : trait=chips
+    Score     : 100
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : ROAD_TRIP
+  GUESTS  : 4
+  REQUEST : Road trip for 4 people, 8 hours
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 4885.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Road Hydration: Sufficient hydration for long durations.
+  2. Road Snacks: Ready-to-eat biscuits, chips, protein bars, and nuts.
+  3. Travel Hygiene: Hygiene wipes, hand sanitizers, and mouth freshening mints.
+  
+  Products:
+  * Coco Mama Coconut Water Tetrapak, 250 ml selected for Road Hydration hydration
+  * Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) selected for Road Snacks portable snack
+  * RiteBite Max Protein Choco Delite Energy Snack Bar with Oats, Almonds & Dark Chocolate 480g - Pack of 12 selected for Road Snacks portable snack
+  * Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ... selected for Road Snacks portable snack
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Road Snacks ready-to-eat food
+  * Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g selected for Road Snacks ready-to-eat food
+  * Amazon Brand - Solimo Premium Cashews, 250 g selected for Road Snacks ready-to-eat food
+  * Karachi Bakery Fruit Nankatai Biscuit, 400g selected for Road Snacks biscuit
+  * Lotus Biscoff Cookies - Caramelized Biscuit Cookie - 250 Gram - Non-GMO Project Verified and Vegan selected for Road Snacks portable food
+  * Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But... selected for Road Snacks healthy snack
+  * Saffola FITTIFY Tasty Peanut Butter | Dark Chocolaty | Extra Crunchy | High Protein | High Fiber | Vegan| No Trans Fat | 925g selected for Road Snacks healthy snack
+  * True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds selected for Road Snacks nuts and seeds
+  * Hungry Harvest Punjabi Mukhwas | Colorful Mixed Mouth Freshener [Jar Pack] (300 Grams (Pack of 1 of 300 Grams)) selected for Travel Hygiene mints
+
+  Resolved caps : ['hydration', 'portable_snack', 'ready_to_eat_food', 'biscuit', 'portable_food', 'mints', 'nuts_and_seeds', 'healthy_snack']
+  Recovered caps: []
+  [MISSING] : ['wet_wipes', 'sanitizer']
+
+  CART (13 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   4     Rs148    Coco Mama Coconut Water Tetrapak, 250 ml
+  2   CRITICAL   1     Rs321    Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (
+  3   CRITICAL   1     Rs422    RiteBite Max Protein Choco Delite Energy Snack Bar wi
+  4   CRITICAL   1     Rs279    Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, 
+  5   CRITICAL   4     Rs1368   Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+  6   CRITICAL   4     Rs76     Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g
+  7   CRITICAL   1     Rs299    Amazon Brand - Solimo Premium Cashews, 250 g
+  8   IMPORTANT  1     Rs195    Karachi Bakery Fruit Nankatai Biscuit, 400g
+  9   IMPORTANT  1     Rs269    Lotus Biscoff Cookies - Caramelized Biscuit Cookie - 
+  10  OPTIONAL   1     Rs249    Sundrop Natural Peanut Butter | Creamy 924g, Unsweete
+  11  OPTIONAL   1     Rs274    Saffola FITTIFY Tasty Peanut Butter | Dark Chocolaty 
+  12  OPTIONAL   1     Rs269    True Elements Antioxidant Seeds Mix 250g - Seeds for 
+  13  OPTIONAL   4     Rs716    Hungry Harvest Punjabi Mukhwas | Colorful Mixed Mouth
+
+  TOTAL: Rs 4885.00
+
+  SAMPLE EVIDENCE:
+    Product   : Coco Mama Coconut Water Tetrapak, 250 ml
+    Capability: hydration
+    Evidence  : trait=coconut_water
+    Score     : 90
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : OFFICE_LUNCH
+  GUESTS  : 1
+  REQUEST : Office lunch for myself
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 3069.50
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Midday Meal: Satiating, high-protein meal options suitable for work.
+  2. Lunch Beverage: Office beverages and teas.
+  3. Office Snacks: Healthy snacks, nuts, and seed mixes for the desk.
+  4. Dairy Or Fresh: Dairy and fresh produce supplements.
+  
+  Products:
+  * Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But... selected for Midday Meal protein
+  * Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein selected for Midday Meal protein
+  * Tata Sampann Yumside Delhi Style Paneer Makhani | Ready to Eat Meal | Heat in 60 secs I Serves 4 Pax | Pack of 2 | 285g x 2 selected for Midday Meal protein
+  * Nestle A+ Greek Yoghurt Strawberry, 90 g selected for Midday Meal protein
+  * The Whole Truth - Breakfast Muesli | Quinoa Choco Crunch Muesli | 320grams | Vegan | Dairy-free | No Artificial Sweeteners... selected for Midday Meal whole grain
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g selected for Lunch Beverage beverage
+  * FRESH & HONEST Awake Filter Coffee Powder 70: 30 Blend, 200g selected for Lunch Beverage morning beverage
+  * Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) selected for Office Snacks desk snack
+  * RiteBite Max Protein Choco Delite Energy Snack Bar with Oats, Almonds & Dark Chocolate 480g - Pack of 12 selected for Office Snacks healthy snack
+  * Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ... selected for Office Snacks healthy snack
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Office Snacks healthy snack
+  * True Elements Antioxidant Seeds Mix 250g - Seeds for Eating | Diet Snacks | Roasted Mix Seeds selected for Office Snacks nuts and seeds
+  * Keya Onion Powder 50 Gm, Pack of 2 selected for Dairy Or Fresh fresh produce
+  * Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... selected for Dairy Or Fresh dairy or alternative
+
+  Resolved caps : ['protein_source', 'whole_grain', 'fresh_produce', 'dairy_or_alternative', 'beverage', 'desk_snack', 'healthy_snack', 'morning_beverage', 'nuts_and_seeds']
+  Recovered caps: []
+
+  CART (14 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   1     Rs249    Sundrop Natural Peanut Butter | Creamy 924g, Unsweete
+  2   CRITICAL   1     Rs54     Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternativ
+  3   CRITICAL   1     Rs172    Tata Sampann Yumside Delhi Style Paneer Makhani | Rea
+  4   CRITICAL   1     Rs38     Nestle A+ Greek Yoghurt Strawberry, 90 g
+  5   CRITICAL   1     Rs315    The Whole Truth - Breakfast Muesli | Quinoa Choco Cru
+  6   IMPORTANT  1     Rs119    Tata Tea Gold Darjeeling | Fine Long Leaf Authentic D
+  7   IMPORTANT  1     Rs175    Keya Onion Powder 50 Gm, Pack of 2
+  8   IMPORTANT  1     Rs249    Alt Co. Oats Milk (1 liter) | Lactose-Free | Preserva
+  9   OPTIONAL   1     Rs66     FRESH & HONEST Awake Filter Coffee Powder 70: 30 Blen
+  10  OPTIONAL   1     Rs321    Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (
+  11  OPTIONAL   1     Rs422    RiteBite Max Protein Choco Delite Energy Snack Bar wi
+  12  OPTIONAL   1     Rs279    Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, 
+  13  OPTIONAL   1     Rs342    Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+  14  OPTIONAL   1     Rs269    True Elements Antioxidant Seeds Mix 250g - Seeds for 
+
+  TOTAL: Rs 3069.50
+
+  SAMPLE EVIDENCE:
+    Product   : Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Pea
+    Capability: protein_source
+    Evidence  : trait=protein
+    Score     : 90
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+  MISSION : FAMILY_BREAKFAST
+  GUESTS  : 4
+  REQUEST : Family breakfast for 4 people
+========================================================================
+
+  STATUS : SUCCESS   TOTAL COST : Rs 4936.00
+
+  HUMAN ADVISOR PLAN:
+  Plan:
+  1. Breakfast Main: Cereals, breads, proteins, and breakfast spreads.
+  2. Breakfast Beverage: Teas, coffees, and morning juices.
+  3. Fresh Garnish: Fruits and fresh produce.
+  4. Healthy Snack: Nutritious snacking options.
+  5. Dairy: Milk, cheese, and yogurt.
+  
+  Products:
+  * Kellogg's Chocos Variety Pack 168g | Breakfast Cereal for Kids selected for Breakfast Main breakfast cereal
+  * Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary) selected for Breakfast Main bakery item
+  * Sundrop Natural Peanut Butter | Creamy 924g, Unsweetened Peanut Butter | 29% Vegan Protein | High Protein Vegan Peanut But... selected for Breakfast Main protein
+  * Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternative | High Protein selected for Breakfast Main protein
+  * More Bengal Gram Dal - Roasted, 500g (Loose) selected for Breakfast Main protein
+  * Amazon Brand - Vedaka Organic Black Chana 1kg selected for Breakfast Main protein
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g selected for Breakfast Beverage beverage
+  * FRESH & HONEST Awake Filter Coffee Powder 70: 30 Blend, 200g selected for Breakfast Beverage morning beverage
+  * Keya Onion Powder 50 Gm, Pack of 2 selected for Fresh Garnish fresh produce
+  * Paperboat Swing Lush Lychee Juice with Vitamin D, 600 ml Each - Pack of 6 selected for Fresh Garnish fruit bowl
+  * RiteBite Max Protein Choco Delite Energy Snack Bar with Oats, Almonds & Dark Chocolate 480g - Pack of 12 selected for Healthy Snack healthy snack
+  * Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, Khajur, Mazafati Khejur, Soft Juicy Khajoor For Healthy Snacks (Pack ... selected for Healthy Snack healthy snack
+  * Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party, Cream & Onion, Butter Tomato (Pack of 3x75 gm) | Gluten Free | MSG F... selected for Healthy Snack healthy snack
+  * Alt Co. Oats Milk (1 liter) | Lactose-Free | Preservatives Free | No Added Sugar | Soya Free | No Trans- Fat | Low Calorie... selected for Dairy dairy or alternative
+
+  Resolved caps : ['breakfast_cereal', 'dairy_or_alternative', 'beverage', 'fresh_produce', 'bakery_item', 'protein_source', 'healthy_snack', 'morning_beverage', 'fruit_bowl']
+  Recovered caps: []
+
+  CART (14 items):
+  #   PRIORITY   QTY   COST     TITLE                                                  
+  ------------------------------------------------------------------------------------------
+  1   CRITICAL   1     Rs62     Kellogg's Chocos Variety Pack 168g | Breakfast Cereal
+  2   IMPORTANT  1     Rs321    Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (
+  3   IMPORTANT  1     Rs249    Sundrop Natural Peanut Butter | Creamy 924g, Unsweete
+  4   IMPORTANT  4     Rs216    Chetran's Fresh Tofu, 250 g | Dairy Paneer Alternativ
+  5   IMPORTANT  4     Rs396    More Bengal Gram Dal - Roasted, 500g (Loose)
+  6   IMPORTANT  4     Rs548    Amazon Brand - Vedaka Organic Black Chana 1kg
+  7   CRITICAL   1     Rs119    Tata Tea Gold Darjeeling | Fine Long Leaf Authentic D
+  8   IMPORTANT  1     Rs175    Keya Onion Powder 50 Gm, Pack of 2
+  9   CRITICAL   1     Rs249    Alt Co. Oats Milk (1 liter) | Lactose-Free | Preserva
+  10  OPTIONAL   1     Rs66     FRESH & HONEST Awake Filter Coffee Powder 70: 30 Blen
+  11  OPTIONAL   2     Rs466    Paperboat Swing Lush Lychee Juice with Vitamin D, 600
+  12  OPTIONAL   1     Rs422    RiteBite Max Protein Choco Delite Energy Snack Bar wi
+  13  OPTIONAL   1     Rs279    Dry Fruit Hub Kimia Dates 500gms, Fresh Kimia Dates, 
+  14  OPTIONAL   4     Rs1368   Mr. Makhana Roasted Makhana & Foxnuts : Pudina Party,
+
+  TOTAL: Rs 4936.00
+
+  SAMPLE EVIDENCE:
+    Product   : Kellogg's Chocos Variety Pack 168g | Breakfast Cereal for Ki
+    Capability: breakfast_cereal
+    Evidence  : trait=indirect_match
+    Score     : 90
+
+  SIMULATION:
+    All mandatory milestones met.
+
+========================================================================
+BENCHMARK COMPLETE

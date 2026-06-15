@@ -1,0 +1,110 @@
+{
+  "monthly_grocery_refill": {
+    "elapsed_ms": 13451,
+    "leaks": {
+      "Milk Bikis": [
+        {
+          "path": ".cart.products[13].product_id",
+          "matched_term": "milk_bikis",
+          "excerpt": "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary"
+        },
+        {
+          "path": ".cart.products[13].title",
+          "matched_term": "milk bikis",
+          "excerpt": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)"
+        },
+        {
+          "path": ".cart.products[13].title",
+          "matched_term": "britannia milk",
+          "excerpt": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)"
+        },
+        {
+          "path": ".verification.recommended_products[53]",
+          "matched_term": "milk_bikis",
+          "excerpt": "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary"
+        },
+        {
+          "path": ".simulation.recommended_additions[44]",
+          "matched_term": "milk_bikis",
+          "excerpt": "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary"
+        }
+      ]
+    }
+  },
+  "weekly_grocery_shopping": {
+    "elapsed_ms": 10793,
+    "leaks": {}
+  },
+  "weight_loss_journey": {
+    "elapsed_ms": 12367,
+    "leaks": {}
+  },
+  "healthy_lifestyle_start": {
+    "elapsed_ms": 11771,
+    "leaks": {}
+  },
+  "birthday_party": {
+    "elapsed_ms": 11147,
+    "leaks": {}
+  },
+  "house_party": {
+    "elapsed_ms": 8630,
+    "leaks": {}
+  },
+  "train_journey_essentials": {
+    "elapsed_ms": 7913,
+    "leaks": {
+      "Milk Bikis": [
+        {
+          "path": ".cart.products[0].product_id",
+          "matched_term": "milk_bikis",
+          "excerpt": "britannia_milk_bikis_milk_biscuits_pouch_280g_300g_weight_may_vary"
+        },
+        {
+          "path": ".cart.products[0].title",
+          "matched_term": "milk bikis",
+          "excerpt": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)"
+        },
+        {
+          "path": ".cart.products[0].title",
+          "matched_term": "britannia milk",
+          "excerpt": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)"
+        },
+        {
+          "path": ".cart.products[1].reason",
+          "matched_term": "milk bikis",
+          "excerpt": "Capability: portable_snack | Goal: portable nutrition | Why Selected: Selected to is portable and easy to eat on the go. strong primary match. | Evidence: trait=protein_bar | Alternatives: Britannia M"
+        },
+        {
+          "path": ".cart.products[1].reason",
+          "matched_term": "britannia milk",
+          "excerpt": "Capability: portable_snack | Goal: portable nutrition | Why Selected: Selected to is portable and easy to eat on the go. strong primary match. | Evidence: trait=protein_bar | Alternatives: Britannia M"
+        },
+        {
+          "path": ".cart.products[2].reason",
+          "matched_term": "milk bikis",
+          "excerpt": "Capability: portable_snack | Goal: portable nutrition | Why Selected: Selected to is portable and easy to eat on the go. strong primary match. | Evidence: trait=nuts_specific | Alternatives: Britannia"
+        },
+        {
+          "path": ".cart.products[2].reason",
+          "matched_term": "britannia milk",
+          "excerpt": "Capability: portable_snack | Goal: portable nutrition | Why Selected: Selected to is portable and easy to eat on the go. strong primary match. | Evidence: trait=nuts_specific | Alternatives: Britannia"
+        },
+        {
+          "path": ".reasoning[1]",
+          "matched_term": "milk bikis",
+          "excerpt": "'Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)' selected because it is a key dairy/breakfast component"
+        },
+        {
+          "path": ".reasoning[1]",
+          "matched_term": "britannia milk",
+          "excerpt": "'Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)' selected because it is a key dairy/breakfast component"
+        }
+      ]
+    }
+  },
+  "chicken_biryani": {
+    "elapsed_ms": 24244,
+    "leaks": {}
+  }
+}

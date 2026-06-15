@@ -1,0 +1,97 @@
+﻿# FULL PLANNER TRACES
+
+## Mission: weight_loss_journey
+- Mission Planner Executed. Final Status: FAILED
+- Mission failed due to missing mandatory capabilities: lean_protein, healthy_food.
+- Iter 1: Failed due to Missing critical capabilities: lean_protein, healthy_food. Actions: Force add capabilities to resolution queue: lean_protein, Force add capabilities to resolution queue: healthy_food
+- Iter 2: Failed due to Missing critical capabilities: lean_protein, healthy_food. Actions: Force add capabilities to resolution queue: lean_protein, Force add capabilities to resolution queue: healthy_food
+- Resolved Capabilities: 1
+- Recovered Capabilities: 1
+
+**Required Products:**
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g | Qty: 4 | Cost: 476.0
+    * Explanation: Capability: hydration | Goal: fat_loss | Why Selected: Directly provides hydration | Alt Considered: Patanjali Aloevera Fibre Juice, 1L | Reason Rejected: Secondary fallback.
+  * Ceres Foods Bengali Mustard Fish Instant Liquid Masala |Shipped Fresh |Fish cooking paste|Curry Paste| Curry Mix | Ceres F... | Qty: 1 | Cost: 170.0
+    * Explanation: Capability: protein_source | Goal: fat_loss | Why Selected: Fulfills chicken via raw meat | Alt Considered: Sam Yang Carbo & Cheese Hot Chicken Flavour Raman Cup Noodles, 70 grams*2 Pack (Pack of 2) (Imported) | Reason Rejected: Secondary fallback.
+
+**Optional Products:**
+
+---
+
+## Mission: birthday_party
+- Mission Planner Executed. Final Status: SUCCESS
+- All mandatory milestones met. Mission can be successfully completed.
+- Resolved Capabilities: 4
+- Recovered Capabilities: 0
+
+**Required Products:**
+  * Veganic Rice Kachari - 400GM | Salted Rice Wafer Fryum | Rice Finger Papad | Sun Dried Rice Kurdai | Chaval Charauri, Tilo... | Qty: 4 | Cost: 796.0
+    * Explanation: Capability: party_snack | Goal: celebration | Why Selected: Fulfills party snack via snack, Classic party item | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+  * Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Qty: 25 | Cost: 21500.0
+    * Explanation: Capability: party_beverage | Goal: celebration | Why Selected: Fulfills party beverage via beverage, Classic party item | Alt Considered: Boost Chocolate Energy & Sports Nutrition Drink 500 g Pet Jar, For 3X stamina - Builds bone & muscle strength | Reason Rejected: Secondary fallback.
+  * Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Qty: 25 | Cost: 21500.0
+    * Explanation: Capability: dessert | Goal: celebration | Why Selected: Directly provides dessert, Classic party item | Alt Considered: BOGATCHI Whipped Cream | Whipping Cream Powder, Whipping Cream for Cake, Premium Whipping Cream Powder, | Free One Extra W... | Reason Rejected: Secondary fallback.
+  * Veganic Rice Kachari - 400GM | Salted Rice Wafer Fryum | Rice Finger Papad | Sun Dried Rice Kurdai | Chaval Charauri, Tilo... | Qty: 4 | Cost: 796.0
+    * Explanation: Capability: savory_snack | Goal: celebration | Why Selected: Directly provides savory snack, Classic party item | Alt Considered: Marwar Papad Moong Dal Special (Handmade, Medium Spicy & Rajasthani Flavor) Special 400gm Zipper Pack of 1 | Reason Rejected: Secondary fallback.
+
+**Optional Products:**
+
+---
+
+## Mission: train_journey_essentials
+- Mission Planner Executed. Final Status: SUCCESS
+- All mandatory milestones met. Mission can be successfully completed.
+- Iter 1: Failed due to Missing critical capabilities: portable_food. Actions: Force add capabilities to resolution queue: portable_food
+- Resolved Capabilities: 2
+- Recovered Capabilities: 1
+
+**Required Products:**
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g | Qty: 3 | Cost: 357.0
+    * Explanation: Capability: hydration | Goal: portable_nutrition | Why Selected: Directly provides hydration, Highly portable and convenient for travel | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g | Qty: 3 | Cost: 357.0
+    * Explanation: Capability: ready_to_eat_food | Goal: portable_nutrition | Why Selected: Fulfills ready to eat food via ready to eat, Highly portable and convenient for travel | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+
+**Optional Products:**
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g | Qty: 3 | Cost: 357.0
+    * Explanation: Capability: portable_food | Goal: portable_nutrition | Why Selected: Fulfills ready to eat food via ready to eat, Highly portable and convenient for travel | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+
+---
+
+## Mission: monthly_grocery_refill
+- Mission Planner Executed. Final Status: SUCCESS
+- All mandatory milestones met. Mission can be successfully completed.
+- Resolved Capabilities: 5
+- Recovered Capabilities: 0
+
+**Required Products:**
+  * Veganic Rice Kachari - 400GM | Salted Rice Wafer Fryum | Rice Finger Papad | Sun Dried Rice Kurdai | Chaval Charauri, Tilo... | Qty: 1 | Cost: 199.0
+    * Explanation: Capability: bulk_staple | Goal: household_replenishment | Why Selected: Fulfills bulk staple via staple | Alt Considered: Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L | Reason Rejected: Secondary fallback.
+  * Finish Dishwasher Powerball Classic - 110 Tablets | Qty: 1 | Cost: 1239.0
+    * Explanation: Capability: cleaning_supply | Goal: household_replenishment | Why Selected: Directly provides cleaning supply | Alt Considered: Ceres Foods Bengali Mustard Fish Instant Liquid Masala |Shipped Fresh |Fish cooking paste|Curry Paste| Curry Mix | Ceres F... | Reason Rejected: Secondary fallback.
+  * Finish Dishwasher Powerball Classic - 110 Tablets | Qty: 1 | Cost: 1239.0
+    * Explanation: Capability: personal_care_product | Goal: household_replenishment | Why Selected: Fulfills personal care product via personal care | Alt Considered: Ceres Foods Bengali Mustard Fish Instant Liquid Masala |Shipped Fresh |Fish cooking paste|Curry Paste| Curry Mix | Ceres F... | Reason Rejected: Secondary fallback.
+
+**Optional Products:**
+  * Tata Tea Gold Darjeeling | Fine Long Leaf Authentic Darjeeling Tea | Black Tea | 75g | Qty: 4 | Cost: 476.0
+    * Explanation: Capability: beverage | Goal: household_replenishment | Why Selected: Directly provides beverage | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+  * Veganic Rice Kachari - 400GM | Salted Rice Wafer Fryum | Rice Finger Papad | Sun Dried Rice Kurdai | Chaval Charauri, Tilo... | Qty: 1 | Cost: 199.0
+    * Explanation: Capability: snack | Goal: household_replenishment | Why Selected: Directly provides snack | Alt Considered: Toblerone Swiss Dark Tiny Chocolate, 272 gm (34 Pieces) | Reason Rejected: Secondary fallback.
+
+---
+
+## Mission: chicken_biryani
+- Mission Planner Executed. Final Status: FAILED
+- Mission failed due to missing mandatory capabilities: basmati_rice, biryani_masala, cooking_oil, ghee.
+- Iter 1: Failed due to Missing critical capabilities: basmati_rice, biryani_masala, cooking_oil, ghee. Actions: Force add capabilities to resolution queue: basmati_rice, Force add capabilities to resolution queue: biryani_masala, Force add capabilities to resolution queue: cooking_oil, Force add capabilities to resolution queue: ghee
+- Iter 2: Failed due to Missing critical capabilities: basmati_rice, biryani_masala, cooking_oil, ghee. Actions: Force add capabilities to resolution queue: basmati_rice, Force add capabilities to resolution queue: biryani_masala, Force add capabilities to resolution queue: cooking_oil, Force add capabilities to resolution queue: ghee
+- Resolved Capabilities: 1
+- Recovered Capabilities: 0
+
+**Required Products:**
+  * FreshPick Rohu Fish Bengali Slices (Rui Sweetwater), 500 g | Qty: 4 | Cost: 796.0
+    * Explanation: Capability: chicken | Goal: cooking_recipe | Why Selected: Fulfills chicken via raw meat | Alt Considered: Ceres Foods Bengali Mustard Fish Instant Liquid Masala |Shipped Fresh |Fish cooking paste|Curry Paste| Curry Mix | Ceres F... | Reason Rejected: Secondary fallback.
+
+**Optional Products:**
+
+---
+

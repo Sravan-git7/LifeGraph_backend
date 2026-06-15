@@ -93,7 +93,7 @@ class AdaptiveAgent(BaseAgent):
         # Try to get mission category from graph if not provided
         if not mission_category and payload.get("mission_id"):
             try:
-                from graph.service import GraphService
+                from foundation.graph.service import GraphService
                 gs = GraphService()
                 metadata = gs.get_mission_metadata(payload["mission_id"])
                 if metadata:
@@ -105,7 +105,7 @@ class AdaptiveAgent(BaseAgent):
         mission_count = len(history)
         completion_rate = 0.0
         try:
-            from domains.memory.service import MemoryService
+            from foundation.domains.memory.service import MemoryService
             mem = MemoryService()
             mem_history = mem.get_mission_history(user_id)
             active = mem_history.get("active", [])
@@ -147,7 +147,7 @@ class AdaptiveAgent(BaseAgent):
     def get_adaptive_state(self, user_id: str) -> Dict[str, Any]:
         """Returns current adaptive state for a user."""
         try:
-            from domains.memory.service import MemoryService
+            from foundation.domains.memory.service import MemoryService
             mem = MemoryService()
             mem_history = mem.get_mission_history(user_id)
             active = mem_history.get("active", [])

@@ -1,10 +1,10 @@
 import json
-from engines.domains.risk.service import RiskService
+from engines.agents.risk_agent import RiskAgent
 from foundation.shared.schemas.engine_schemas import RiskRequest
 
 class RiskController:
     def __init__(self):
-        self.service = RiskService()
+        self.service = RiskAgent()
 
     def analyze(self, event: dict) -> dict:
         body = json.loads(event.get('body', '{}'))

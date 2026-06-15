@@ -123,7 +123,7 @@ def transform_row_to_product(row: Dict[str, Any]) -> Dict[str, Any]:
     raw_hints = parse_list(get_val(["missionhints", "hints"]))
 
     # Normalize category and enrich with intelligence layer rules
-    from data_ingestion.product_intelligence import enrich_product_metadata, APPROVED_MISSIONS
+    from ingestion.product_intelligence import enrich_product_metadata, APPROVED_MISSIONS
     intel = enrich_product_metadata(title, category)
     
     category = intel["category"]

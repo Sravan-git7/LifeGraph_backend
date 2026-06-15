@@ -1,0 +1,468 @@
+{
+  "monthly_grocery_refill": [
+    {
+      "title": "More Pulav Rice Loose 1Kg",
+      "score": 70,
+      "reason": "Category aligns with grocery staples"
+    },
+    {
+      "title": "More Brown Rice Loose 1 Kg",
+      "score": 70,
+      "reason": "Category aligns with grocery staples"
+    },
+    {
+      "title": "Tur Dal Loose Selecta 1kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Nescafe Gold Decaf Coffee 200g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "GO DESi POPz with Bits | Masala Jamun | 50 Pcs | Fruit Snacks | 400 gm",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Jiwa Gluten Free Maida, 900g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Keya Arabian Sea Salt 1kg\u2026",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "JIWA healthy by nature Gluten Free Atta/Flour, 1Kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "score": 60,
+      "reason": ""
+    }
+  ],
+  "weekly_grocery_shopping": [
+    {
+      "title": "Brij Gwala Desi Cow Ghee |Made Traditionally from Curd |Pure Cow Ghee for Better Digestion and Immunity | 1Ltr TetraPack",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Bob's Red Mill Artisan Bread Flour (Unbleached), 2.27 kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "GO DESi POPz with Bits | Masala Jamun | 50 Pcs | Fruit Snacks | 400 gm",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "NUTRIFRUITS ROASTED CASHEW BLACK PEPPER FLAVOUR",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Amul Cheese Sauce Mexican, 200 g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Wiggles EveryDawg Dry Adult Dog Food, 1.2kg (Chicken, Oats & Vegetables)",
+      "score": 40,
+      "reason": "Suspicious: Dog food default"
+    }
+  ],
+  "weight_loss_journey": [
+    {
+      "title": "Rustic Nature Raw Chia Seeds Rich in Omega 3 for Weight Loss 1kg",
+      "score": 70,
+      "reason": "Mission word found in title"
+    },
+    {
+      "title": "Nikunj Premium Green Tea Jar, 250g",
+      "score": 70,
+      "reason": "Tags align with health mission"
+    },
+    {
+      "title": "Saffola Masala Oats, Classic Masala, 39g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "CAPILANO Honey, 500 g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Mindful EAT Anytime Mindful Millet Energy Bars - Variety Box (Ragi, Bajra, Quinoa and Jowar) - 25 g x 12 Bars",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Amazon Brand - Solimo CornFlakes, 1.2Kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Nutraj Chironji Nuts (100 g)",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "SFT Sunflower Seeds 1 Kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "score": 30,
+      "reason": "Mission word found in title, Suspicious: High sugar biscuit in health mission"
+    }
+  ],
+  "healthy_lifestyle_start": [
+    {
+      "title": "Nikunj Premium Green Tea Jar, 250g",
+      "score": 70,
+      "reason": "Tags align with health mission"
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "score": 70,
+      "reason": "Mission word found in title"
+    },
+    {
+      "title": "Saffola Masala Oats, Classic Masala, 39g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "CAPILANO Honey, 500 g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Mindful EAT Anytime Mindful Millet Energy Bars - Variety Box (Ragi, Bajra, Quinoa and Jowar) - 25 g x 12 Bars",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Amazon Brand - Solimo CornFlakes, 1.2Kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Nutraj Chironji Nuts (100 g)",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "SFT Sunflower Seeds 1 Kg",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "score": 20,
+      "reason": "Suspicious: High sugar biscuit in health mission"
+    }
+  ],
+  "birthday_party": [
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Karachi Bakery Fruit Nankatai Biscuit, 400g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Dry Fruit Hub Sprinkles Choco Chips Combo 450gms, Sprinkles for Cake Decoration 125gm, Tutty Fruity 100gm, Dark Choco Chip...",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Amul Chocomini Chocolate, 250 g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Slurrp Farm Chocolate Cake Mix | Eggless, Wheat and Maida Free, 400g",
+      "score": 70,
+      "reason": "Tags align with party mission, Requires prep but expected for birthday"
+    },
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "LuvIt Cocoa Crush - Dark & Milk Compound Bars | Frosting, Chocolate Making, Perfect for Baking | No Preservatives | Pack o...",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "score": 60,
+      "reason": "Tags align with party mission, Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Weikfield Baking Powder, 100g",
+      "score": 50,
+      "reason": "Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "score": 50,
+      "reason": "Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "score": 50,
+      "reason": "Requires heavy preparation (-10)"
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "score": 20,
+      "reason": "Suspicious: Detox tea inappropriate for this mission"
+    }
+  ],
+  "house_party": [
+    {
+      "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Nutty Yogi Ragi Chips | Healthy and tasty | Crunchy | 100gm (Pack of 2)",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "score": 70,
+      "reason": "Tags align with party mission"
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "score": 60,
+      "reason": "Tags align with party mission, Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Britannia Milk Bikis Milk Biscuits Pouch, 280g/300g (Weight May Vary)",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Mother Dairy UHT Milk, 1 Ltr",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Gits Instant Rabdi Dessert Mix, 100g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Fortune Xpert Pro Sugar Conscious Edible Oil, Pouch, 1 L",
+      "score": 50,
+      "reason": "Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Nutribee 100% Multi-Grain Millet Rusk | Refined Sugar Free | Healthy Diet Toast | No Maida and Sugar | No Preservatives | ...",
+      "score": 50,
+      "reason": "Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Patanjali Aloevera Fibre Juice, 1L",
+      "score": 30,
+      "reason": "Suspicious: Aloe juice inappropriate context"
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "score": 20,
+      "reason": "Suspicious: Detox tea inappropriate for this mission"
+    }
+  ],
+  "train_journey_essentials": [
+    {
+      "title": "Too Yumm! Multigrain Chips, Dahi Papdi Chaat, 54g",
+      "score": 70,
+      "reason": "Tags align with travel mission, Good portability"
+    },
+    {
+      "title": "Nesquik Chocolate Drink, 300 g",
+      "score": 70,
+      "reason": "Tags align with travel mission, Good portability"
+    },
+    {
+      "title": "Hershey's Chocolate Syrup, 200g",
+      "score": 70,
+      "reason": "Tags align with travel mission, Good portability"
+    },
+    {
+      "title": "Coco Mama Coconut Water Tetrapak, 250 ml",
+      "score": 60,
+      "reason": "Good portability"
+    },
+    {
+      "title": "NESTEA Instant Iced Tea, Green Tea Mint Flavour \u2013 400g",
+      "score": 60,
+      "reason": "Good portability"
+    },
+    {
+      "title": "Lijjat Papad - Udad, 200g",
+      "score": 60,
+      "reason": "Tags align with travel mission, Good portability, Requires heavy preparation (-10)"
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "score": 40,
+      "reason": "Low portability (-10), Requires heavy preparation (-10)"
+    },
+    {
+      "title": "KLF Nirmal 100% Pure Coconut Oil, 1L Jar",
+      "score": 40,
+      "reason": "Low portability (-10), Requires heavy preparation (-10)"
+    },
+    {
+      "title": "Patanjali Aloevera Fibre Juice, 1L",
+      "score": 30,
+      "reason": "Good portability, Suspicious: Aloe juice inappropriate context"
+    },
+    {
+      "title": "KALFREE Detox Tea",
+      "score": 20,
+      "reason": "Good portability, Suspicious: Detox tea inappropriate for this mission"
+    },
+    {
+      "title": "FreshPick Rohu Fish Bengali Slices (Rui Sweetwater), 500 g",
+      "score": 10,
+      "reason": "Good portability, Highly perishable (-10), Suspicious: Raw fish on a train"
+    },
+    {
+      "title": "Mangalam Camphor tab Pouch (500g Small Round, Pack of 1)",
+      "score": 0,
+      "reason": "Low portability (-10), Suspicious: Flammable item on train"
+    }
+  ],
+  "chicken_biryani": [
+    {
+      "title": "MAGGI Magic Cubes Chicken Masala, 40g | Ready Masala for Rice Dishes, Biryani, Curries & More",
+      "score": 80,
+      "reason": "Mission word found in title, Tags align with cooking recipe"
+    },
+    {
+      "title": "More Pulav Rice Loose 1Kg",
+      "score": 70,
+      "reason": "Tags align with cooking recipe"
+    },
+    {
+      "title": "More Brown Rice Loose 1 Kg",
+      "score": 70,
+      "reason": "Tags align with cooking recipe"
+    },
+    {
+      "title": "TheForresto Pure Kashmiri Saffron /Kesar 1Gm, Natural and Finest A++ Grade , Pack of 1",
+      "score": 70,
+      "reason": "Tags align with cooking recipe"
+    },
+    {
+      "title": "Figaro Olive Oil - 100ml Bottle",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Unibic Sugar Free Cashew , 75g",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "GRB Ghee Pillow Pouch, 500ml",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Nature Purify Dry Fruits Festival Gift Pack - 1 Kg (Almond, Cashew, Raisins, Apricot - 250g Each)",
+      "score": 60,
+      "reason": ""
+    },
+    {
+      "title": "Keya Chai Masala, 90 gm",
+      "score": 60,
+      "reason": ""
+    }
+  ]
+}
